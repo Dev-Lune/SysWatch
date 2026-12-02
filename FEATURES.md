@@ -82,7 +82,7 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, the clipboard, shor
 
 **Standby**
 - Over forty always-on faces for a phone on a stand, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
-- Claude faces: Workstation (the buddy on its stage, the session's steps, a prompt with Allow and Deny, usage and a clock), Buddy, Sessions board and Usage
+- Claude faces: Workstation (the buddy on its stage, the focused session's steps and a clock), Buddy, Sessions and Usage
 - Weather faces: Sky, Forecast and Scene (the town's photo or a drawn sky, edge to edge)
 - Mine: build your own face on a 12 by 20 grid with a clock, the date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures; save, duplicate, export and delete
 - Each face remembers its own font; Network, Thermals, Traces, Pulse and Pixel are redrawn

@@ -28,7 +28,7 @@ Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separat
 - A Claude Code prompt arrives as a notification with Allow and Deny, also on the lock screen.
 - Live updates in the status bar on Android 16: a running timer, a PC alert or Claude Code at work.
 - Glass everywhere: the tab bar is a floating glass pill you can hold and slide like a lens, and headers, sheets and dialogs are glass too. A Motion setting (Full, Reduced, Off) covers all of it.
-- Over forty standby faces in eight collections: new Claude faces (Workstation, Buddy, Sessions board, Usage), weather faces (Sky, Forecast, Scene) and an Essentials filter.
+- Over forty standby faces in eight collections: new Claude faces (Workstation, Buddy, Sessions, Usage), weather faces (Sky, Forecast, Scene) and an Essentials filter.
 - Build your own standby face on a grid: clock, date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures. Save, duplicate, export and delete.
 - Weather with a photo of your town where a free one exists (a drawn sky otherwise), or your location read once when you tap Use my location.
 - The Your PC card: the Windows account picture, the PC's name, user and Windows version, how it is connected, its specs, and Unpair.
