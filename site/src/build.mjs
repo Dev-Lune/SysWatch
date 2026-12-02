@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 // The one thing to change when a new desktop version ships.
-const RELEASE = { version: "0.5.0", sizeMb: 3.8, date: "2026-11-19" };
+const RELEASE = { version: "0.6.0", sizeMb: 4.3, date: "2026-12-02" };
 
 const ORIGIN = "https://syswatch.devlune.in";
 const LANGS = ["en", "de", "fr", "es", "ru"]; // first one is the default, served at /
@@ -446,6 +446,14 @@ ${t.see.items.map((it, i) => `<figure class="pop"><div class="phone">${picture(s
 </div>
 </section>
 
+<section class="sec sec-blue" id="claude" aria-labelledby="claude-h">
+<div class="wrap">
+${secHead("claude", t.claude)}
+${ticks(t.claude.points)}
+<p class="only">${t.claude.only}</p>
+</div>
+</section>
+
 <section class="sec" id="alerts" aria-labelledby="alerts-h">
 <div class="wrap">
 ${secHead("alerts", t.alerts)}
@@ -721,16 +729,18 @@ out("llms.txt", `# SysWatch
 
 > ${en.description}
 
-SysWatch is two free apps made by DevLune, a software studio in Hyderabad, India. A small desktop app runs on a Windows PC and reads its hardware. An Android app shows those readings live and sends a notification when one crosses a limit the user set. There are no ads and no account. It is read only, except play, pause and skip for media in Local and Tailscale mode, when the user allows it on the PC.
+SysWatch is two free apps made by DevLune, a software studio in Hyderabad, India. A small desktop app runs on a Windows PC and reads its hardware. An Android app shows those readings live and sends a notification when one crosses a limit the user set. There are no ads and no account. The phone only reads, except for what the user allows on the PC, in Local and Tailscale mode only. On Wi-Fi or Tailscale the phone can also follow and answer Claude Code sessions running on the PC.
 
 ## Key facts
 
 - Readings: CPU, GPU, memory, network, storage, battery and uptime, each with a history graph. Temperatures are shown when the PC reports them.
 - Alerts: rules written as sentences (for example "CPU load above 90%"), each limit drawn as a red line on its gauge.
-- Standby: 35 always-on faces for a phone on a desk stand, in five collections with favourites (7 clocks, 8 gauges, 6 graphs, 8 art faces, 6 music faces), dimmed when idle or always bright, framed or full screen, and a home screen widget in four looks.
+- Standby: 43 always-on faces for a phone on a desk stand, in eight collections with favourites and an Essentials filter (4 Claude faces, 7 clocks, 8 gauges, 6 graphs, 8 art faces, 6 music faces, 3 weather faces, and Mine, a face the user builds on a grid), dimmed when idle or always bright, framed or full screen, and four home screen widgets (Rings, Bars, Numbers, Trace).
 - Now playing: the phone shows what the PC is playing, with its cover, on Overview and in six music standby faces (Poster, Ambient, Glossy, Vinyl, Quiet, Cassette). The phone can play, pause and skip media on the PC; this is on by default and is switched off in the PC app's Settings. Local and Tailscale mode only, never through the cloud.
-- Tools (desktop 0.5.0 with the next Android app update, Local and Tailscale mode only): timers shared between PC and phone, jobs saved on the PC and started from the phone by number, and, only when switched on in the PC app, volume, mute, lock, sleep, display off, restart, shut down and end task. Nothing about them goes through the cloud.
-- Look: a chosen accent colour, light, dark or true black theme, five Overview layouts (Bridge, Gauges, Strip charts, Ledger, Focus).
+- Claude Code (Local and Tailscale mode only, off until switched on in the PC app): the phone shows the Claude Code sessions on the PC and their conversations, subagents and background tasks, answers permission prompts with Allow or Deny (also from the lock screen), sends typed prompts, and shows usage and the 5-hour and weekly limits. The PC reads files Claude Code already writes and spends no tokens. Conversations never go through the cloud.
+- Tools (Local and Tailscale mode only): timers shared between PC and phone, with pomodoro, and, only when switched on in the PC app, jobs and shortcuts saved on the PC, the clipboard both ways, volume, a mixer for each app, the microphone, lock, sleep, the display, restart, shut down, and ending a process or a whole process tree. Windows' own processes are hidden from the phone and never ended. Nothing about the tools goes through the cloud.
+- Weather: Open-Meteo, fetched by the phone and the PC for a town the user picks, with the town's photo from Wikipedia and Wikimedia Commons; nothing is fetched until a town is picked.
+- Look: six phone styles, a chosen accent colour, light, dark or true black theme, five Overview layouts (Bridge, Gauges, Strip charts, Ledger, Focus), glass surfaces with a Motion setting (Full, Reduced, Off). The PC app has seven looks.
 - Three ways to connect: Local (same Wi-Fi, instant, readings stay on the network), Cloud by DevLune (works from anywhere, nothing to set up, at most one update every 2 seconds), Tailscale (instant and private from anywhere).
 - Desktop app: Windows 10 and 11, 64-bit, version ${RELEASE.version}, about ${RELEASE.sizeMb} MB. Hidden to the tray it uses about 55 to 73 MB of memory and under 0.5% of one CPU core; Lightweight mode samples every 3 seconds and sends every 5 seconds in Cloud mode. The installer is not code signed, so Windows SmartScreen shows a warning (More info, then Run anyway).
 - Phone app: Android 7.0 and newer, on Google Play.

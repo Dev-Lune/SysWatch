@@ -20,7 +20,7 @@
     "reassure": "Gratis. Sin anuncios. Sin cuenta."
   },
   "stats": [
-    ["35", "esferas de reposo"],
+    ["40+", "esferas de reposo"],
     ["5", "diseños para el Resumen"],
     ["3", "formas de conectar"],
     ["0", "anuncios ni cuentas"]
@@ -33,8 +33,20 @@
       { "t": "Lecturas en directo", "d": "Un solo panel sereno, números grandes, un único color de acento.", "alt": "Resumen de SysWatch en un móvil Android: carga de CPU al 60 % con su gráfica de historial y el límite de alerta y, debajo, la tarjeta de GPU y lo que suena en el PC" },
       { "t": "Alertas", "d": "Pon un límite en cualquier indicador y elige cada cuánto puede repetirse.", "alt": "Editor de alertas de SysWatch: vigilar la carga de CPU, avisar cuando supere el 90 %, no repetir durante 5 minutos" },
       { "t": "Tu estilo", "d": "Color de acento, tema, densidad y orden de las tarjetas.", "alt": "Ajustes de aspecto de SysWatch: los seis estilos Pegatinas, Sólido, Cabecera, Mosaico, Cápsulas y Clásico, con Pegatinas elegido" },
-      { "t": "Esferas de reposo", "d": "35 esferas siempre encendidas en cinco colecciones, con vista previa de tus propias lecturas.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Anillos con un botón para iniciarla, las colecciones en fichas y la colección Relojes" }
+      { "t": "Esferas de reposo", "d": "Más de cuarenta esferas siempre encendidas en ocho colecciones, con vista previa de tus propias lecturas.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Anillos con un botón para iniciarla, las colecciones en fichas y la colección Relojes" }
     ]
+  },
+  "claude": {
+    "kicker": "Claude Code",
+    "h2": "Responde a Claude Code desde el móvil",
+    "lead": "¿Usas Claude Code en tu PC? Sigue cada sesión desde el móvil y responde a sus solicitudes de permiso sin volver al escritorio.",
+    "points": [
+      "Cada sesión en una tarjeta: el proyecto, lo que está haciendo, el modelo y los tokens usados. La conversación se ve con los colores de la consola de Claude Code.",
+      "Permite o deniega una solicitud de permiso desde la app o desde su notificación, también en la pantalla de bloqueo. Si estás en el PC, Claude Code pregunta allí como siempre.",
+      "Escribe la siguiente instrucción a una sesión y sigue sus subagentes y tareas en segundo plano.",
+      "El uso y tus límites de 5 horas y semanal en anillos, leídos en el PC de archivos que Claude Code ya escribe. No se gasta ningún token."
+    ],
+    "only": "Desactivado hasta que lo actives en la app del PC. Solo en modo local y con Tailscale: las conversaciones nunca pasan por la nube."
   },
   "alerts": {
     "kicker": "Alertas",
@@ -67,7 +79,7 @@
   "standby": {
     "kicker": "Reposo",
     "h2": "Una segunda pantalla para tu escritorio",
-    "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: 35 esferas de reposo siempre encendidas en cinco colecciones, Relojes, Diales, Gráficos, Arte y Música, en vertical y en horizontal.",
+    "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: más de cuarenta esferas de reposo siempre encendidas en ocho colecciones, Claude, Relojes, Diales, Gráficos, Arte, Música, Tiempo y Mías, en vertical y en horizontal.",
     "faces": [
       { "t": "Ink", "alt": "Esfera de reposo Ink: la carga de CPU en un gran 77 % con serifas y, debajo, GPU, memoria, red y almacenamiento" },
       { "t": "Bauhaus", "alt": "Esfera de reposo Bauhaus: un disco rojo dentro de un anillo azul, CPU al 87 % y barras para GPU, memoria y almacenamiento" },
@@ -75,9 +87,10 @@
     ],
     "points": [
       "8 esferas artísticas: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type y Pixel. Ink compone tus lecturas como una página impresa y Bauhaus convierte CPU, GPU y memoria en formas.",
-      "21 relojes, diales y gráficos, para elegir en la pestaña Esferas, que muestra cada uno con tus propias lecturas. Con los favoritos encuentras los tuyos enseguida.",
+      "21 relojes, diales y gráficos, tres esferas del tiempo y cuatro esferas de Claude, para elegir en la pestaña Esferas, que muestra cada una con tus propias lecturas. Con los favoritos encuentras las tuyas enseguida.",
+      "Crea tu propia esfera sobre una cuadrícula: la hora, la fecha, cualquier lectura como número, anillo, barra o gráfico, el tiempo, lo que suena, el temporizador, texto e imágenes.",
       "Protección contra quemado de pantalla. Las esferas pueden atenuarse en reposo o seguir brillantes, con marco o a pantalla completa.",
-      "Un widget para la pantalla de inicio en cuatro estilos: anillos, barras, cifras, trazo."
+      "Cuatro widgets para la pantalla de inicio: anillos, barras, cifras y trazo. Cada uno es un widget aparte, así que puedes poner varios."
     ]
   },
   "playing": {
@@ -97,11 +110,11 @@
   },
   "pc": {
     "h2": "Una app pequeña en tu PC",
-    "lead": "La app de Windows lee el hardware y no estorba en la bandeja del sistema.",
+    "lead": "La app de Windows lee el hardware y no estorba en la bandeja del sistema. Elige entre siete aspectos.",
     "cells": [
       { "t": "Ligera en la bandeja", "d": "Oculta en la bandeja usa unos 55 a 73 MB de memoria y menos del 0,5 % de un núcleo de CPU. El modo ligero toma lecturas cada 3 segundos y envía cada 5 segundos en modo nube." },
       { "t": "En tu idioma", "d": "Inglés, alemán, francés, español o ruso. Empieza en el idioma de Windows y puedes cambiarlo en la configuración inicial o en los ajustes." },
-      { "t": "Temporizadores y tareas", "d": "Inicia un temporizador en el PC o en el móvil y los dos lo muestran; en el PC queda en una ventana pequeña que se mantiene encima. Guarda comandos como tareas e inícialas desde el móvil, en modo local y con Tailscale." }
+      { "t": "Herramientas para tu móvil", "d": "Temporizadores con pomodoro, compartidos con el móvil. Los accesos directos y las tareas que guardas, el portapapeles en los dos sentidos, un mezclador para cada app y el árbol de procesos, que el móvil puede usar en modo local y con Tailscale cuando lo permitas." }
     ]
   },
   "connect": {
@@ -135,10 +148,10 @@
     "h2": "Privacidad, sin rodeos",
     "items": [
       { "t": "Sin cuenta", "d": "Un código de emparejamiento de 6 caracteres es lo único que une el móvil con el PC." },
-      { "t": "Solo lectura, salvo que permitas más", "d": "El móvil puede ver las lecturas. En modo local y con Tailscale también puede reproducir, pausar y saltar pistas y compartir temporizadores con el PC, las dos cosas activadas de entrada, y, solo si lo activas en los ajustes del PC, cambiar el volumen, bloquear, suspender, reiniciar o apagar el PC, finalizar una tarea o iniciar un comando que hayas guardado. No puede ejecutar nada más." },
+      { "t": "Solo lectura, salvo que permitas más", "d": "El móvil puede ver las lecturas. En modo local y con Tailscale también puede reproducir, pausar y saltar pistas y compartir temporizadores con el PC, las dos cosas activadas de entrada, y, solo si lo activas en los ajustes del PC, cambiar el volumen, bloquear, suspender, reiniciar o apagar el PC, finalizar un proceso, iniciar una tarea o un acceso directo que hayas guardado, compartir el portapapeles, o seguir y responder a Claude Code. No puede ejecutar nada que no hayas guardado tú, y los procesos propios de Windows quedan ocultos para él." },
       { "t": "Lo local se queda en local", "d": "En modo local, las lecturas se quedan en tu red. Allí no van cifradas, así que usa una red de confianza o Tailscale, que cifra la conexión." },
       { "t": "La nube, dicho claro", "d": "En modo nube, las lecturas y el nombre del móvil pasan por el servidor de retransmisión de DevLune para que el móvil llegue al PC desde cualquier lugar." },
-      { "t": "Nada más", "d": "Los nombres de los programas en ejecución no se envían salvo que lo actives. La cámara se usa solo para escanear el código QR de emparejamiento. Lo que suena nunca se envía por la nube." },
+      { "t": "Nada más", "d": "Los nombres de los programas en ejecución no se envían salvo que lo actives. La cámara se usa solo para escanear el código QR de emparejamiento, y tu ubicación se lee una sola vez, solo si tocas «Usar mi ubicación» para el tiempo. Lo que suena y las conversaciones de Claude Code nunca pasan por la nube." },
       { "t": "Este sitio web", "d": "Sin cookies, sin rastreadores y sin cargar nada de otros sitios." }
     ],
     "policy": "Política de privacidad (en inglés)",
@@ -151,13 +164,15 @@
       { "q": "¿SysWatch es gratis?", "a": "Sí. SysWatch es gratis en el móvil y en el PC, sin anuncios y sin cuenta. Si se gana un sitio en tu escritorio, puedes <a href=\"{sponsor}\">patrocinar SysWatch en GitHub</a>." },
       { "q": "¿Funciona fuera de casa?", "a": "Sí, con dos de los tres modos de conexión. La nube de DevLune funciona en cualquier lugar con internet y sin configurar nada. Tailscale funciona al instante y en privado desde cualquier lugar, tras unos cinco minutos de configuración con la <a href=\"{tailscale}\">guía de Tailscale</a>. El modo local funciona en la misma Wi-Fi." },
       { "q": "¿Necesita una cuenta?", "a": "No. Un código de emparejamiento de 6 caracteres es lo único que une el móvil con el PC. Escaneas un código QR y no hay nada que escribir." },
-      { "q": "¿Qué puede hacer el móvil en mi PC?", "a": "Solo lo que tú permites. SysWatch es de solo lectura, con excepciones que controlas en los ajustes del PC, todas solo en modo local y con Tailscale. Reproducir, pausar y saltar pistas multimedia, y los temporizadores, vienen activados. El volumen, silencio, bloqueo, suspensión, apagar la pantalla, reiniciar, apagar, finalizar una tarea e iniciar un comando guardado en el PC siguen desactivados hasta que los activas. El móvil nunca puede ejecutar un comando que no hayas guardado tú. Los temporizadores, las tareas y los controles nuevos necesitan la app de escritorio 0.5.0 y la próxima actualización de la app de Android, que está en camino a Google Play." },
+      { "q": "¿Qué puede hacer el móvil en mi PC?", "a": "Solo lo que tú permites. SysWatch es de solo lectura, con excepciones que controlas en los ajustes del PC, todas solo en modo local y con Tailscale. Reproducir, pausar y saltar pistas multimedia, y los temporizadores, vienen activados. El volumen y el mezclador, bloquear, suspender, la pantalla, reiniciar, apagar, finalizar un proceso, iniciar una tarea o un acceso directo guardado, el portapapeles y Claude Code siguen desactivados hasta que los activas. El móvil nunca puede ejecutar un comando que no hayas guardado tú, y los procesos propios de Windows quedan ocultos para él y nunca se finalizan." },
+      { "q": "¿Puedo responder a Claude Code desde el móvil?", "a": "Sí, si Claude Code funciona en el PC y lo activas en la app del PC. El móvil muestra cada sesión y su conversación, te deja permitir o denegar una solicitud de permiso, también desde la pantalla de bloqueo, y puede enviar la siguiente instrucción. Funciona solo en modo local y con Tailscale, nunca por la nube. Al activarlo, SysWatch añade sus hooks a los ajustes de Claude Code, y «Quitar» los retira." },
       { "q": "¿Puede el móvil mostrar lo que suena en mi PC?", "a": "Sí, en modo local y con Tailscale. El móvil muestra el título, el artista y la portada en el Resumen y en seis esferas musicales, y puede reproducir, pausar y saltar pistas. Nada de eso pasa por la nube." },
       { "q": "¿Qué PC son compatibles?", "a": "SysWatch funciona hoy en Windows: Windows 10 y Windows 11, de 64 bits. La app del móvil necesita Android 7.0 o posterior." },
       { "q": "¿Por qué Windows muestra un aviso con el instalador?", "a": "El instalador todavía no tiene firma de código, así que Windows SmartScreen muestra «Windows protegió su PC». Elige «Más información» y después «Ejecutar de todas formas». La <a href=\"{guide}\">guía de instalación de SysWatch</a> explica cada paso." },
       { "q": "¿Muestra la temperatura de la CPU?", "a": "Sí, cuando tu PC la informa. SysWatch muestra la temperatura de la CPU y la GPU junto a la carga, y las tarjetas gráficas NVIDIA se leen directamente. La temperatura de la CPU depende de lo que informe el PC, y SysWatch nunca muestra una lectura que tu PC no envía." },
       { "q": "¿En qué idiomas está?", "a": "Las dos apps están en inglés, alemán, francés, español y ruso. La app de Windows empieza en el idioma de Windows y puedes cambiarlo en la configuración inicial o en los ajustes." },
       { "q": "¿Cómo añado mi idioma?", "a": "Las traducciones de la comunidad son bienvenidas y no hace falta programar: cada idioma es un archivo de texto. En la <a href=\"{translations}\">carpeta translations del repositorio de SysWatch en GitHub</a>, copia en.xml, tradúcelo y abre una pull request. Una traducción aceptada llega sola a la app, sin actualizarla. La <a href=\"{translate}\">guía de traducción</a> explica cada paso y las cinco reglas." },
+      { "q": "¿De dónde sale el tiempo?", "a": "De Open-Meteo. El móvil y el PC lo consultan para la ciudad que eliges, así que Open-Meteo ve las coordenadas de la ciudad y tu dirección IP. La foto de la ciudad viene de Wikipedia y Wikimedia Commons, con su autor y su licencia. No se consulta nada hasta que eliges una ciudad." },
       { "q": "¿Se envían mis datos a algún sitio?", "a": "Depende de la conexión que elijas. En modo local, las lecturas nunca salen de tu red. Con Tailscale viajan por tu propio enlace privado y cifrado. Con la nube de DevLune, las lecturas y el nombre del móvil pasan por el servidor de retransmisión de DevLune. Los nombres de los programas en ejecución no se envían salvo que lo actives. Lo que suena en tu PC nunca se envía por la nube." }
     ]
   },
@@ -178,14 +193,16 @@
     "site": "Web del estudio DevLune",
     "work": "Más trabajos de DevLune",
     "sponsor": "Patrocinar SysWatch",
-    "legal": "Windows es una marca del grupo de empresas Microsoft. Android y Google Play son marcas de Google LLC. Tailscale es una marca de Tailscale Inc."
+    "legal": "Windows es una marca del grupo de empresas Microsoft. Android y Google Play son marcas de Google LLC. Tailscale es una marca de Tailscale Inc. Claude y Claude Code son marcas comerciales de Anthropic; SysWatch no está afiliado a Anthropic."
   },
   "features": [
     "Lecturas en directo de CPU, GPU, memoria, red, almacenamiento y batería",
     "Alertas cuando una lectura cruza un límite que fijas",
-    "35 esferas de reposo para un móvil en el escritorio",
+    "Más de cuarenta esferas de reposo para un móvil en el escritorio, o una tuya",
     "Reproduciendo con portada, y reproducir, pausar y saltar pistas en modo local y con Tailscale",
     "Tres formas de conectar: Local, Nube de DevLune, Tailscale",
-    "En inglés, alemán, francés, español y ruso", "Temporizadores, tareas y controles del PC desde el móvil en modo local y con Tailscale, si lo permites"
+    "En inglés, alemán, francés, español y ruso", "Temporizadores, tareas, accesos directos, portapapeles, mezclador y árbol de procesos desde el móvil en modo local y con Tailscale, si lo permites",
+    "Sesiones, instrucciones y límites de Claude Code en el móvil en modo local y con Tailscale",
+    "El tiempo de tu ciudad en el Resumen y como esferas de reposo"
   ]
 }
