@@ -1,6 +1,6 @@
 # SysWatch feature list
 
-Current versions: desktop 0.5.0, Android 1.4.0 (on its way to Google Play; timers, jobs, the controls, the Processes card and the PC offline screen need it).
+Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, the clipboard, shortcuts, the mixer, the process tree and weather need both.
 
 ## Connection
 
@@ -12,45 +12,62 @@ Current versions: desktop 0.5.0, Android 1.4.0 (on its way to Google Play; timer
 - Pair by scanning one QR code. It carries the code, the mode, the PC's addresses and the port.
 - In local mode the phone finds the PC again by itself if the router gives it a new address.
 - The phone tries each address in order: Wi-Fi first, Tailscale last.
-- Read only, with two exceptions, both in Local and Tailscale mode only. Media: the phone can play, pause and skip what the PC is playing (on by default, switch it off in Settings on the PC). Controls: volume, mute, lock, sleep, display off, restart, shut down, ending a task and starting a job you saved on the PC (all off until you switch them on in Settings on the PC). Timers shared with the phone are a separate switch, on by default: a timer only shows a small window on the PC. The phone cannot run anything you did not save as a job yourself.
+- The phone only reads, except for what you allow on the PC, and all of it in Local and Tailscale mode only:
+  - On by default: play, pause and skip for media, and timers shared with the phone (a timer only shows a small window on the PC).
+  - Off until you switch them on: volume, the mixer, the microphone's mute, lock, sleep, display on and off, restart, shut down, ending a task or a process tree, starting a job or a shortcut you saved on the PC, the clipboard, and Claude Code (watching sessions, answering prompts, typing prompts).
+  - The phone cannot run anything you did not save on the PC yourself. Windows' own processes are hidden from it and never ended.
 
-## Android app 1.4.0
+## Android app 1.5.0
 
-**Four tabs**
-- Overview, Faces, Tools and Settings; Alerts lives in Tools, with a bell on Overview
-- Settings is an index of pages; first run is five steps
+**Tabs**
+- Overview, Faces, Tools and Settings, plus a Claude tab when Claude Code is on the PC (a setting: Auto, Always or Never)
+- The tab bar is a floating glass pill: hold it and it magnifies what is under it as you slide between tabs; the capsule turns Claude orange over the Claude tab
+- Settings in four groups: Your PC, How it looks, How it behaves, This app
+
+**Claude Code** (Wi-Fi and Tailscale, desktop 0.6.0, when allowed on the PC)
+- Sessions as cards: project, folder, state, model, tokens, age and running tasks, each with the buddy in the pose of its state
+- The conversation in Claude Code's own console colours, with pictures Claude read as thumbnails, subagents as a tree and background tasks with End
+- Allow or Deny a permission prompt from the app or from its notification, also on the lock screen; a notification offers Allow only for a command it shows whole
+- Type the next prompt to a session; a session started before SysWatch set up its hooks can only be watched
+- About Claude: how it works, what you can do, usage from the PC's transcripts (no tokens spent) and the 5-hour and weekly limits as rings
+- The animated buddy, drawn in code: nine poses that follow the session; tap it in the header and it flies out to say hi
+- Changing a session's mode from the phone is not offered
+
+**Glass and motion**
+- One glass recipe for the tab bar, floating headers, sheets, dialogs, chips and round buttons
+- Motion setting: Full, Reduced or Off (also in the first run); Off means no blur, opaque surfaces and no flights
 
 **Tools** (Local and Tailscale, when allowed on the PC)
-- Timers shared with the PC: presets, a custom length and a stopwatch, a pill on every screen and a full timer face
-- Volume in steps with haptics, mute
-- Processes with end task
+- Timers shared with the PC: presets, custom lengths on three scroll wheels, a stopwatch and pomodoro, a pill on every screen and a full timer face
+- Volume in steps with haptics, a mixer for each app playing sound, the microphone's mute
+- Processes as a tree with each program's own icon: open a row to see what it started and the services it hosts, End for one process or the whole tree; Windows' own processes are hidden
+- Shortcuts from the PC: groups, search, your own pictures, delete and reorder from the phone
+- Clipboard: Copy from PC and Send to PC, and from the share sheet
 - Jobs saved on the PC, started by number
-- Lock, sleep, display off, restart and shut down; restart and shut down wait 15 seconds and can be cancelled
+- Lock, sleep, display off and on, restart and shut down; restart and shut down wait 15 seconds and can be cancelled
 
-**PC offline screen**
-- When the PC stops answering, Overview shows a sleeping PC drawn in 3D, when it was last seen and what to check, instead of old numbers
-- Returns to live readings by itself; after Sleep from the phone it says the PC is asleep
+**Overview**
+- Cards for CPU, GPU, memory, network, storage, battery and system uptime, each with a history graph
+- Quick tools: pin shortcuts, timers, the mixer, the clipboard, power, now playing and weather to the top
+- Your alert limit drawn as a red line on the gauge, bar and graph
+- Show, hide and reorder cards; roomy or compact layout; five layouts: Bridge, Gauges, Strip charts, Ledger, Focus
+- When the PC stops answering: the PC drawn asleep, when it was last seen and what to check; it returns to live readings by itself
 
-**Processes**
-- The apps using the most CPU or memory, when "Share top processes" is on in the PC's Settings
+**Your PC card**
+- The Windows account picture, the PC's name, user and Windows version, how it is connected, the specs it sent, the SysWatch version, and Unpair
 
-**Controls** (Local and Tailscale, when allowed on the PC)
-- Volume, mute, lock and sleep on Overview; sleep asks first
+**Weather** (fetched by the phone from Open-Meteo, off until you pick a town)
+- Type a town, or tap Use my location to read an approximate location once
+- A glass sheet from Overview: temperature, the sky in words, feels like, high and low, the hours and the days
+- A photo of the town from Wikipedia and Wikimedia Commons, with its author and licence, where a free one exists; a sky drawn for the hour otherwise
 
 **Now playing** (Local and Tailscale)
 - What the PC is playing, with its cover and progress, on Overview
 - Music standby faces coloured from the cover, with a stepped volume control: Poster, Ambient, Glossy, Vinyl, Quiet and Cassette
 - Play, pause and skip from the phone
 
-**Overview**
-- Cards for CPU, GPU, memory, network, storage, battery and system uptime
-- A history graph on every reading
-- Your alert limit drawn as a red line on the gauge, bar and graph
-- Show, hide and reorder cards; roomy or compact layout
-- One column on a phone, a grid on tablets and in landscape
-
 **Look**
-- Six styles: Stickers (the default), Solid, Banner, Tiles, Pills and Classic, chosen in setup or Settings
+- Six styles: Classic (the default for new installs), Stickers, Solid, Banner, Tiles and Pills
 - One accent colour, chosen by you: cobalt, amber, cyan, green, violet, rose, mono, or matched to your wallpaper on Android 12 and newer
 - Light, dark and true black themes; the dark background is neutral graphite
 
@@ -60,43 +77,58 @@ Current versions: desktop 0.5.0, Android 1.4.0 (on its way to Google Play; timer
 - A quiet period per alert: 1 minute, 5 minutes, 15 minutes or 1 hour
 - One-tap starter alerts; export and import as a file
 
+**Live updates** (Android 16)
+- One ongoing update in the status bar, the most pressing first: a Claude Code prompt, a PC alert, a running timer
+
 **Standby**
-- 35 always-on faces for a phone on a stand, in five collections (Clocks, Gauges, Graphs, Art, Music) with favourites, portrait and landscape, picked on the Faces tab
-- New in 1.4.0: Split, Dots, Cluster, Night, Cassette and Timer; the instrument faces are redrawn to fill the screen
-- A strip of thumbnails in standby to change face
+- Over forty always-on faces for a phone on a stand, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
+- Claude faces: Workstation (the buddy on its stage, the session's steps, a prompt with Allow and Deny, usage and a clock), Buddy, Sessions board and Usage
+- Weather faces: Sky, Forecast and Scene (the town's photo or a drawn sky, edge to edge)
+- Mine: build your own face on a 12 by 20 grid with a clock, the date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures; save, duplicate, export and delete
+- Each face remembers its own font; Network, Thermals, Traces, Pulse and Pixel are redrawn
+- Tap the face to show or hide the controls; they hide by themselves after 4 seconds
 - Burn-in protection; dim when idle or stay bright; framed or full screen
 
-**Widget**
-- Four looks: rings, bars, numerals, trace
-- Three sizes; shows "PC offline" when readings stop
+**Widgets**
+- Four home screen widgets: Rings, Bars, Numbers and Trace, each its own entry in the launcher's list, so several can sit on the home screen at once
+- Settings, Widget shows each one and adds it to the home screen
+- Shows "PC offline" when readings stop
 
 **Languages**
 - English, German, French, Spanish and Russian built in, picked on the first screen
 - New and corrected translations download by themselves; anyone can contribute one through the `translations` folder
 
-**Guide**
-- How SysWatch works and the pros and limits of each connection, in setup and in Settings
-
 **Updates**
-- Google Play in-app updates, and a one-time list of what changed after updating
+- Google Play in-app updates, and What's new once after each update
 
-## Desktop app 0.5.0
+## Desktop app 0.6.0
 
-- Tools: timers (1, 5, 10 and 25 minutes, custom, stopwatch) with a small always-on-top timer window, and jobs (saved commands the phone can start by number)
-- Settings in seven pages: General, Look, Connection, Phone access, Readings, Advanced, About
-- "Controls from the phone" also covers ending a task, display off, restart and shut down
-- Neutral graphite dark background in every look
-- System controls from the phone: volume, mute, lock and sleep. Off by default, Local and Tailscale only, protected by the pairing code and rate limited
+- Claude Code for the phone: watches the sessions in `~/.claude/projects` (it only reads files Claude Code already writes and spends no tokens), and, if you install the hooks, holds a permission prompt for the phone to answer while the PC is idle and a phone is connected, up to 90 seconds, before Claude Code asks on the PC
+- The hooks and a status line go into Claude Code's settings.json, with a backup; your other hooks are left alone, a status line you already had keeps running, and Remove or uninstalling takes SysWatch's part out
+- Typed prompts from the phone: one switch, Wi-Fi and Tailscale only
+- Claude Code usage (totals, per project, per model, by day) and the 5-hour and weekly limits for the phone
+- Clipboard: off, a button or sync, each way on its own, and a clipboard card
+- Shortcuts in seven kinds with your own name, icon and colour, groups, up to 200, drag to reorder, export and import; pick an app from the Start menu, take a program's own icon, or drop a link, file, folder, program or .lnk onto the card
+- Volume mixer for each app, the microphone's mute, display on, pomodoro and four styles for the timer window
+- Process tree for the phone, program icons, and the Windows account picture for the Your PC card; Windows' own processes are hidden and refused
+- Administrator rights, granted once, to end protected tasks and stop third-party services from the phone; offered only when SysWatch is installed for all users in Program Files
+- Weather on Overview for a town you type (Open-Meteo), off until you pick one
+- Seven looks: the original glass, Bold light, Bold dark, Fluent, Bench, Paper and Mono; its own title bar in every look
+- Settings that back themselves up: the last 3 good copies and a mirror, a broken file restored at start; uninstalling keeps them unless you tick delete app data
+- The pairing identity is kept in Windows Credential Manager, so pairing survives restarts, updates and reinstalls
+- A versions list in Settings, Updates with what each release changed; it tells you when a newer version is out
+- Tools: timers (1, 5, 10 and 25 minutes, custom, stopwatch, pomodoro) with a small always-on-top timer window, and jobs (saved commands the phone can start by number)
+- Settings in pages, each setting in one place
+- System controls from the phone, off by default, Local and Tailscale only, protected by the pairing code and rate limited
 - The window shrinks to 720 x 520: tiles drop detail in steps and nothing overlaps
 - Now playing card, read from Windows media controls; shared with the phone over the local connection only
 - English, German, French, Spanish and Russian, starting in the Windows language; new text arrives without an update
 - Lightweight mode; hidden in the tray it uses about 55 to 73 MB and under 0.5% of one core
-- Three looks: the original glass, Bold light and Bold dark, chosen in setup or Settings
 - Choose Cloud or Local on first run; change it in Settings without restarting
 - Pairing screen lists the PC's addresses and marks the Tailscale one
-- Tells you when a newer version is out
-- Tray icon with show, pair, pause and quit; optional start with Windows
+- Tray icon with show, pair, pause and quit; Quit asks first; optional start with Windows
 - Windows 10 and 11, 64-bit
+- SysWatch Freeware Licence: free to use and to share unmodified
 
 ---
 

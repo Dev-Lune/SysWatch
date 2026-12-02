@@ -7,7 +7,8 @@
 <p align="center">
   <b>Your PC's gauges, on your phone.</b> &nbsp;·&nbsp; <a href="https://syswatch.devlune.in"><b>syswatch.devlune.in</b></a><br>
   A small desktop app reads your CPU, GPU, memory, network, storage and battery.<br>
-  Your phone shows them live, and tells you when one crosses a limit you set.
+  Your phone shows them live, and tells you when one crosses a limit you set.<br>
+  On Wi-Fi or Tailscale it can also follow and answer your Claude Code sessions.
 </p>
 
 <p align="center">
@@ -29,8 +30,8 @@
   <tr>
     <td align="center" width="25%"><img src="./images/store-01-overview.png" alt="Overview screen with a large CPU reading and its graph" width="210"><br><sub><b>Live readings</b></sub></td>
     <td align="center" width="25%"><img src="./images/store-02-alerts.png" alt="Alert editor" width="210"><br><sub><b>Alerts</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-03-settings.png" alt="Settings with the list of six styles" width="210"><br><sub><b>Six styles</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-04-standby.png" alt="Faces tab with the five collections of standby faces" width="210"><br><sub><b>35 standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store-03-settings.png" alt="Settings with the list of six styles" width="210"><br><sub><b>Your style</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store-04-standby.png" alt="Faces tab with the five collections of standby faces" width="210"><br><sub><b>Standby faces</b></sub></td>
   </tr>
   <tr>
     <td align="center" width="25%"><img src="./images/store-05-playing.png" alt="Poster, Vinyl and Glossy music faces showing what the PC is playing" width="210"><br><sub><b>Now playing</b></sub></td>
@@ -143,7 +144,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
       <ul>
         <li>Six styles, in light, dark or true black</li>
         <li>Pick your accent colour</li>
-        <li>Light, dark or true black</li>
+        <li>Glass throughout, with a Motion setting: Full, Reduced or Off</li>
         <li>Choose which cards show and in what order</li>
         <li>Roomy or compact layout</li>
       </ul>
@@ -151,10 +152,30 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
     <td width="50%" valign="top">
       <h3>A second screen on your desk</h3>
       <ul>
-        <li>35 standby faces in five collections, with favourites, portrait and landscape</li>
+        <li>Over forty standby faces in eight collections, portrait and landscape, including Claude faces, weather faces and one you build yourself</li>
         <li>Now playing: what your PC plays, with its cover, and play, pause and skip from the phone (Local and Tailscale)</li>
         <li>Burn-in protection and auto dim</li>
-        <li>Home screen widget in four looks</li>
+        <li>Four home screen widgets: Rings, Bars, Numbers and Trace</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Claude Code on your phone</h3>
+      <ul>
+        <li>Every session on the PC as a card, the conversation in Claude Code's own colours</li>
+        <li>Allow or Deny a permission prompt, also from the lock screen</li>
+        <li>Type the next prompt, and see your 5-hour and weekly limits</li>
+        <li>Wi-Fi and Tailscale only, never through the cloud, and off until you turn it on</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Weather and your PC at a glance</h3>
+      <ul>
+        <li>Weather for your town, with its photo, on Overview and as standby faces</li>
+        <li>The Your PC card: its name, Windows version and specs</li>
+        <li>Pin your most used tools to the top of Overview</li>
+        <li>Live updates in the status bar on Android 16</li>
       </ul>
     </td>
   </tr>
@@ -165,8 +186,9 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
         <li>Lives in the tray, starts with Windows if you want</li>
         <li>Pause and resume from the tray</li>
         <li>Timers shared with the phone, in a small window that stays on top</li>
-        <li>Jobs: commands you save on the PC and start from the phone</li>
-        <li>Volume, lock, sleep, display off, restart, shut down and end task from the phone, only if you switch them on</li>
+        <li>Jobs and shortcuts: what you save on the PC, started from the phone</li>
+        <li>Volume, a mixer for each app, the microphone, lock, sleep, display, restart, shut down, the clipboard and ending a process tree from the phone, only if you switch them on</li>
+        <li>Seven looks: glass, Bold light, Bold dark, Fluent, Bench, Paper and Mono</li>
         <li>NVIDIA GPUs read through NVML; other GPUs show what the system exposes</li>
       </ul>
     </td>
@@ -175,7 +197,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
       <ul>
         <li>The phone app updates through Google Play and tells you what changed</li>
         <li>Five languages built in; new ones arrive without an app update</li>
-        <li>The desktop app tells you when a new version is out</li>
+        <li>The desktop app tells you when a new version is out, and lists what each version changed</li>
       </ul>
     </td>
   </tr>
@@ -184,10 +206,13 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
 ## Privacy, plainly
 
 - **No account.** A 6-character pairing code is the only thing linking phone and PC.
-- **Read only, except media.** The phone can see readings. In Local and Tailscale mode it can also play, pause and skip what your PC is playing; switch that off in Settings on the PC. It cannot change or run anything else.
+- **Read only, unless you allow more.** The phone can see readings. In Local and Tailscale mode it can also play, pause and skip media and share timers (both on by default), and, only if you switch them on in Settings on the PC, change the volume, end a process, start a job or shortcut you saved, share the clipboard, and watch and answer Claude Code. It cannot run anything you did not save on the PC yourself, and Windows' own processes are hidden from it.
+- **Claude Code** conversations can hold code and secrets. They reach the phone only in Local and Tailscale mode, never through the cloud; on Wi-Fi use a network you trust.
 - **Local mode** keeps readings on your own network. It is not encrypted there, so use it on networks you trust, or over Tailscale, which encrypts everything.
 - **Cloud by DevLune** relays readings through DevLune's relay so the phone can reach the PC from anywhere. You never enter any server details.
 - Running program names are not sent unless you switch that on.
+- **Weather** is fetched by the phone and by the PC from Open-Meteo, which sees the town's coordinates and your IP address; the town's photo comes from Wikipedia. Nothing is fetched until you pick a town. Use my location reads an approximate location once, only when you tap it.
+- The camera is used only to scan the pairing QR code.
 
 Full policy: [devlune.in/privacy](https://devlune.in/privacy) · [Terms](https://devlune.in/terms)
 
@@ -236,6 +261,7 @@ This repository is SysWatch's public home: releases, the changelog and these doc
 - [Feature list](./FEATURES.md)
 - [Install guide](https://syswatch.devlune.in/install) · [Tailscale guide](https://syswatch.devlune.in/tailscale)
 - [Translate SysWatch](https://syswatch.devlune.in/translate)
+- [Licence](./LICENSE): the SysWatch Freeware Licence. Free to use and to share unmodified.
 
 ## Support SysWatch
 
@@ -247,5 +273,6 @@ SysWatch is free and has no ads. If it earns a place on your desk:
 </p>
 
 <p align="center">
-  <sub>Made by <a href="https://devlune.in">DevLune</a>, Hyderabad. Crafted in the dark. Shipped to the world.</sub>
+  <sub>Made by <a href="https://devlune.in">DevLune</a>, Hyderabad. Crafted in the dark. Shipped to the world.</sub><br>
+  <sub>Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic.</sub>
 </p>

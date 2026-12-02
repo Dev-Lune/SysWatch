@@ -1298,6 +1298,11 @@
     <string name="desktop_app_boot_failed_body">The window could not read its settings from the SysWatch background process.</string>
     <!-- Shown for a moment while the window loads -->
     <string name="desktop_app_starting">Starting up…</string>
+    <!-- Settings that were damaged or missing were put back from a saved copy. %1$s is when that copy was made -->
+    <string name="desktop_settings_restored">Settings were restored from %1$s.</string>
+    <!-- A new install found the settings SysWatch had kept from before -->
+    <string name="desktop_settings_welcome_back">Welcome back: your settings and pairing were restored.</string>
+    <string name="desktop_settings_restored_close">Close this notice</string>
     <!-- Crash screen: one view failed to draw. The technical error is shown under it -->
     <string name="desktop_crash_title">Something went wrong</string>
     <string name="desktop_crash_body">The SysWatch window hit an error and could not draw this screen. Sampling and streaming keep running in the background. Reloading usually fixes it.</string>
@@ -1369,6 +1374,13 @@
     <string name="desktop_onboarding_get_app">Get the Android app</string>
     <string name="desktop_onboarding_phone_connected">Phone connected</string>
     <string name="desktop_onboarding_phone_waiting">Waiting for your phone. You can also pair later.</string>
+    <!-- The moment a phone pairs during setup, before setup moves on by itself. %1$s is the phone's name, or desktop_onboarding_your_phone -->
+    <string name="desktop_onboarding_connected_to">Connected to %1$s</string>
+    <string name="desktop_onboarding_your_phone">your phone</string>
+    <string name="desktop_onboarding_connected_wifi">Over Wi-Fi</string>
+    <string name="desktop_onboarding_connected_tailscale">Over Tailscale</string>
+    <string name="desktop_onboarding_connected_cloud">Through Cloud by DevLune</string>
+    <string name="desktop_onboarding_connected_continue">Continue now</string>
     <string name="desktop_onboarding_autostart">Launch SysWatch when I sign in</string>
     <!-- Setup: buttons at the bottom -->
     <string name="desktop_onboarding_back">Back</string>
@@ -1437,6 +1449,11 @@
     <string name="desktop_update_whats_new">What\'s new</string>
     <string name="desktop_update_download">Download</string>
     <string name="desktop_update_dismiss">Dismiss update notice</string>
+    <string name="desktop_releases_title">Every version</string>
+    <string name="desktop_releases_this">This version</string>
+    <string name="desktop_releases_available">Available</string>
+    <string name="desktop_releases_loading">Reading the versions.</string>
+    <string name="desktop_releases_offline">GitHub could not be reached: these are the notes that came with this version.</string>
     <!-- ============================================================ dashboard -->
     <string name="desktop_dashboard_collecting">Collecting first sample…</string>
     <!-- Small badge beside each graph title: the graph is updating -->
@@ -1648,11 +1665,10 @@
     <string name="desktop_settings_group_about">About</string>
     <!-- The line under the title of each page -->
     <string name="desktop_settings_group_general_lead">Language, starting with Windows, and how the window behaves.</string>
-    <string name="desktop_settings_group_look_lead">How SysWatch looks. It changes right away.</string>
     <string name="desktop_settings_group_connection_lead">How your phone reaches this PC, and how often it hears from it.</string>
     <string name="desktop_settings_group_phone_lead">Your phone only reads stats unless you allow more here. Everything on this page works on Local and Tailscale only, never through the cloud.</string>
     <string name="desktop_settings_group_readings_lead">Which readings SysWatch shows.</string>
-    <string name="desktop_settings_group_advanced_lead">Logs, the settings folder, updates, and quitting.</string>
+    <string name="desktop_settings_group_advanced_lead">Logs, the settings folder, the starter shortcuts and quitting.</string>
     <!-- The small line under a page name in the list: what that page is set to now. Keep these very short -->
     <string name="desktop_settings_phone_short_media">Media</string>
     <string name="desktop_settings_phone_short_timers">Timers</string>
@@ -1661,13 +1677,11 @@
     <string name="desktop_settings_phone_short_none">Read only</string>
     <!-- %1$d of the %2$d readings are switched on -->
     <string name="desktop_settings_readings_summary">%1$d of %2$d shown</string>
-    <string name="desktop_settings_advanced_summary">Logs, updates, quit</string>
+    <string name="desktop_settings_advanced_summary">Logs, quit</string>
     <!-- The card with the three connection choices -->
     <string name="desktop_settings_connection_mode">How the phone connects</string>
     <!-- Settings: section titles -->
     <string name="desktop_settings_streaming">Streaming</string>
-    <string name="desktop_settings_media">Media</string>
-    <string name="desktop_settings_privacy">Privacy</string>
     <string name="desktop_settings_system">System</string>
     <string name="desktop_settings_metrics">Metrics</string>
     <string name="desktop_settings_diagnostics">Diagnostics</string>
@@ -1687,6 +1701,8 @@
     <string name="desktop_settings_relay_connecting">Connecting to the relay…</string>
     <string name="desktop_settings_local_port">Local port</string>
     <string name="desktop_settings_run_setup">Run setup again</string>
+    <string name="desktop_settings_setup_group">Setup</string>
+    <string name="desktop_settings_setup_body">Go through setup again from the first step. Your current choices are filled in, the pairing code stays, and nothing else changes unless you change it.</string>
     <string name="desktop_settings_connection_note">Mode and port changes apply right away, no restart. After changing either, scan the QR on the Pairing tab again.</string>
     <!-- Settings, Streaming -->
     <string name="desktop_settings_pause">Pause streaming</string>
@@ -1701,24 +1717,23 @@
     </plurals>
     <string name="desktop_settings_lightweight">Lightweight mode</string>
     <string name="desktop_settings_lightweight_body">Uses the least CPU and battery: samples every 3 seconds (or slower if set above), skips the top-process list and the ping test, publishes every 5 seconds in cloud mode, and stops the background animation.</string>
-    <string name="desktop_settings_cadence_note">Cadence changes apply right away, no restart.</string>
     <!-- Toasts. %1$s is the system error, in English -->
     <string name="desktop_settings_streaming_resumed">Streaming resumed</string>
     <string name="desktop_settings_streaming_paused">Streaming paused</string>
     <string name="desktop_settings_pause_failed">Pause failed: %1$s</string>
     <!-- Settings, Media -->
-    <string name="desktop_settings_media_share">Show what is playing on the phone (Local and Tailscale)</string>
-    <string name="desktop_settings_media_share_body">Sends the title, artist, album, app name and cover of what Windows shows in its media controls. Never sent through the cloud.</string>
-    <string name="desktop_settings_media_control">Let the phone play, pause and skip (Local and Tailscale)</string>
+    <string name="desktop_settings_media_share">Show what is playing on the phone</string>
+    <string name="desktop_settings_media_share_body">The title, artist, album, app and cover from the Windows media controls.</string>
+    <string name="desktop_settings_media_control">Let the phone play, pause and skip</string>
     <string name="desktop_settings_media_control_body">With this off, the phone can show what is playing but cannot change it.</string>
     <!-- 0.5.0. The two switches under "Tools" on the Phone access page. New names: what Controls allows grew, so an older translation must not be shown -->
-    <string name="desktop_phone_timers">Timers from the phone (Local and Tailscale)</string>
+    <string name="desktop_phone_timers">Timers from the phone</string>
     <string name="desktop_phone_timers_body">The phone can see your timers and start, pause and cancel them. They show in a small window on this PC. Timers you start on this PC work with this off.</string>
-    <string name="desktop_phone_controls">Controls from the phone (Local and Tailscale)</string>
+    <string name="desktop_phone_controls">Controls from the phone</string>
     <!-- The whole list of what the switch allows. Keep every item -->
-    <string name="desktop_phone_controls_body">Off unless you turn it on. A paired phone on your network can then: set the volume, mute, lock the screen, put this PC to sleep, turn the display off, end a task, run your saved jobs, restart and shut down. Never available through the cloud.</string>
+    <string name="desktop_phone_controls_body">Off unless you turn it on. A paired phone on your network can then: set the volume, mute, lock the screen, put this PC to sleep, turn the display off, end a task, run your saved shortcuts, restart and shut down. Never available through the cloud.</string>
     <!-- Under those two. Followed by a link, "Open Tools" -->
-    <string name="desktop_phone_jobs_note">The phone runs only jobs you saved on this PC.</string>
+    <string name="desktop_phone_jobs_note">The phone runs only shortcuts you saved on this PC.</string>
     <string name="desktop_phone_jobs_link">Open Tools</string>
     <!-- Settings, Privacy -->
     <string name="desktop_settings_share_processes">Share top processes</string>
@@ -1742,22 +1757,22 @@
     <string name="desktop_settings_close_exit">Quit the app</string>
     <!-- Settings, Metrics: one switch per dashboard tile, a name and a line under it -->
     <string name="desktop_settings_metric_cpu">CPU</string>
-    <string name="desktop_settings_metric_cpu_body">Show the cpu tile.</string>
-    <string name="desktop_settings_metric_ram">RAM</string>
-    <string name="desktop_settings_metric_ram_body">Show the ram tile.</string>
+    <string name="desktop_settings_metric_cpu_body">Load, temperature and clock speed.</string>
+    <string name="desktop_settings_metric_ram">Memory</string>
+    <string name="desktop_settings_metric_ram_body">How much memory is in use.</string>
     <string name="desktop_settings_metric_gpu">GPU</string>
-    <string name="desktop_settings_metric_gpu_body">Show the gpu tile.</string>
-    <string name="desktop_settings_metric_net">NET</string>
-    <string name="desktop_settings_metric_net_body">Show the net tile.</string>
-    <string name="desktop_settings_metric_disk">DISK</string>
-    <string name="desktop_settings_metric_disk_body">Show the disk tile.</string>
-    <string name="desktop_settings_metric_battery">BATTERY</string>
-    <string name="desktop_settings_metric_battery_body">Show the battery tile.</string>
+    <string name="desktop_settings_metric_gpu_body">Load, temperature and video memory.</string>
+    <string name="desktop_settings_metric_net">Network</string>
+    <string name="desktop_settings_metric_net_body">Download and upload speed.</string>
+    <string name="desktop_settings_metric_disk">Storage</string>
+    <string name="desktop_settings_metric_disk_body">Used and free space on each drive.</string>
+    <string name="desktop_settings_metric_battery">Battery</string>
+    <string name="desktop_settings_metric_battery_body">Charge, time left and capacity.</string>
     <!-- Settings, Diagnostics. Toasts: %1$s is the system error, in English -->
     <string name="desktop_settings_open_logs">Open logs folder</string>
     <string name="desktop_settings_open_logs_failed">Couldn\'t open the logs folder: %1$s</string>
-    <string name="desktop_settings_open_config">Open config folder</string>
-    <string name="desktop_settings_open_config_failed">Couldn\'t open the config folder: %1$s</string>
+    <string name="desktop_settings_open_config">Open settings folder</string>
+    <string name="desktop_settings_open_config_failed">Couldn\'t open the settings folder: %1$s</string>
     <string name="desktop_settings_check_updates">Check for updates</string>
     <!-- %1$s is a version number like 0.4.0 -->
     <string name="desktop_settings_update_available">SysWatch %1$s is available. See the banner at the top.</string>
@@ -1770,7 +1785,7 @@
     <string name="desktop_about_sponsor">Sponsor</string>
     <string name="desktop_about_sponsor_body">Back the studio on GitHub.</string>
     <string name="desktop_about_star">Star on GitHub</string>
-    <string name="desktop_about_star_body">Show love · follow releases.</string>
+    <string name="desktop_about_star_body">Follow new releases.</string>
     <string name="desktop_about_setup_guide">Setup guide</string>
     <string name="desktop_about_homepage">Studio homepage</string>
     <string name="desktop_about_discord">Join Discord</string>
@@ -1848,26 +1863,25 @@
     </plurals>
     <!-- Read aloud as the name of the list under the big timer -->
     <string name="desktop_timerwin_others">Other timers</string>
-    <string name="desktop_timerwin_only_one">Nothing else is counting. Start another below, or from your phone.</string>
     <string name="desktop_timerwin_none">No timers</string>
     <!-- ============================================================ tools view (0.5.0) -->
     <string name="desktop_tools_timers_lead">Start one here or from your phone. While any exists, a small window stays on top of everything; click it for the full face.</string>
     <string name="desktop_tools_timers_empty">No timers yet</string>
     <string name="desktop_tools_timers_empty_body">Pick a length above, or start a stopwatch. A small floating window shows it over any app or game, and your phone shows it too.</string>
     <!-- Under the timers: what the phone is allowed. Followed by a link, "Phone access" -->
-    <string name="desktop_tools_timers_phone_on">Your phone can see, start and stop these on Local and Tailscale.</string>
-    <string name="desktop_tools_timers_phone_off">Your phone cannot see these right now: it needs Local or Tailscale, and Timers from the phone turned on.</string>
+    <string name="desktop_tools_timers_phone_on">Your phone can start and stop these too.</string>
+    <string name="desktop_tools_timers_phone_off">Your phone cannot see these yet.</string>
     <!-- The link after those lines. Opens Settings on the Phone access page -->
     <string name="desktop_tools_phone_link">Open Phone access</string>
-    <string name="desktop_tools_jobs_lead">Commands you save here and start with one click, from this window or from your phone.</string>
-    <string name="desktop_tools_jobs_empty">No jobs yet</string>
-    <string name="desktop_tools_jobs_empty_body">A job is one command line with a name and an icon: back up a folder, start a server, open an app. Add one and it gets a Run button here and, if you allow it, on your phone.</string>
-    <string name="desktop_tools_jobs_phone_on">Controls from the phone is on: a paired phone on Local or Tailscale can run these. It only ever sends which job, never a command.</string>
-    <string name="desktop_tools_jobs_phone_off">Your phone can run these only when Controls from the phone is on, over Local or Tailscale.</string>
+    <string name="desktop_tools_jobs_lead">What this PC does at one press, from this window or from your phone.</string>
+    <string name="desktop_tools_jobs_empty">No shortcuts yet</string>
+    <string name="desktop_tools_jobs_empty_body">A shortcut is something this PC does at one press: run a command, open an app or a link, press keys, type a snippet. Add one and it gets a button here and, if you allow it, on your phone.</string>
+    <string name="desktop_tools_jobs_phone_on">Your phone can run these too.</string>
+    <string name="desktop_tools_jobs_phone_off">Your phone cannot run these yet.</string>
     <!-- Jobs: the heading, and the button that opens the dialog for a new one -->
-    <string name="desktop_jobs_title">Jobs</string>
-    <string name="desktop_jobs_add">Add a job</string>
-    <string name="desktop_jobs_edit">Edit job</string>
+    <string name="desktop_jobs_title">Shortcuts</string>
+    <string name="desktop_jobs_add">Add a shortcut</string>
+    <string name="desktop_jobs_edit">Edit shortcut</string>
     <!-- Read aloud for the pencil button on a job. %1$s is the name of the job -->
     <string name="desktop_jobs_edit_aria">Edit %1$s</string>
     <string name="desktop_jobs_run">Run</string>
@@ -1904,15 +1918,15 @@
     <string name="desktop_jobs_icon_backup">Backup</string>
     <string name="desktop_jobs_icon_rocket">Rocket</string>
     <string name="desktop_jobs_confirm">Ask on the phone before running</string>
-    <string name="desktop_jobs_confirm_body">The phone shows a question first, so a stray tap does not start it.</string>
+    <string name="desktop_jobs_confirm_body">The phone asks first, so a stray tap does not start it. The question is the phone\'s own: this PC does not check it.</string>
     <string name="desktop_jobs_save">Save</string>
     <string name="desktop_jobs_remove">Remove</string>
-    <string name="desktop_jobs_remove_ask">Remove this job?</string>
+    <string name="desktop_jobs_remove_ask">Remove this shortcut?</string>
     <string name="desktop_jobs_remove_yes">Remove</string>
     <string name="desktop_jobs_remove_keep">Keep it</string>
-    <string name="desktop_jobs_need_command">Type the command this job runs.</string>
+    <string name="desktop_jobs_need_command">Say what this shortcut does.</string>
     <!-- The PC keeps at most 24 jobs -->
-    <string name="desktop_jobs_too_many">24 jobs is the most. Remove one first.</string>
+    <string name="desktop_jobs_too_many">200 shortcuts is the most. Remove one first.</string>
     <!-- Menu on the tray icon (right click). Works even while the window is closed -->
     <string name="desktop_tray_show">Show Dashboard</string>
     <string name="desktop_tray_pair">Copy Pairing Code</string>
@@ -1923,4 +1937,430 @@
     <string name="desktop_tray_tooltip">SysWatch</string>
     <!-- Windows notification after "Copy Pairing Code" -->
     <string name="desktop_tray_pair_copied">Pairing code copied to clipboard</string>
+    <!-- Heading of the question asked before SysWatch quits (Settings, Advanced, Quit) -->
+    <string name="desktop_quit_title">Quit SysWatch?</string>
+    <!-- Under that heading: what quitting does -->
+    <string name="desktop_quit_body">Your phone shows the PC as offline until SysWatch is started again.</string>
+    <!-- Button that really quits -->
+    <string name="desktop_quit_yes">Quit</string>
+    <!-- Button that leaves SysWatch running -->
+    <string name="desktop_quit_keep">Keep running</string>
+    <!-- The same question in the Windows dialog the tray menu's Quit opens (one paragraph, plain text) -->
+    <string name="desktop_tray_quit_ask">Quit SysWatch? Your phone shows the PC as offline until SysWatch is started again.</string>
+    <!-- On the small timer window: how many timers it is not showing. %1$d is 1 or more. Keep it very short -->
+    <string name="desktop_timerwin_more_short">+%1$d more</string>
+    <!-- Beside a timer's remaining time: the length it started with, as in "of 5:00" -->
+    <string name="desktop_timerwin_of">of %1$s</string>
+    <!-- A short label for the timer that is counting now (uppercase is applied by the app) -->
+    <string name="desktop_timerwin_now">Now</string>
+    <!-- A short label for the timer that comes after it -->
+    <string name="desktop_timerwin_next">Next</string>
+    <!-- Button: pause the timer -->
+    <string name="desktop_timers_pause">Pause</string>
+    <!-- Button: let a paused timer run again -->
+    <string name="desktop_timers_resume">Resume</string>
+    <!-- Button: add one minute to the timer. Keep it short -->
+    <string name="desktop_timers_add_minute">+1 min</string>
+    <!-- Button: stop and remove the timer -->
+    <string name="desktop_timers_cancel">Cancel</string>
+    <!-- Settings page: the look of the app and of the timer window -->
+    <string name="desktop_settings_group_appearance">Appearance</string>
+    <string name="desktop_settings_group_appearance_lead">The look of the app, the style of the timer window, and motion.</string>
+    <!-- Settings group: checking for a newer version -->
+    <string name="desktop_settings_updates">Updates</string>
+    <!-- Settings group that holds the Reduce motion switch -->
+    <string name="desktop_settings_motion">Motion</string>
+    <!-- Settings group: how often readings are taken -->
+    <string name="desktop_settings_cadence">How often</string>
+    <!-- Settings group on the Phone access page: what is shown to the phone -->
+    <string name="desktop_phone_sees">What the phone sees</string>
+    <!-- Settings group on the Phone access page: what the phone is allowed to change -->
+    <string name="desktop_phone_may_do">What the phone may do</string>
+    <!-- Claude Code is a product name: keep it as it is -->
+    <string name="desktop_claude_group">Claude Code</string>
+    <string name="desktop_claude_watch">Claude Code sessions</string>
+    <string name="desktop_claude_watch_body">Local and Tailscale only. The phone sees the Claude Code sessions on this PC and can read their conversations. It only reads files Claude Code already writes and uses no tokens. Conversations can contain code and secrets, and Local mode is not encrypted: use a network you trust, or Tailscale.</string>
+    <string name="desktop_claude_control">Answer Claude Code prompts</string>
+    <string name="desktop_claude_control_body">The phone may allow or deny a permission prompt. Turning this on installs SysWatch\'s hooks in Claude Code\'s settings.json (your other hooks are left alone and a backup is kept); turning it off removes them. While this PC is idle and a phone is connected, a prompt waits up to 90 seconds for the phone before Claude Code asks on the PC. This also works on Wi-Fi: someone on your network who learns the pairing code could answer a waiting prompt, but cannot choose what is asked.</string>
+    <string name="desktop_claude_control_needs">Turn on Claude Code sessions first.</string>
+    <string name="desktop_claude_not_found">Claude Code was not found on this PC, so nothing was changed.</string>
+    <!-- %1$s is the technical reason -->
+    <string name="desktop_claude_hooks_failed">Claude Code\'s settings could not be changed: %1$s</string>
+    <!-- Settings group: the style of the small floating timer window -->
+    <string name="desktop_timerstyle_group">Timer window</string>
+    <string name="desktop_timerstyle_lead">How the small timer window is drawn. All four show the same timers and do the same things.</string>
+    <!-- Name of a timer window style: the time with a progress line -->
+    <string name="desktop_timerstyle_bar">Bar</string>
+    <!-- Name of a timer window style: a ring that empties -->
+    <string name="desktop_timerstyle_ring">Ring</string>
+    <!-- Name of a timer window style: the current timer and the one after it -->
+    <string name="desktop_timerstyle_next">Now and next</string>
+    <!-- Name of a timer window style: large figures and little else -->
+    <string name="desktop_timerstyle_numerals">Numerals</string>
+    <!-- Button that starts a pomodoro timer (a known technique: keep the word) -->
+    <string name="desktop_pomodoro">Pomodoro</string>
+    <string name="desktop_pomodoro_hint">25 minutes of focus and a 5 minute break, four times, then a 15 minute break</string>
+    <!-- Where a pomodoro is: %1$d is the round (1 to 4), %2$d is 4 -->
+    <string name="desktop_pomodoro_focus">Focus %1$d of %2$d</string>
+    <string name="desktop_pomodoro_break">Break</string>
+    <string name="desktop_pomodoro_long_break">Long break</string>
+    <!-- Label above the three kinds of shortcut -->
+    <string name="desktop_jobs_kind">What it does</string>
+    <string name="desktop_jobs_kind_run">Run a command</string>
+    <string name="desktop_jobs_kind_open">Open</string>
+    <string name="desktop_jobs_kind_keys">Press keys</string>
+    <string name="desktop_jobs_target">Link, file or app</string>
+    <string name="desktop_jobs_target_note">A web address, a file, a folder or an app. It opens the way a double click would. The phone never sees it.</string>
+    <string name="desktop_jobs_keys">Keys</string>
+    <!-- ctrl, alt, shift, win and the examples are typed exactly like this: do not translate them -->
+    <string name="desktop_jobs_keys_note">One combination: ctrl, alt, shift or win, plus one key. For example ctrl+shift+esc, win+d, f5, playpause. It is pressed for the app in front.</string>
+    <string name="desktop_jobs_bad_keys">SysWatch cannot press that. Use ctrl, alt, shift or win and one key, like ctrl+alt+k.</string>
+    <!-- Label above the colours a shortcut\'s button can have -->
+    <string name="desktop_jobs_color">Colour</string>
+    <string name="desktop_jobs_color_blue">Blue</string>
+    <string name="desktop_jobs_color_green">Green</string>
+    <string name="desktop_jobs_color_amber">Amber</string>
+    <string name="desktop_jobs_color_red">Red</string>
+    <string name="desktop_jobs_color_purple">Purple</string>
+    <string name="desktop_jobs_color_pink">Pink</string>
+    <string name="desktop_jobs_color_teal">Teal</string>
+    <string name="desktop_jobs_color_gray">Grey</string>
+    <!-- Claude Code: whether it was found, the setup step, the hooks' state -->
+    <string name="desktop_claude_found">Claude Code found on this PC</string>
+    <string name="desktop_claude_missing">No Claude Code setup found on this PC</string>
+    <string name="desktop_claude_missing_body">Install Claude Code, run it once, then check again. The switches below work once it is found.</string>
+    <string name="desktop_claude_check_again">Check again</string>
+    <string name="desktop_claude_hooks_on">Hooks installed</string>
+    <string name="desktop_claude_hooks_off">Hooks not installed</string>
+    <string name="desktop_claude_hooks_current">Hooks up to date</string>
+    <string name="desktop_claude_hooks_updated">Hooks updated to the latest version</string>
+    <string name="desktop_claude_hooks_old">Hooks need an update</string>
+    <string name="desktop_claude_hooks_old_reason">Hooks need an update: %1$s</string>
+    <string name="desktop_claude_hooks_update">Update</string>
+    <string name="desktop_claude_hooks_refresh">Check and repair the hooks</string>
+    <string name="desktop_claude_hooks_refresh_unavailable">Claude Code was not found on this PC</string>
+    <string name="desktop_claude_hooks_refreshed">Updated to hooks v%1$s</string>
+    <string name="desktop_claude_hooks_refreshed_from">Updated to hooks v%1$s (was v%2$s)</string>
+    <string name="desktop_claude_hooks_refresh_current">Hooks are up to date (v%1$s)</string>
+    <string name="desktop_claude_hooks_refresh_failed">The hooks could not be repaired: %1$s</string>
+    <string name="desktop_claude_hooks_install">Install hooks</string>
+    <string name="desktop_claude_hooks_remove">Remove</string>
+    <string name="desktop_claude_hooks_body">When someone is using the PC, Claude Code asks there as usual. The hooks go into Claude Code\'s settings.json; your other hooks are left alone and a backup is kept. A status line comes with them so the phone can show your usage limits; a status line you already had keeps running and is put back by Remove. Remove takes them out again.</string>
+    <string name="desktop_claude_hooks_also_watch">Installing also turns on showing sessions on the phone.</string>
+    <string name="desktop_onboarding_title_claude">Claude Code on your phone</string>
+    <string name="desktop_onboarding_claude_body">See your Claude Code sessions on the phone and answer permission prompts from it. SysWatch reads files Claude Code already writes and uses no tokens.</string>
+    <string name="desktop_onboarding_claude_privacy">Conversations can hold code and secrets, and Local mode is not encrypted: use a network you trust, or Tailscale. Nothing here is on unless you turn it on.</string>
+    <string name="desktop_onboarding_claude_watch">Show sessions on the phone</string>
+    <string name="desktop_onboarding_claude_watch_body">The session list and their conversations, on Local and Tailscale only.</string>
+    <string name="desktop_onboarding_claude_answer">Answer permission prompts from the phone</string>
+    <string name="desktop_onboarding_claude_skip">Not now</string>
+    <string name="desktop_about_claude_mark">Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic.</string>
+    <!-- One line under each switch; the rest opens under these two words -->
+    <string name="desktop_common_what_allows">What this allows</string>
+    <string name="desktop_common_details">Details</string>
+    <string name="desktop_phone_chip_cloud">Also through the cloud</string>
+    <string name="desktop_phone_processes_hint">The busiest processes. Ending a task from the phone needs this on.</string>
+    <string name="desktop_phone_timers_hint">The phone can see, start, pause and cancel your timers.</string>
+    <string name="desktop_phone_controls_hint">Volume, lock, sleep, display, ending tasks, saved shortcuts, restart and shut down.</string>
+    <string name="desktop_claude_watch_hint">The phone sees your sessions and can read their conversations.</string>
+    <string name="desktop_claude_control_hint">The phone may allow or deny a permission prompt.</string>
+    <string name="desktop_claude_hooks_hint">While this PC is idle, a permission prompt waits up to 90 seconds for your phone.</string>
+    <string name="desktop_settings_lightweight_hint">Uses the least CPU and battery.</string>
+    <!-- Clipboard between this PC and the phone (Settings, Phone access; Tools; the tray) -->
+    <string name="desktop_clip_group">Clipboard</string>
+    <string name="desktop_clip_to_phone">From this PC to the phone</string>
+    <string name="desktop_clip_to_off">Nothing copied on this PC goes to the phone.</string>
+    <string name="desktop_clip_to_button">Press the clipboard button at the top of SysWatch, in the tray menu, or in Tools.</string>
+    <string name="desktop_clip_to_sync">Every new text copy on this PC is also offered to the connected phone.</string>
+    <string name="desktop_clip_from_phone">From the phone to this PC</string>
+    <string name="desktop_clip_from_off">The phone cannot change the clipboard of this PC.</string>
+    <string name="desktop_clip_from_button">On your phone: Tools, Clipboard, Send to PC, or share text to SysWatch.</string>
+    <string name="desktop_clip_from_sync">The phone may also send what it copied by itself, when that is turned on in its settings.</string>
+    <string name="desktop_clip_mode_off">Off</string>
+    <string name="desktop_clip_mode_button">Button</string>
+    <string name="desktop_clip_mode_sync">Sync</string>
+    <string name="desktop_clip_filters">What sync leaves out</string>
+    <string name="desktop_clip_filters_note">A button press is your own choice and is not filtered by these.</string>
+    <string name="desktop_clip_skip_secrets">Skip passwords and codes</string>
+    <string name="desktop_clip_skip_secrets_hint">One word that mixes letters and digits, or 4 to 8 digits. Web addresses still go.</string>
+    <string name="desktop_clip_links_only">Links only</string>
+    <string name="desktop_clip_links_only_hint">Sync only text that is a single web address.</string>
+    <string name="desktop_clip_sync_max">Longest text synced</string>
+    <string name="desktop_clip_characters">characters</string>
+    <string name="desktop_clip_private">Include private copies</string>
+    <string name="desktop_clip_private_hint">What Windows marks private, as password managers do, is otherwise never sent.</string>
+    <string name="desktop_clip_note">Text only, 64 KB at most. Local mode is not encrypted and a clipboard can hold passwords: use a network you trust, or Tailscale.</string>
+    <string name="desktop_clip_send">Send clipboard to phone</string>
+    <string name="desktop_clipcard_title">From your phone</string>
+    <string name="desktop_clipcard_copy">Copy</string>
+    <string name="desktop_clipcard_copied">Copied</string>
+    <string name="desktop_clipcard_undo">Undo</string>
+    <string name="desktop_clipcard_view">View all</string>
+    <string name="desktop_clipcard_less">Show less</string>
+    <string name="desktop_clipcard_close">Close</string>
+    <string name="desktop_clipcard_count">%1$d of %2$d</string>
+    <string name="desktop_clipcard_prev">Previous</string>
+    <string name="desktop_clipcard_next">Next</string>
+    <string name="desktop_clip_show">Show what the phone sends</string>
+    <string name="desktop_clip_show_hint">A small card on the screen with the text, to copy it or read it in full.</string>
+    <string name="desktop_clip_show_sync">Also for text it syncs by itself</string>
+    <string name="desktop_clip_show_sync_hint">It is copied on arrival as before; the card says so and can undo it.</string>
+    <string name="desktop_clip_card_secs">The card closes after</string>
+    <string name="desktop_clip_card_15">15 seconds</string>
+    <string name="desktop_clip_card_30">30 seconds</string>
+    <string name="desktop_clip_card_60">1 minute</string>
+    <string name="desktop_clip_card_until">Only when closed</string>
+    <string name="desktop_window_controls">Window</string>
+    <string name="desktop_window_minimize">Minimize</string>
+    <string name="desktop_window_maximize">Maximize</string>
+    <string name="desktop_window_restore">Restore</string>
+    <string name="desktop_window_close">Close</string>
+    <string name="desktop_clip_tools_lead">Move the text you copied to your phone, once, when you ask.</string>
+    <string name="desktop_clip_tools_off">Sending the clipboard to the phone is off.</string>
+    <string name="desktop_clip_tools_on">Your phone copies it when it arrives, on Local and Tailscale.</string>
+    <string name="desktop_clip_sent">Clipboard sent to your phone</string>
+    <string name="desktop_clip_nothing">The clipboard holds no text to send</string>
+    <string name="desktop_clip_private_refused">This was copied as private, so it was not sent</string>
+    <string name="desktop_clip_too_large">Too long to send: 64 KB of text at most</string>
+    <string name="desktop_clip_off">Sending the clipboard to the phone is off (Settings, Phone access)</string>
+    <string name="desktop_clip_no_phone">No phone is connected</string>
+    <string name="desktop_clip_failed">The clipboard could not be read</string>
+    <!-- About: the link that shows the licence, and the title of its dialog (the licence text itself stays in English) -->
+    <string name="desktop_about_licence">Licence</string>
+    <string name="desktop_about_licence_title">SysWatch licence</string>
+    <string name="desktop_jobs_kind_text">Type text</string>
+    <string name="desktop_jobs_kind_script">Run a script</string>
+    <string name="desktop_jobs_kind_system">PC action</string>
+    <string name="desktop_jobs_kind_sequence">Several steps</string>
+    <string name="desktop_jobs_kind_run_hint">A program or a command line.</string>
+    <string name="desktop_jobs_kind_open_hint">A file, a folder, an app or a web address.</string>
+    <string name="desktop_jobs_kind_keys_hint">A key combination, or a few in a row.</string>
+    <string name="desktop_jobs_kind_text_hint">A saved snippet, typed into the window in front.</string>
+    <string name="desktop_jobs_kind_script_hint">A PowerShell, batch or Python file.</string>
+    <string name="desktop_jobs_kind_system_hint">Volume, mute, lock, sleep, display off.</string>
+    <string name="desktop_jobs_kind_sequence_hint">Some of the others, one after the other.</string>
+    <string name="desktop_jobs_kind_change">Change</string>
+    <string name="desktop_jobs_text">Text to type</string>
+    <string name="desktop_jobs_text_note">Typed as characters into whatever window is in front when it runs. The phone never sees it.</string>
+    <string name="desktop_jobs_script">Script file</string>
+    <string name="desktop_jobs_script_note">The full path of a .ps1, .bat, .cmd or .py file.</string>
+    <string name="desktop_jobs_bad_script">That is not a .ps1, .bat, .cmd or .py file.</string>
+    <string name="desktop_jobs_args">Arguments</string>
+    <string name="desktop_jobs_dir">Start in</string>
+    <string name="desktop_jobs_dir_placeholder">Your home folder</string>
+    <string name="desktop_jobs_shown">Show a window while it runs</string>
+    <string name="desktop_jobs_action">Action</string>
+    <string name="desktop_jobs_action_volume">Set the volume</string>
+    <string name="desktop_jobs_action_mute">Mute</string>
+    <string name="desktop_jobs_action_unmute">Unmute</string>
+    <string name="desktop_jobs_action_mic_mute">Mute the microphone</string>
+    <string name="desktop_jobs_action_mic_unmute">Unmute the microphone</string>
+    <string name="desktop_jobs_action_lock">Lock the PC</string>
+    <string name="desktop_jobs_action_sleep">Put the PC to sleep</string>
+    <string name="desktop_jobs_action_display_off">Turn the display off</string>
+    <string name="desktop_jobs_volume">Volume, 0 to 100</string>
+    <string name="desktop_jobs_keys_record">Record keys</string>
+    <string name="desktop_jobs_keys_recording">Press the combination now. Esc stops.</string>
+    <string name="desktop_jobs_keys_many_note">Several in a row: put a comma between them, like ctrl+c, alt+tab, ctrl+v.</string>
+    <string name="desktop_jobs_target_many_note">Several web addresses, one per line, open as tabs.</string>
+    <string name="desktop_jobs_open_with">Open with</string>
+    <string name="desktop_jobs_browser_default">Default browser</string>
+    <string name="desktop_jobs_profile">Profile</string>
+    <string name="desktop_jobs_profile_any">Whichever opens</string>
+    <string name="desktop_jobs_window">Window</string>
+    <string name="desktop_jobs_window_tab">A new tab</string>
+    <string name="desktop_jobs_window_new">A new window</string>
+    <string name="desktop_jobs_window_private">A private window</string>
+    <string name="desktop_jobs_fallback">%1$s was not found, so it opened in your default browser.</string>
+    <string name="desktop_jobs_steps">Steps</string>
+    <string name="desktop_jobs_step_add">Add a step</string>
+    <string name="desktop_jobs_step_remove">Remove step %1$d</string>
+    <string name="desktop_jobs_step_kind">Step %1$d: what it does</string>
+    <string name="desktop_jobs_step_what">Step %1$d: command, target, keys or text</string>
+    <string name="desktop_jobs_step_wait">Then wait, seconds</string>
+    <string name="desktop_jobs_need_steps">Add at least one step that does something.</string>
+    <string name="desktop_jobs_group">Group</string>
+    <string name="desktop_jobs_group_placeholder">Work, Games (optional)</string>
+    <string name="desktop_jobs_group_none">No group</string>
+    <string name="desktop_jobs_icons_find">Search icons</string>
+    <string name="desktop_jobs_icon_none">No icon has that name.</string>
+    <string name="desktop_jobs_icon_own">Your picture</string>
+    <string name="desktop_jobs_icon_own_note">PNG, JPG, ICO or SVG. It is stored as a small picture on this PC.</string>
+    <string name="desktop_jobs_icon_own_failed">That picture could not be used.</string>
+    <string name="desktop_jobs_icon_program">Its own icon</string>
+    <string name="desktop_jobs_icon_program_none">Windows has no icon for this. Check the path first.</string>
+    <string name="desktop_jobs_pick_app">Pick an app</string>
+    <string name="desktop_jobs_pick_search">Search the Start menu</string>
+    <string name="desktop_jobs_pick_loading">Reading the Start menu.</string>
+    <string name="desktop_jobs_pick_none">No app on the Start menu matches.</string>
+    <string name="desktop_jobs_drop_files">That could not be made into a shortcut here. Use Add a shortcut or Pick an app.</string>
+    <string name="desktop_jobs_icon_own_remove">Use an icon instead</string>
+    <string name="desktop_jobs_show_phone">Show on the phone</string>
+    <string name="desktop_jobs_show_phone_body">Off: it stays a button on this PC only.</string>
+    <string name="desktop_jobs_hidden">Not on the phone</string>
+    <string name="desktop_jobs_try">Try it</string>
+    <string name="desktop_jobs_try_ok">It ran.</string>
+    <string name="desktop_jobs_try_failed">It did not work.</string>
+    <string name="desktop_jobs_duplicate">Duplicate</string>
+    <string name="desktop_jobs_copy_of">%1$s, copy</string>
+    <string name="desktop_jobs_move_hint">Drag it to move it, or hold Alt and press an arrow key.</string>
+    <string name="desktop_jobs_export">Export</string>
+    <string name="desktop_jobs_import">Import</string>
+    <string name="desktop_jobs_import_title">Import these shortcuts?</string>
+    <string name="desktop_jobs_import_body">A file like this holds commands that run on this PC. Read what each one does before you add them.</string>
+    <string name="desktop_jobs_import_yes">Add them</string>
+    <string name="desktop_jobs_import_bad">That file is not a list of SysWatch shortcuts.</string>
+    <string name="desktop_jobs_imported">Shortcuts added: %1$d</string>
+    <string name="desktop_jobs_from_phone">From the phone</string>
+    <string name="desktop_jobs_deleted">%1$s was deleted from the phone.</string>
+    <string name="desktop_jobs_undo">Undo</string>
+    <string name="desktop_jobs_restore">Restore the starter shortcuts</string>
+    <string name="desktop_jobs_restore_body">Adds back Task Manager, Screenshot, Downloads and Lock this PC if you removed them. Nothing else changes.</string>
+    <string name="desktop_jobs_restored">Shortcuts added back: %1$d</string>
+    <string name="desktop_jobs_starter_task_manager">Task Manager</string>
+    <string name="desktop_jobs_starter_screenshot">Screenshot</string>
+    <string name="desktop_jobs_starter_downloads">Downloads</string>
+    <string name="desktop_jobs_starter_lock">Lock this PC</string>
+    <string name="desktop_jobs_icon_bell">Bell</string>
+    <string name="desktop_jobs_icon_shield">Shield</string>
+    <string name="desktop_jobs_icon_activity">Activity</string>
+    <string name="desktop_jobs_icon_timer">Timer</string>
+    <string name="desktop_jobs_icon_stopwatch">Stopwatch</string>
+    <string name="desktop_jobs_icon_clock">Clock</string>
+    <string name="desktop_jobs_icon_pencil">Pencil</string>
+    <string name="desktop_jobs_icon_trash">Bin</string>
+    <string name="desktop_jobs_icon_heart">Heart</string>
+    <string name="desktop_jobs_icon_star">Star</string>
+    <string name="desktop_jobs_icon_keyboard">Keyboard</string>
+    <string name="desktop_jobs_icon_window">Window</string>
+    <string name="desktop_jobs_icon_eye">Eye</string>
+    <string name="desktop_jobs_icon_clipboard">Clipboard</string>
+    <string name="desktop_jobs_icon_phone">Phone</string>
+    <string name="desktop_jobs_icon_gear">Gear</string>
+    <string name="desktop_jobs_icon_sliders">Sliders</string>
+    <string name="desktop_jobs_icon_pause">Pause</string>
+    <string name="desktop_jobs_icon_check">Tick</string>
+    <string name="desktop_jobs_icon_alert">Warning</string>
+    <string name="desktop_jobs_icon_external">Link</string>
+    <string name="desktop_jobs_icon_lock">Lock</string>
+    <string name="desktop_jobs_icon_moon">Moon</string>
+    <string name="desktop_jobs_icon_sun">Sun</string>
+    <string name="desktop_jobs_icon_monitor">Screen</string>
+    <string name="desktop_jobs_icon_speaker">Speaker</string>
+    <string name="desktop_jobs_icon_mute">Muted speaker</string>
+    <string name="desktop_jobs_icon_mic">Microphone</string>
+    <string name="desktop_jobs_icon_camera">Camera</string>
+    <string name="desktop_jobs_icon_image">Picture</string>
+    <string name="desktop_jobs_icon_film">Film</string>
+    <string name="desktop_jobs_icon_headphones">Headphones</string>
+    <string name="desktop_jobs_icon_mail">Mail</string>
+    <string name="desktop_jobs_icon_chat">Chat</string>
+    <string name="desktop_jobs_icon_calendar">Calendar</string>
+    <string name="desktop_jobs_icon_note">Note</string>
+    <string name="desktop_jobs_icon_book">Book</string>
+    <string name="desktop_jobs_icon_file">File</string>
+    <string name="desktop_jobs_icon_download">Download</string>
+    <string name="desktop_jobs_icon_upload">Upload</string>
+    <string name="desktop_jobs_icon_search">Search</string>
+    <string name="desktop_jobs_icon_home">Home</string>
+    <string name="desktop_jobs_icon_user">Person</string>
+    <string name="desktop_jobs_icon_cart">Cart</string>
+    <string name="desktop_jobs_icon_cloud">Cloud</string>
+    <string name="desktop_jobs_icon_database">Database</string>
+    <string name="desktop_jobs_icon_bolt">Bolt</string>
+    <string name="desktop_jobs_icon_wrench">Wrench</string>
+    <string name="desktop_jobs_icon_bug">Bug</string>
+    <string name="desktop_jobs_icon_key">Key</string>
+    <string name="desktop_jobs_icon_calculator">Calculator</string>
+    <string name="desktop_jobs_icon_printer">Printer</string>
+    <string name="desktop_jobs_icon_wifi">Wi-Fi</string>
+    <!-- Hardware detail on the tiles (section 6) -->
+    <string name="desktop_disk_removable">Removable</string>
+    <string name="desktop_battery_capacity">Capacity</string>
+    <string name="desktop_battery_capacity_value">%1$s of %2$s Wh</string>
+    <string name="desktop_jobs_more_aria">More for %1$s</string>
+    <string name="desktop_jobs_menu_edit">Edit</string>
+    <string name="desktop_jobs_move_to">Move to group</string>
+    <!-- The notice when a pomodoro's phase ends: what ended and what starts ({n} is the round) -->
+    <string name="desktop_pomodoro_focus_over">Focus {n} of 4 is over. Take a 5 minute break.</string>
+    <string name="desktop_pomodoro_last_focus_over">Focus 4 of 4 is over. Take a 15 minute break.</string>
+    <string name="desktop_pomodoro_break_over">The break is over. Focus {n} of 4 starts now.</string>
+    <string name="desktop_pomodoro_done">The long break is over. This pomodoro is finished.</string>
+    <string name="desktop_jobs_failed_short">Failed</string>
+    <string name="desktop_claude_prompt">Send prompts from the phone</string>
+    <string name="desktop_claude_prompt_hint">Wi-Fi and Tailscale, never through the cloud.</string>
+    <string name="desktop_claude_prompt_needs">Turn on Answer Claude Code prompts first.</string>
+    <string name="desktop_claude_prompt_body">A prompt is free text that Claude Code acts on, with everything it may do on this PC: the strongest thing the phone can do. It is taken over Wi-Fi and Tailscale, never through the cloud, at most 6 a minute. Someone on your Wi-Fi who learns the pairing code could also send prompts. Claude Code still asks before it runs anything, unless a session is in a mode that skips asking. While Claude Code works, the prompt waits and is handed over when the step ends; otherwise it is typed into the session\'s terminal. The phone sees a session\'s mode and cannot change it. Tools lists what was sent, without the text.</string>
+    <string name="desktop_claude_phone_title">Claude Code, from the phone</string>
+    <string name="desktop_claude_phone_lead">Prompts your phone sent to Claude Code. The text is not kept.</string>
+    <string name="desktop_claude_phone_empty">Nothing sent yet.</string>
+    <string name="desktop_claude_phone_row">Prompt, %1$s characters</string>
+    <string name="desktop_claude_phone_typed">Typed into the session</string>
+    <string name="desktop_claude_phone_queued">Waited for the step to end</string>
+    <string name="desktop_look_fluent">Fluent</string>
+    <string name="desktop_look_fluent_body">Light and plain, like Windows 11 settings.</string>
+    <string name="desktop_look_bench">Bench</string>
+    <string name="desktop_look_bench_body">Graphite with amber readouts and thin rules, like an instrument bench at night.</string>
+    <!-- 0.6.0, NEXT item 11: administrator rights granted once (Settings, Phone access, What the phone may do) -->
+    <string name="desktop_elevated">Allow tasks that need administrator rights</string>
+    <string name="desktop_elevated_hint">The phone may end a task that runs as administrator and stop a service. Windows asks once.</string>
+    <string name="desktop_elevated_body">Turning this on asks Windows once, with its own administrator prompt, to add a task named SysWatch elevated helper to Task Scheduler. It is offered only when SysWatch is installed for all users, in a folder that no program running as you can change. When the phone asks to end a task that runs as administrator, or to stop a service, SysWatch starts that helper: it does that one thing and exits. It can do only those two things, and never touches a service that keeps Windows secure, up to date, on the network or running. Any program running as your Windows account could start the helper too, and it would still only do those two things. It also needs Controls from the phone and the process list. Every use is listed in Tools. Turning this off removes the task.</string>
+    <string name="desktop_elevated_missing">The helper task is no longer in Task Scheduler. Turn this on again to add it back.</string>
+    <string name="desktop_elevated_dialog_title">Allow tasks that need administrator rights?</string>
+    <string name="desktop_elevated_dialog_body">Windows asks you once to let SysWatch add its helper task. After that, while Controls from the phone is on, the phone can end tasks that run as administrator and stop services that are not protected, without asking again.</string>
+    <string name="desktop_elevated_dialog_risk">Any program running as your Windows account could start the helper too. It only ever ends a task or stops a service that is not protected.</string>
+    <string name="desktop_elevated_grant">Grant</string>
+    <string name="desktop_elevated_decline">Decline</string>
+    <string name="desktop_elevated_err_declined">The Windows prompt was declined. Nothing was changed.</string>
+    <string name="desktop_elevated_err_other_account">The prompt was approved with another account. The helper has to run as your own account, and that account has to be an administrator.</string>
+    <string name="desktop_elevated_err_failed">Windows did not add the helper task.</string>
+    <string name="desktop_elevated_err_still_there">The helper task could not be removed. SysWatch no longer uses it; you can delete SysWatch elevated helper in Task Scheduler.</string>
+    <string name="desktop_elevated_on">Administrator rights granted to the helper</string>
+    <string name="desktop_elevated_uses_title">With administrator rights</string>
+    <string name="desktop_elevated_uses_lead">What the phone did through the helper since SysWatch started.</string>
+    <string name="desktop_elevated_uses_empty">Nothing yet.</string>
+    <string name="desktop_elevated_use_kill">End task</string>
+    <string name="desktop_elevated_use_service">Stop service</string>
+    <string name="desktop_elevated_out_done">done</string>
+    <string name="desktop_elevated_out_protected">refused, protected</string>
+    <string name="desktop_elevated_out_gone">not found</string>
+    <string name="desktop_elevated_out_failed">failed</string>
+    <string name="desktop_elevated_out_unavailable">the helper did not start</string>
+    <string name="desktop_elevated_stale">SysWatch was updated, so the helper was switched off: it would still be the old version. Grant again to use this one; Windows asks once.</string>
+    <string name="desktop_elevated_port">Not in use now: the helper works only while Phone access uses the default port, 47800.</string>
+    <string name="desktop_elevated_leftover">An older helper task is still in Task Scheduler and is not used. Remove it; Windows asks once.</string>
+    <string name="desktop_elevated_remove">Remove the old task</string>
+    <string name="desktop_elevated_grant_again">Grant again</string>
+    <string name="desktop_elevated_err_copy">The helper could not be copied into its locked folder in Program Files. Nothing was changed.</string>
+    <string name="desktop_elevated_unavailable">Not available: needs SysWatch installed for all users, or a signed build.</string>
+    <!-- 0.6.0, NEXT item 2: several files were dropped onto the Shortcuts card -->
+    <string name="desktop_jobs_drop_one">One at a time: the first one is in the form.</string>
+    <!-- 0.6.0, NEXT item 1: the Paper and Mono looks -->
+    <string name="desktop_look_paper">Paper</string>
+    <string name="desktop_look_paper_body">A printed log sheet: warm paper, ink, serif figures and ruled lines instead of cards.</string>
+    <string name="desktop_look_mono">Mono</string>
+    <string name="desktop_look_mono_body">Strict monochrome and dense: dividers only, one colour for what is live.</string>
+    <!-- 0.6.0, NEXT item 8: weather on the desktop (Settings, Readings, and a line on Overview) -->
+    <string name="desktop_weather_group">Weather</string>
+    <string name="desktop_weather_lead">A line on Overview for a town you type. Off until you pick one; your location is never read.</string>
+    <string name="desktop_weather_search_label">Town</string>
+    <string name="desktop_weather_search">Search</string>
+    <string name="desktop_weather_results">Towns found</string>
+    <string name="desktop_weather_none_found">No town by that name.</string>
+    <string name="desktop_weather_failed">Open-Meteo could not be reached. Try again in a moment.</string>
+    <string name="desktop_weather_remove">Remove</string>
+    <string name="desktop_weather_fahrenheit">Fahrenheit</string>
+    <string name="desktop_weather_fahrenheit_hint">Temperatures in °F instead of °C.</string>
+    <string name="desktop_weather_privacy">The town\'s coordinates and this PC\'s internet address reach Open-Meteo, nothing else. Weather data by Open-Meteo.com (CC BY 4.0).</string>
+    <string name="desktop_weather_none">No weather for %1$s right now</string>
+    <string name="desktop_weather_aria">Weather in %1$s: %2$s, %3$s</string>
+    <string name="desktop_weather_highlow">high %1$s°, low %2$s°</string>
+    <string name="desktop_sky_clear">Clear</string>
+    <string name="desktop_sky_partly">Partly cloudy</string>
+    <string name="desktop_sky_cloudy">Cloudy</string>
+    <string name="desktop_sky_fog">Fog</string>
+    <string name="desktop_sky_drizzle">Drizzle</string>
+    <string name="desktop_sky_rain">Rain</string>
+    <string name="desktop_sky_snow">Snow</string>
+    <string name="desktop_sky_storm">Thunderstorm</string>
 </resources>

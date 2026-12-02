@@ -7,6 +7,59 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.6.0] · Unreleased
+
+Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separately; Claude Code, the clipboard, shortcuts, the mixer and the process tree need both.
+
+### Added
+
+**Both apps**
+- Claude Code on the phone: your sessions as cards, each conversation with its subagents and background tasks, and Allow or Deny for a permission prompt. Wi-Fi and Tailscale only, never through the cloud.
+- Type a prompt to a Claude Code session from the phone, behind one switch on the PC. A session started before SysWatch set up its hooks can only be watched.
+- Claude Code usage read from the transcripts on the PC (no tokens spent), and the 5-hour and weekly limits as rings on the phone.
+- Clipboard between the PC and the phone: off, a button, or sync, each way on its own.
+- Shortcuts you make on the PC and start from the phone: seven kinds, your own name, icon and colour, groups, search, and delete or reorder from the phone.
+- A process tree: what a program started and the services it hosts, each with its own icon, and End for the whole tree. Windows' own processes are hidden and never ended.
+- A volume mixer for each app playing sound, the microphone's mute, display on, and pomodoro on the timers.
+- Weather for a town you type, from Open-Meteo: one line on the PC's Overview, and on the phone a sheet from Overview and three weather faces. Off until you pick a town.
+
+**Android**
+- A Claude tab: the conversation in Claude Code's own console colours, pictures Claude read as thumbnails, and an animated buddy that follows the session. Tap it and it flies out to say hi.
+- A Claude Code prompt arrives as a notification with Allow and Deny, also on the lock screen.
+- Live updates in the status bar on Android 16: a running timer, a PC alert or Claude Code at work.
+- Glass everywhere: the tab bar is a floating glass pill you can hold and slide like a lens, and headers, sheets and dialogs are glass too. A Motion setting (Full, Reduced, Off) covers all of it.
+- Over forty standby faces in eight collections: new Claude faces (Workstation, Buddy, Sessions board, Usage), weather faces (Sky, Forecast, Scene) and an Essentials filter.
+- Build your own standby face on a grid: clock, date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures. Save, duplicate, export and delete.
+- Weather with a photo of your town where a free one exists (a drawn sky otherwise), or your location read once when you tap Use my location.
+- The Your PC card: the Windows account picture, the PC's name, user and Windows version, how it is connected, its specs, and Unpair.
+- Quick tools: pin shortcuts, timers, the mixer, the clipboard, power, now playing and weather to the top of Overview.
+- Four home screen widgets (Rings, Bars, Numbers, Trace), each its own entry in the launcher's list, so several can sit on the home screen at once.
+- Custom timers on scroll wheels, What's new once after each update, and a Connected moment after pairing.
+
+**Desktop**
+- Four more looks: Fluent, Bench, Paper and Mono, seven in all.
+- Administrator rights, granted once: end a task that needs them and stop a third-party service from the phone. Offered only when SysWatch is installed for all users in Program Files.
+- Shortcuts: pick an app from the Start menu, take a program's own icon, or drop a link, file, folder, program or .lnk onto the card. Up to 200, with export and import.
+- Four styles for the timer window.
+- A versions list in Settings with what each release changed.
+- Settings back themselves up: the last 3 good copies plus a mirror, and a broken file is restored at start. Uninstalling keeps them unless you tick delete app data.
+
+### Changed
+- Android: new installs start in the Classic style and the Ledger layout. Installs already set up keep theirs.
+- Android: Settings in four groups (Your PC, How it looks, How it behaves, This app), and the PC offline screen shows the PC asleep.
+- Android: Network, Thermals, Traces, Pulse and Pixel faces redrawn, and each face remembers its own font.
+- Desktop: the main window has its own title bar with minimize, maximize and close, in every look.
+- Desktop: Settings is reorganised so each setting has one place.
+- Desktop: SysWatch for Windows is under the SysWatch Freeware Licence instead of MIT.
+
+### Fixed
+- Android: a cold start no longer fails when Android 12 or newer refuses to start the background service.
+- Android: a part of the PC's message the app does not understand is skipped instead of stopping the readings.
+- Desktop: the pairing code and the Claude Code hook secret are kept in Windows Credential Manager, so pairing survives restarts, updates and reinstalls.
+- Desktop: Start with Windows keeps the choice made in setup, and Settings shows what Windows really has.
+- Desktop: the connection to the phone stays up through restarts of SysWatch, and every exit is logged with its reason.
+- Security fixes from two reviews, all fixed: wrong pairing codes are limited per address, discovery no longer confirms a guess, and ending a process checks its start time and refuses Windows' critical processes.
+
 ## [0.5.0] · 2026-11-19
 
 Desktop 0.5.0 and Android 1.4.0. The Android version reaches Google Play separately and carries everything listed under 1.3.0 below, which was never published there. The tools need both.

@@ -1,0 +1,72 @@
+SysWatch Freeware Licence
+Version 1.0, 30 November 2026
+
+Copyright (c) 2026 DevLune Studio (https://devlune.in)
+Sidharth <sidharth@devlune.in>
+Ritam Sarkar <ritam.sarkar@devlune.in>
+
+"SysWatch" means the SysWatch app for Windows as DevLune Studio publishes it:
+the installer, the files it installs, and the documentation that comes with
+them. "You" means the person or organisation using it.
+
+1. Free to use
+You may install and use SysWatch at no cost, on any number of devices you own
+or manage, for personal or commercial purposes.
+
+2. Sharing
+You may give other people the unmodified installer, exactly as DevLune Studio
+published it, as long as you do not charge for it and this licence stays with
+it. The official download is https://syswatch.devlune.in.
+
+3. What you may not do
+You may not:
+  a. sell, rent or sublicense SysWatch, or charge for access to it;
+  b. modify it, or share a modified copy;
+  c. reverse engineer, decompile or disassemble it, except where the law
+     gives you that right whatever this licence says;
+  d. remove or change any copyright, trademark or licence notice;
+  e. present it as your own work, or bundle it with another product in a way
+     that suggests DevLune Studio endorses that product.
+
+4. Ownership
+SysWatch is licensed, not sold. DevLune Studio keeps all rights that this
+licence does not give you.
+
+5. Third-party components
+SysWatch includes open-source components. Each one stays under its own
+licence, and nothing here takes away rights that licence gives you for that
+component.
+
+6. Names and marks
+"SysWatch" and "DevLune", and their logos, may be used to refer to the app
+and for nothing else. Hardware vendor names and logos shown inside the app
+belong to their owners.
+
+7. Your data
+How SysWatch handles data is described at https://devlune.in/privacy.
+
+8. No warranty
+SysWatch is provided "as is", without warranty of any kind, express or
+implied, including fitness for a particular purpose. Readings come from your
+hardware and its drivers and can be wrong: do not rely on them where a wrong
+reading could cause harm or damage.
+
+9. Liability
+To the extent the law allows, DevLune Studio and the people who made SysWatch
+are not liable for any loss or damage arising from its use, or from not being
+able to use it.
+
+10. Ending
+Your rights under this licence end if you break its terms. If that happens,
+stop using SysWatch and remove it.
+
+11. Other versions
+A copy of SysWatch that came with a different licence stays under the licence
+it came with. This licence covers the copy it comes with.
+
+12. Law
+This licence is governed by the laws of India. The courts at Hyderabad,
+Telangana have jurisdiction, unless the consumer law where you live gives you
+the right to a court there.
+
+Questions: sidharth@devlune.in

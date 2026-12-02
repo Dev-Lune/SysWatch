@@ -1,3 +1,46 @@
+# SysWatch 0.6.0 release notes
+
+**Released:** not yet · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.5.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
+
+## Download
+
+| File | For |
+|---|---|
+| `SysWatch_0.6.0_x64-setup.exe` | Most people. Run it and follow the installer. |
+| `SysWatch_0.6.0_x64_en-US.msi` | IT-managed PCs that need an MSI. |
+
+Windows SmartScreen will warn that the installer is unrecognised, because it is not code signed yet. Choose **More info**, then **Run anyway**.
+
+## What is new since 0.5.0
+
+- **Claude Code on your phone.** See every session on the PC as a card, read the conversation in Claude Code's own console colours, follow subagents and background tasks, and answer a permission prompt with Allow or Deny, also from the lock screen. Type the next prompt from the phone if you switch that on. Usage and the 5-hour and weekly limits show as rings; no tokens are spent reading them.
+- **Clipboard both ways.** Off, a button, or sync, each way on its own.
+- **Shortcuts.** Make them on the PC (apps from the Start menu, links, files, folders, programs, seven kinds in all) and start them from the phone.
+- **Process tree.** See what a program started and end the whole tree. Windows' own processes are hidden and never ended.
+- **Mixer and microphone.** Volume for each app playing sound, the microphone's mute, display on, and pomodoro on the timers.
+- **Weather.** Type a town in Settings: one line on the PC's Overview, a sheet and three standby faces on the phone. Off until you pick one.
+- **Seven looks** on the PC: glass, Bold light, Bold dark, Fluent, Bench, Paper and Mono. The window has its own title bar.
+- **On the phone:** glass everywhere with a Motion setting, over forty standby faces including Claude faces and one you build yourself, the Your PC card, quick tools on Overview, four home screen widgets, and live updates in the status bar on Android 16.
+- **Settings look after themselves.** The last 3 good copies plus a mirror are kept, and a broken file is restored at start. The pairing now survives restarts, updates and reinstalls.
+- **Security.** Two reviews of the PC app, every finding fixed. Wrong pairing codes are limited per address, and ending a process checks that it is still the same process.
+
+Claude Code, the clipboard, shortcuts, the mixer and the process tree work in Local and Tailscale mode only. Nothing about them goes through the cloud.
+
+The full list is in the [changelog](./CHANGELOG.md).
+
+## Updating
+
+Install 0.6.0 over the old version. Your settings are kept.
+
+- **Pair once more in Local mode.** The pairing is now kept in Windows Credential Manager. The first start of 0.6.0 makes that entry, which in Local mode means a new pairing code once. Scan it with the phone; from then on pairing survives restarts, updates and reinstalls.
+- **Claude Code.** Nothing changes until you turn it on. Showing sessions only reads files Claude Code already writes. Answering prompts (Settings, Phone access, Claude Code: **Install hooks**, or the switch **Answer Claude Code prompts**) adds SysWatch's hooks and a status line to Claude Code's settings file (`~/.claude/settings.json`); your other hooks are left alone and a backup is kept. The status line reads "SysWatch: 5h N%, week N%" at the bottom of every Claude Code window; that is how the limit figures reach SysWatch. If you already had a status line, SysWatch runs it and shows its output unchanged. **Remove** in the same place takes everything out again and puts your own status line back; so does uninstalling. The hooks affect every Claude Code session on the PC, so turn this on when no long Claude Code job is running. A session started before the hooks were added can only be watched.
+- **Administrator rights** for ending protected tasks are offered only when SysWatch is installed for all users in Program Files. On an install for one user the switch says why it is not available.
+- **Licence.** SysWatch for Windows is now under the [SysWatch Freeware Licence](./LICENSE): free to use and share unmodified, not to sell or modify.
+
+**Claude Code, the clipboard, shortcuts, the mixer, the process tree and weather on the phone need Android app 1.5.0**, which reaches Google Play separately. Everything else works with the Android app you have.
+
+---
+
 # SysWatch 0.5.0 release notes
 
 **Released:** 19 Nov 2026 · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.4.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
