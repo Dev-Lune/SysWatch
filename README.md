@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./images/feature-graphic.png" alt="SysWatch: your PC, on your phone" width="880">
+  <img src="./images/readme-hero-15.png" alt="SysWatch: your PC, live on your phone. The Windows app beside two phones showing the Overview and the Workstation face" width="880">
 </p>
 
 <h1 align="center">SysWatch</h1>
 
 <p align="center">
-  <b>Your PC's gauges, on your phone.</b> &nbsp;·&nbsp; <a href="https://syswatch.devlune.in"><b>syswatch.devlune.in</b></a><br>
-  A small desktop app reads your CPU, GPU, memory, network, storage and battery.<br>
-  Your phone shows them live, and tells you when one crosses a limit you set.<br>
-  On Wi-Fi or Tailscale it can also follow and answer your Claude Code sessions.
+  <b>Your PC, live on your phone.</b> &nbsp;·&nbsp; <a href="https://syswatch.devlune.in"><b>syswatch.devlune.in</b></a><br>
+  A small Windows app reads your CPU, GPU, temperatures, memory, network, storage and battery.<br>
+  A native Android app shows them live, stands on your desk as a second screen and tells you when something runs hot.<br>
+  One scan of a QR code to pair. Free, no ads, no account.
 </p>
 
 <p align="center">
@@ -28,16 +28,16 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./images/store-01-overview.png" alt="Overview screen with a large CPU reading and its graph" width="210"><br><sub><b>Live readings</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-02-alerts.png" alt="Alert editor" width="210"><br><sub><b>Alerts</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-03-settings.png" alt="Settings with the list of six styles" width="210"><br><sub><b>Your style</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-04-standby.png" alt="Faces tab with the five collections of standby faces" width="210"><br><sub><b>Standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-01-overview.png" alt="Overview in the Crafted card style" width="210"><br><sub><b>Live readings</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-02-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a prompt to allow or deny" width="210"><br><sub><b>Your coding agents</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-03-faces.png" alt="Ink, Vinyl and Bauhaus standby faces" width="210"><br><sub><b>Over 40 faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-04-claude.png" alt="Workstation and Usage faces for Claude Code" width="210"><br><sub><b>Claude Code faces</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./images/store-05-playing.png" alt="Poster, Vinyl and Glossy music faces showing what the PC is playing" width="210"><br><sub><b>Now playing</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-06-art.png" alt="Ink, Bauhaus and Blocks art faces" width="210"><br><sub><b>Art faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-07-tools.png" alt="Tools tab with a running timer, the full timer face and the power controls" width="210"><br><sub><b>Timers and controls</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store-08-connection.png" alt="Diagram of local, Tailscale and cloud connection" width="210"><br><sub><b>Three ways to connect</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-05-weather.png" alt="Weather screen and the Sky face" width="210"><br><sub><b>Weather</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-06-tools.png" alt="Tools tab with timers, the mixer and shortcuts" width="210"><br><sub><b>Tools</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-07-look.png" alt="Overview in light and dark" width="210"><br><sub><b>Light or dark</b></sub></td>
+    <td align="center" width="25%"><img src="./images/store15-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
   </tr>
 </table>
 
@@ -152,7 +152,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
     <td width="50%" valign="top">
       <h3>A second screen on your desk</h3>
       <ul>
-        <li>Over forty standby faces in eight collections, portrait and landscape, including Claude faces, weather faces and one you build yourself</li>
+        <li>Over forty standby faces in eight collections, portrait and landscape, including agent faces, weather faces and one you build yourself</li>
         <li>Now playing: what your PC plays, with its cover, and play, pause and skip from the phone (Local and Tailscale)</li>
         <li>Burn-in protection and auto dim</li>
         <li>Four home screen widgets: Rings, Bars, Numbers and Trace</li>
@@ -161,12 +161,12 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Claude Code on your phone</h3>
+      <h3>Your coding agents on your phone</h3>
       <ul>
-        <li>Every session on the PC as a card, the conversation in Claude Code's own colours</li>
+        <li>Claude Code, Codex and OpenCode: every session as a card, the conversation in the console's own colours</li>
         <li>Allow or Deny a permission prompt, also from the lock screen</li>
-        <li>Type the next prompt, and see your 5-hour and weekly limits</li>
-        <li>Wi-Fi and Tailscale only, never through the cloud, and off until you turn it on</li>
+        <li>Type the next prompt; 5-hour and weekly limits for Claude Code and Codex, tokens and cost for OpenCode</li>
+        <li>Wi-Fi and Tailscale only, never through the cloud, and off until you set it up in Settings, Agents</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -206,8 +206,8 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
 ## Privacy, plainly
 
 - **No account.** A 6-character pairing code is the only thing linking phone and PC.
-- **Read only, unless you allow more.** The phone can see readings. In Local and Tailscale mode it can also play, pause and skip media and share timers (both on by default), and, only if you switch them on in Settings on the PC, change the volume, end a process, start a job or shortcut you saved, share the clipboard, and watch and answer Claude Code. It cannot run anything you did not save on the PC yourself, and Windows' own processes are hidden from it.
-- **Claude Code** conversations can hold code and secrets. They reach the phone only in Local and Tailscale mode, never through the cloud; on Wi-Fi use a network you trust.
+- **Read only, unless you allow more.** The phone can see readings. In Local and Tailscale mode it can also play, pause and skip media and share timers (both on by default), and, only if you switch them on in Settings on the PC, change the volume, end a process, start a job or shortcut you saved, share the clipboard, and watch and answer Claude Code, Codex and OpenCode. It cannot run anything you did not save on the PC yourself, and Windows' own processes are hidden from it.
+- **Agent** conversations (Claude Code, Codex, OpenCode) can hold code and secrets. They reach the phone only in Local and Tailscale mode, never through the cloud; on Wi-Fi use a network you trust.
 - **Local mode** keeps readings on your own network. It is not encrypted there, so use it on networks you trust, or over Tailscale, which encrypts everything.
 - **Cloud by DevLune** relays readings through DevLune's relay so the phone can reach the PC from anywhere. You never enter any server details.
 - Running program names are not sent unless you switch that on.
@@ -274,5 +274,5 @@ SysWatch is free and has no ads. If it earns a place on your desk:
 
 <p align="center">
   <sub>Made by <a href="https://devlune.in">DevLune</a>, Hyderabad. Crafted in the dark. Shipped to the world.</sub><br>
-  <sub>Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic.</sub>
+  <sub>Claude and Claude Code are trademarks of Anthropic, and Codex is a trademark of OpenAI; SysWatch is not affiliated with Anthropic, OpenAI or OpenCode.</sub>
 </p>

@@ -1,6 +1,6 @@
 # SysWatch feature list
 
-Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, the clipboard, shortcuts, the mixer, the process tree and weather need both.
+Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, the clipboard, shortcuts, the mixer, the process tree and weather need both.
 
 ## Connection
 
@@ -20,11 +20,13 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, the clipboard, shor
 ## Android app 1.5.0
 
 **Tabs**
-- Overview, Faces, Tools and Settings, plus a Claude tab when Claude Code is on the PC (a setting: Auto, Always or Never)
-- The tab bar is a floating glass pill: hold it and it magnifies what is under it as you slide between tabs; the capsule turns Claude orange over the Claude tab
+- Overview, Faces, Tools and Settings, plus an Agents tab when Claude Code, Codex or OpenCode is on the PC (a setting: Auto, Always or Never)
+- The tab bar is a floating glass pill: hold it and it magnifies what is under it as you slide between tabs; the capsule turns Claude orange over the Agents tab
 - Settings in four groups: Your PC, How it looks, How it behaves, This app
 
-**Claude Code** (Wi-Fi and Tailscale, desktop 0.6.0, when allowed on the PC)
+**Agents: Claude Code, Codex and OpenCode** (Wi-Fi and Tailscale, desktop 0.6.0, when set up on the PC)
+- One tab for every agent on the PC, with All, Claude Code, Codex and OpenCode chips; only installed agents show, and one whose hooks or plugin are missing says Needs setup with the steps
+- Codex: sessions, conversations and its usage limits; OpenCode: sessions, tokens and cost, permissions answered allow once or reject
 - Sessions as cards: project, folder, state, model, tokens, age and running tasks, each with the buddy in the pose of its state
 - The conversation in Claude Code's own console colours, with pictures Claude read as thumbnails, subagents as a tree and background tasks with End
 - Allow or Deny a permission prompt from the app or from its notification, also on the lock screen; a notification offers Allow only for a command it shows whole
@@ -107,6 +109,9 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, the clipboard, shor
 - The hooks and a status line go into Claude Code's settings.json, with a backup; your other hooks are left alone, a status line you already had keeps running, and Remove or uninstalling takes SysWatch's part out
 - Typed prompts from the phone: one switch, Wi-Fi and Tailscale only
 - Claude Code usage (totals, per project, per model, by day) and the 5-hour and weekly limits for the phone
+- Settings, Agents: one card per agent (Claude Code, Codex, OpenCode) with its state (Installed, Needs setup, Needs updating, Not on this PC), Install and Remove
+- Codex: sessions, conversations and usage limits read from its own files; Allow, Deny and prompts from the phone through SysWatch's Codex hooks, which Codex asks you to trust in /hooks
+- OpenCode: sessions, tokens and cost; permissions answered allow once or reject, never always, through a small SysWatch plugin
 - Clipboard: off, a button or sync, each way on its own, and a clipboard card
 - Shortcuts in seven kinds with your own name, icon and colour, groups, up to 200, drag to reorder, export and import; pick an app from the Start menu, take a program's own icon, or drop a link, file, folder, program or .lnk onto the card
 - Volume mixer for each app, the microphone's mute, display on, pomodoro and four styles for the timer window
