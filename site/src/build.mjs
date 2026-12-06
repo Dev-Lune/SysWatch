@@ -32,7 +32,7 @@ const LINKS = {
 // One URL per page and language: / and /de for the home page, /install and /de/install
 // for a guide. Each is one .html file (de.html, de/install.html), which Cloudflare's
 // auto-trailing-slash and Vercel's cleanUrls both serve without the extension.
-const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone", "compare", "translate"];
+const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone", "compare", "translate", "security"];
 const HOWTO = new Set(["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone"]); // guides whose steps are also HowTo markup
 const KEYS = ["home", ...GUIDES];
 const prefix = (lang) => (lang === LANGS[0] ? "" : `/${lang}`);

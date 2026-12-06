@@ -8,7 +8,7 @@ import { dirname, join, extname } from "node:path";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ORIGIN = "https://syswatch.devlune.in";
 const LANGS = ["en", "de", "fr", "es", "ru"];
-const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone", "compare", "translate"];
+const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone", "compare", "translate", "security"];
 const HOWTO = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone"];
 const KEYS = ["home", ...GUIDES];
 const pathOf = (lang, key) => (key === "home" ? (lang === "en" ? "/" : `/${lang}`) : `${lang === "en" ? "" : `/${lang}`}/${key}`);

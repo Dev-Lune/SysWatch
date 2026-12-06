@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seguridad: qué hace y envía SysWatch | SysWatch</title>
+<meta name="description" content="Qué ejecuta SysWatch en tu PC, qué llega a tu móvil y a la nube, cómo funciona el emparejamiento, las revisiones hechas y cómo informar de un problema.">
+<link rel="canonical" href="https://syswatch.devlune.in/es/security">
+<link rel="alternate" hreflang="en" href="https://syswatch.devlune.in/security">
+<link rel="alternate" hreflang="de" href="https://syswatch.devlune.in/de/security">
+<link rel="alternate" hreflang="fr" href="https://syswatch.devlune.in/fr/security">
+<link rel="alternate" hreflang="es" href="https://syswatch.devlune.in/es/security">
+<link rel="alternate" hreflang="ru" href="https://syswatch.devlune.in/ru/security">
+<link rel="alternate" hreflang="x-default" href="https://syswatch.devlune.in/security">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#2B44D6">
+<meta name="color-scheme" content="light">
+<link rel="preload" href="/assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=5b52aee7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="application-name" content="SysWatch">
+<meta name="apple-mobile-web-app-title" content="SysWatch">
+<meta name="author" content="DevLune">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SysWatch">
+<meta property="og:title" content="Seguridad: qué hace y envía SysWatch | SysWatch">
+<meta property="og:description" content="Qué ejecuta SysWatch en tu PC, qué llega a tu móvil y a la nube, cómo funciona el emparejamiento, las revisiones hechas y cómo informar de un problema.">
+<meta property="og:url" content="https://syswatch.devlune.in/es/security">
+<meta property="og:image" content="https://syswatch.devlune.in/assets/og/og-es.jpg?v=6461f6eb">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SysWatch: monitoriza tu PC desde el móvil">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seguridad: qué hace y envía SysWatch | SysWatch">
+<meta name="twitter:description" content="Qué ejecuta SysWatch en tu PC, qué llega a tu móvil y a la nube, cómo funciona el emparejamiento, las revisiones hechas y cómo informar de un problema.">
+<meta name="twitter:image" content="https://syswatch.devlune.in/assets/og/og-es.jpg?v=6461f6eb">
+<meta name="twitter:image:alt" content="SysWatch: monitoriza tu PC desde el móvil">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://devlune.in/#studio","name":"DevLune","url":"https://www.devlune.in","logo":"https://www.devlune.in/app/icon-512.png","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressCountry":"IN"},"sameAs":["https://github.com/Dev-Lune","https://discord.gg/BXu9qxgaE8"]},{"@type":"WebSite","@id":"https://syswatch.devlune.in/#website","url":"https://syswatch.devlune.in/","name":"SysWatch","inLanguage":["en","de","fr","es","ru"],"publisher":{"@id":"https://devlune.in/#studio"}},{"@type":"WebPage","@id":"https://syswatch.devlune.in/es/security#webpage","url":"https://syswatch.devlune.in/es/security","name":"Seguridad: qué hace y envía SysWatch | SysWatch","description":"Qué ejecuta SysWatch en tu PC, qué llega a tu móvil y a la nube, cómo funciona el emparejamiento, las revisiones hechas y cómo informar de un problema.","inLanguage":"es","isPartOf":{"@id":"https://syswatch.devlune.in/#website"},"about":{"@id":"https://syswatch.devlune.in/#windows-app"},"breadcrumb":{"@id":"https://syswatch.devlune.in/es/security#breadcrumb"},"primaryImageOfPage":"https://syswatch.devlune.in/assets/og/og-es.jpg?v=6461f6eb","dateModified":"2026-12-06"},{"@type":"BreadcrumbList","@id":"https://syswatch.devlune.in/es/security#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"SysWatch","item":"https://syswatch.devlune.in/es"},{"@type":"ListItem","position":2,"name":"Seguridad","item":"https://syswatch.devlune.in/es/security"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+<div class="wrap top-in">
+<a class="brand" href="/es" aria-label="SysWatch"><img src="/assets/img/icon-64.webp?v=e9951a40" srcset="/assets/img/icon-64.webp?v=e9951a40 2x, /assets/img/icon-96.webp?v=80b8c3a7 3x" width="32" height="32" alt=""><span translate="no">SysWatch</span></a>
+<nav class="nav" aria-label="Navegación principal">
+<a href="/es#see">Funciones</a>
+<a href="/es#connect">Conexión</a>
+<a href="/es#setup">Instalación</a>
+<a href="/es#faq">Preguntas</a>
+</nav>
+<details class="drop guides">
+<summary>Guías<svg class="ico" aria-hidden="true" focusable="false" width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+<ul>
+<li><a href="/es/install">Guía de instalación</a></li>
+<li><a href="/es/tailscale">Guía de Tailscale</a></li>
+<li><a href="/es/pc-temperature-on-phone">Temperatura del PC en el móvil</a></li>
+<li><a href="/es/phone-as-pc-monitor">El móvil como pantalla del PC</a></li>
+<li><a href="/es/claude-code-on-phone">Claude Code desde el móvil</a></li>
+<li><a href="/es/compare">SysWatch y otras apps de monitor de PC</a></li>
+<li><a href="/es/translate">Guía de traducción</a></li>
+<li><a href="/es/security" aria-current="page">Seguridad</a></li>
+</ul>
+</details>
+<details class="drop lang">
+<summary aria-label="ES: Idioma, Español">ES<svg class="ico" aria-hidden="true" focusable="false" width="24" height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+<ul>
+<li><a href="/security" hreflang="en" lang="en">English</a></li>
+<li><a href="/de/security" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/fr/security" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/es/security" hreflang="es" lang="es" aria-current="page">Español</a></li>
+<li><a href="/ru/security" hreflang="ru" lang="ru">Русский</a></li>
+</ul>
+</details>
+<a class="btn btn-main btn-small" href="/es#setup">Descargar</a>
+</div>
+</header>
+
+<main id="main" class="guide">
+<div class="ghero">
+<div class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación">
+<ol><li><a href="/es">SysWatch</a></li><li aria-current="page">Seguridad</li></ol>
+</nav>
+<header class="guide-head">
+<p class="kicker">Seguridad</p>
+<h1>Qué hace SysWatch en tu PC, y qué sale de él</h1>
+<p class="lead">SysWatch muestra tu PC en tu móvil. Esta página dice con claridad qué se ejecuta en el PC, qué viaja al móvil y a la nube, y cómo avisarnos de un problema. Describe SysWatch para Windows 0.6.0.</p>
+</header>
+</div>
+</div>
+<div class="wrap">
+<div class="guide-in">
+<article class="prose">
+<h2 id="pc">Qué se ejecuta en el PC</h2>
+<ul class="ticks">
+<li>Un programa, con los permisos de tu cuenta, nunca como administrador.</li>
+<li>Un pequeño servidor para tu móvil (puerto 47800 por defecto) en tus direcciones de Wi-Fi y Tailscale. Cada petición debe llevar el código de emparejamiento; tras 20 códigos erróneos en un minuto, una dirección queda rechazada hasta que pasa el minuto.</li>
+<li>Hooks para Claude Code, Codex y OpenCode, solo si los instalas. Hablan solo con SysWatch en este PC, firmados con un secreto que nunca sale de él. El desinstalador los quita.</li>
+<li>El código de emparejamiento, el id de este PC y el secreto de los hooks se guardan en el administrador de credenciales de Windows.</li>
+</ul>
+<h2 id="phone">Qué llega al móvil</h2>
+<p>Por Wi-Fi o Tailscale, directo desde el PC: los datos, lo que suena, y lo que hayas activado (tus procesos, el portapapeles, las sesiones de agentes). SysWatch no cifra esta conexión local: en Wi-Fi solo la protege el código de emparejamiento, y quien pueda ver el tráfico de la misma red puede leerla. Tailscale cifra lo que transporta. Solo se nombran tus propios procesos. Las teclas multimedia y los temporizadores funcionan desde el principio; volumen, bloqueo, suspensión, finalizar tareas, trabajos, apagado y prompts a un agente tienen cada uno su interruptor, apagado hasta que lo enciendas.</p>
+<h2 id="cloud">Qué llega a la nube</h2>
+<p>Solo en modo nube, si lo eliges: los datos, como mucho cada 2 segundos, y con "compartir procesos" los nombres de los cinco procesos más activos. Nunca lo que suena, el portapapeles, temporizadores, trabajos, controles ni sesiones de agentes: lo que viaja por Wi-Fi o Tailscale se queda ahí.</p>
+<p>El código de emparejamiento es la única llave del flujo en la nube: quien lo tenga puede leer lo que tu PC envía allí. Si eso te importa, usa Wi-Fi o Tailscale.</p>
+<h2 id="code">El código de emparejamiento</h2>
+<p>Seis caracteres de 32 letras y cifras, unos mil millones de códigos, creados en el PC. Un móvil se desempareja solo cuando el propio PC dice, dos veces seguidas, que su código es incorrecto.</p>
+<h2 id="admin">Permisos de administrador</h2>
+<p>Nunca por defecto. Puedes permitir tareas que los necesitan (finalizar uno de tus procesos que se ejecuta como administrador, detener un servicio de terceros) solo si SysWatch está instalado para todos los usuarios, en Archivos de programa. Windows pregunta una vez; el ayudante hace esas dos cosas y nada más, y al apagar el interruptor se elimina. El botón del firewall pregunta a Windows cada vez y usa el propio netsh de Windows para añadir una regla para SysWatch, solo para redes privadas.</p>
+<h2 id="reviews">Revisiones hasta ahora</h2>
+<ul class="ticks">
+<li>1 de diciembre de 2026: el servidor para el móvil, el emparejamiento, los hooks de Claude Code, finalizar tareas. 12 hallazgos, todos corregidos.</li>
+<li>2 de diciembre de 2026: el ayudante de administrador. 8 hallazgos, todos corregidos.</li>
+<li>6 de diciembre de 2026: Codex y OpenCode. 10 hallazgos, todos corregidos.</li>
+<li>7 de diciembre de 2026: el botón del firewall, la elevación, la comprobación de conexión, el formulario de opiniones. 4 hallazgos, todos corregidos.</li>
+</ul>
+<h2 id="report">Informar de un problema</h2>
+<p>Informa de los problemas de seguridad en privado en GitHub: en <a href="https://github.com/Dev-Lune/SysWatch/security" rel="noopener">Dev-Lune/SysWatch</a>, elige Report a vulnerability. Di qué encontraste, cómo reproducirlo y qué versiones. Por favor, no abras una issue pública para ello.</p>
+</article>
+<nav class="toc" aria-labelledby="toc-h">
+<p id="toc-h">En esta página</p>
+<ol>
+<li><a href="#pc">Qué se ejecuta en el PC</a></li>
+<li><a href="#phone">Qué llega al móvil</a></li>
+<li><a href="#cloud">Qué llega a la nube</a></li>
+<li><a href="#code">El código de emparejamiento</a></li>
+<li><a href="#admin">Permisos de administrador</a></li>
+<li><a href="#reviews">Revisiones hasta ahora</a></li>
+<li><a href="#report">Informar de un problema</a></li>
+</ol>
+</nav>
+</div>
+<nav class="guide-more" aria-labelledby="more-h">
+<h2 id="more-h">Más guías</h2>
+<ul>
+<li><a href="/es/install"><b>Instala SysWatch y empareja tu móvil</b><span>Instala SysWatch en Windows 10 u 11, supera el aviso de SmartScreen, elige Local, Nube o Tailscale y empareja tu móvil Android con un solo código QR.</span></a></li>
+<li><a href="/es/tailscale"><b>Vigila tu PC desde cualquier lugar con Tailscale</b><span>Configura Tailscale para SysWatch en unos cinco minutos: un enlace privado y cifrado entre tu móvil y tu PC con Windows para usar el modo local fuera de casa.</span></a></li>
+<li><a href="/es/pc-temperature-on-phone"><b>Comprueba la temperatura de la CPU y la GPU de tu PC desde el móvil</b><span>Mira en directo la temperatura de la CPU y la GPU de tu PC con Windows en tu móvil Android y recibe un aviso cuando se caliente. Gratis, sin anuncios ni cuenta.</span></a></li>
+<li><a href="/es/phone-as-pc-monitor"><b>Convierte un móvil Android viejo en una pantalla de estadísticas del PC</b><span>Convierte un móvil Android que no usas en una pantalla siempre encendida con la CPU, la GPU, la memoria y las temperaturas de tu PC. 40+ esferas, gratis.</span></a></li>
+<li><a href="/es/claude-code-on-phone"><b>Responde a Claude Code, Codex y OpenCode desde el móvil</b><span>Sigue las sesiones de Claude Code, Codex y OpenCode en tu móvil Android, permite o deniega sus peticiones y escribe la siguiente. Gratis, por Wi-Fi.</span></a></li>
+<li><a href="/es/compare"><b>SysWatch y otras apps para ver tu PC en el móvil</b><span>SysWatch frente a Remote System Monitor, PhoneBox, PC HW Monitor, MoBro y HWMonitor PRO: plataformas, precio, conexión e instalación, lado a lado.</span></a></li>
+<li><a href="/es/translate"><b>Traduce SysWatch</b><span>Añade tu idioma a SysWatch o corrige una traducción: copia en.xml, traduce el texto y abre una pull request. La app recibe la traducción aceptada por sí sola.</span></a></li>
+</ul>
+</nav>
+</div>
+</main>
+
+<footer class="bottom">
+<div class="wrap bottom-in">
+<div class="bottom-brand">
+<p class="brand"><span translate="no">SysWatch</span></p>
+<p>Hecho por <a href="https://www.devlune.in" rel="noopener">DevLune</a>, un estudio de software en Hyderabad.</p>
+<nav aria-label="Idioma">
+<ul class="langs">
+<li><a href="/security" hreflang="en" lang="en">English</a></li>
+<li><a href="/de/security" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/fr/security" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/es/security" hreflang="es" lang="es" aria-current="page">Español</a></li>
+<li><a href="/ru/security" hreflang="ru" lang="ru">Русский</a></li>
+</ul>
+</nav>
+</div>
+<nav class="bottom-col" aria-labelledby="f-get">
+<h2 id="f-get">Consigue SysWatch</h2>
+<ul>
+<li><a href="https://github.com/Dev-Lune/SysWatch/releases/download/v0.6.0/SysWatch_0.6.0_x64-setup.exe" rel="noopener">Descargar para Windows</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=in.devlune.syswatch" rel="noopener">Disponible en Google Play</a></li>
+<li><a href="https://github.com/Dev-Lune/SysWatch/releases" rel="noopener">Todas las versiones en GitHub</a></li>
+<li><a href="https://github.com/sponsors/Dev-Lune" rel="noopener">Patrocinar SysWatch</a></li>
+</ul>
+</nav>
+<nav class="bottom-col" aria-labelledby="f-help">
+<h2 id="f-help">Ayuda</h2>
+<ul>
+<li><a href="/es/install">Guía de instalación</a></li>
+<li><a href="/es/tailscale">Guía de Tailscale</a></li>
+<li><a href="/es/pc-temperature-on-phone">Temperatura del PC en el móvil</a></li>
+<li><a href="/es/phone-as-pc-monitor">El móvil como pantalla del PC</a></li>
+<li><a href="/es/claude-code-on-phone">Claude Code desde el móvil</a></li>
+<li><a href="/es/compare">SysWatch y otras apps de monitor de PC</a></li>
+<li><a href="/es/translate">Guía de traducción</a></li>
+<li><a href="/es/security" aria-current="page">Seguridad</a></li>
+<li><a href="https://github.com/Dev-Lune/SysWatch/issues" rel="noopener">Informar de un problema en GitHub</a></li>
+<li><a href="https://discord.gg/BXu9qxgaE8" rel="noopener">Preguntar en Discord</a></li>
+</ul>
+</nav>
+<nav class="bottom-col" aria-labelledby="f-studio">
+<h2 id="f-studio">DevLune</h2>
+<ul>
+<li><a href="https://www.devlune.in" rel="noopener">Web del estudio DevLune</a></li>
+<li><a href="https://www.devlune.in/work" rel="noopener">Más trabajos de DevLune</a></li>
+<li><a href="https://www.devlune.in/privacy" rel="noopener">Política de privacidad (en inglés)</a></li>
+<li><a href="https://www.devlune.in/terms" rel="noopener">Condiciones (en inglés)</a></li>
+</ul>
+</nav>
+</div>
+<div class="wrap">
+<p class="legal">© 2026 DevLune. Windows es una marca del grupo de empresas Microsoft. Android y Google Play son marcas de Google LLC. Tailscale es una marca de Tailscale Inc. Claude y Claude Code son marcas comerciales de Anthropic; SysWatch no está afiliado a Anthropic. Codex es una marca de OpenAI; SysWatch no está afiliado a OpenAI ni a OpenCode.</p>
+</div>
+</footer>
+</body>
+</html>

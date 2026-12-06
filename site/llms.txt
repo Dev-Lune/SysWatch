@@ -31,6 +31,7 @@ Each guide is also in German, French, Spanish and Russian, under /de, /fr, /es a
 - [Answer Claude Code, Codex and OpenCode from your phone](https://syswatch.devlune.in/claude-code-on-phone): Follow Claude Code, Codex and OpenCode sessions on your Android phone, allow or deny their prompts and type the next one. Free, over Wi-Fi or Tailscale.
 - [SysWatch and other PC monitor apps for your phone](https://syswatch.devlune.in/compare): How SysWatch compares with Remote System Monitor, PhoneBox, PC HW Monitor, MoBro and HWMonitor PRO: platforms, price, connection and setup, side by side.
 - [Translate SysWatch](https://syswatch.devlune.in/translate): Add your language to SysWatch or fix a translation: copy en.xml, translate the text and open a pull request. A merged translation reaches the app by itself.
+- [What SysWatch does on your PC, and what leaves it](https://syswatch.devlune.in/security): What SysWatch runs on your PC, what reaches your phone and the cloud, how pairing works, the security reviews done so far, and how to report a problem.
 
 ## Links
 
