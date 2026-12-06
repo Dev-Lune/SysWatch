@@ -33,7 +33,7 @@
       { "t": "Live readings", "d": "Crafted cards with a ring, a graph and the details, or the calm Classic look.", "alt": "SysWatch Overview on an Android phone in the Crafted card style: CPU at 17% in a blue ring, GPU at 64% in a violet ring and memory at 70%, each with its details" },
       { "t": "Weather", "d": "Pick a town for the forecast on Overview, its own screen and three faces.", "alt": "Weather screen in SysWatch for Lakeside: 10 degrees and clear, the hourly forecast as a line and a ten-day forecast below" },
       { "t": "Tools", "d": "Timers, the volume of each app and the microphone, shortcuts and power.", "alt": "Tools tab in SysWatch: timer presets of 1, 5, 10 and 25 minutes, then the volume of each app on the PC with Spotify, Chrome and Discord" },
-      { "t": "Standby faces", "d": "Over forty always-on faces in nine collections, or your own.", "alt": "Faces tab in SysWatch: the current face Rings with a Start standby button, collection chips and the Claude faces Workstation and Buddy" }
+      { "t": "Standby faces", "d": "Over forty always-on faces in eight collections, or your own.", "alt": "Faces tab in SysWatch: the current face Rings with a Start standby button, collection chips and the Claude faces Workstation and Buddy" }
     ]
   },
   "claude": {

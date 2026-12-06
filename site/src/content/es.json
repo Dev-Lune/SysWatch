@@ -33,7 +33,7 @@
       { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjeta Crafted: CPU al 17 % en un anillo azul, GPU al 64 % en un anillo violeta y memoria al 70 %, cada una con sus datos" },
       { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en tres esferas.", "alt": "Pantalla del tiempo de SysWatch para Lakeside: 10 grados y despejado, el pronóstico por horas como una línea y diez días debajo" },
       { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch: temporizadores de 1, 5, 10 y 25 minutos y el volumen de cada app del PC con Spotify, Chrome y Discord" },
-      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en nueve colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Rings con un botón para iniciar el reposo, chips de colección y las esferas de Claude Workstation y Buddy" }
+      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Rings con un botón para iniciar el reposo, chips de colección y las esferas de Claude Workstation y Buddy" }
     ]
   },
   "claude": {
