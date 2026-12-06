@@ -5,23 +5,23 @@
   "name": "Español",
   "unit": "MB",
   "title": "Monitor de PC en el móvil: CPU y GPU en directo | SysWatch",
-  "description": "SysWatch muestra en directo la CPU, la GPU, las temperaturas, la memoria y la red de tu PC con Windows en tu móvil Android. Gratis, sin anuncios ni cuenta.",
+  "description": "CPU, GPU, temperaturas, memoria y red de tu PC con Windows en directo en tu móvil Android, con alertas y esferas. Gratis, sin anuncios, sin cuenta.",
   "ogAlt": "SysWatch: monitoriza tu PC desde el móvil",
   "skip": "Saltar al contenido",
   "nav": { "main": "Navegación principal", "see": "Funciones", "connect": "Conexión", "setup": "Instalación", "faq": "Preguntas", "language": "Idioma", "download": "Descargar" },
   "hero": {
-    "kicker": "Monitor de hardware del PC para Android",
-    "h1": "Monitoriza tu PC desde el <em>móvil</em>.",
-    "lead": "SysWatch es un monitor de PC para tu móvil. Una pequeña app de Windows lee la carga y la temperatura de la CPU y la GPU, la memoria, la red, el almacenamiento y la batería. Tu móvil Android lo muestra en directo, como un monitor del sistema que llevas en el bolsillo, y te avisa cuando una lectura supera el límite que has fijado.",
+    "kicker": "Monitor de PC para Android",
+    "h1": "Tu PC, en directo en tu <em>móvil</em>.",
+    "lead": "Una pequeña app de Windows lee la carga y la temperatura de la CPU y la GPU, la memoria, la red, el almacenamiento y la batería. Tu móvil Android las muestra en directo, se queda en tu escritorio como segunda pantalla y te avisa cuando algo se calienta. Se vinculan con un solo escaneo de un código QR.",
     "win": "Descargar para Windows",
     "play": "Disponible en Google Play",
     "meta": "Versión {version} · Windows 10 y 11, 64 bits · unos {size}",
     "meta2": "Android 7.0 o posterior",
-    "reassure": "Gratis. Sin anuncios. Sin cuenta."
+    "reassure": "Gratis. Sin anuncios. Sin cuenta. Un escaneo."
   },
   "stats": [
     ["40+", "esferas de reposo"],
-    ["5", "diseños para el Resumen"],
+    ["1", "escaneo para vincular"],
     ["3", "formas de conectar"],
     ["0", "anuncios ni cuentas"]
   ],
@@ -30,23 +30,27 @@
     "h2": "Las estadísticas de tu PC en el móvil, en tiempo real",
     "lead": "Tarjetas para CPU, GPU, memoria, red, almacenamiento, batería y tiempo de actividad, cada una con su gráfica de historial. SysWatch solo muestra lecturas reales: lo que tu PC no informa, no aparece.",
     "items": [
-      { "t": "Lecturas en directo", "d": "Un solo panel sereno, números grandes, un único color de acento.", "alt": "Resumen de SysWatch en un móvil Android: carga de CPU al 60 % con su gráfica de historial y el límite de alerta y, debajo, la tarjeta de GPU y lo que suena en el PC" },
-      { "t": "Alertas", "d": "Pon un límite en cualquier indicador y elige cada cuánto puede repetirse.", "alt": "Editor de alertas de SysWatch: vigilar la carga de CPU, avisar cuando supere el 90 %, no repetir durante 5 minutos" },
-      { "t": "Tu estilo", "d": "Color de acento, tema, densidad y orden de las tarjetas.", "alt": "Ajustes de aspecto de SysWatch: los seis estilos Pegatinas, Sólido, Cabecera, Mosaico, Cápsulas y Clásico, con Pegatinas elegido" },
-      { "t": "Esferas de reposo", "d": "Más de cuarenta esferas siempre encendidas en ocho colecciones, con vista previa de tus propias lecturas.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Anillos con un botón para iniciarla, las colecciones en fichas y la colección Relojes" }
+      { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjeta Crafted: CPU al 17 % en un anillo azul, GPU al 64 % en un anillo violeta y memoria al 70 %, cada una con sus datos" },
+      { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en tres esferas.", "alt": "Pantalla del tiempo de SysWatch para Lakeside: 10 grados y despejado, el pronóstico por horas como una línea y diez días debajo" },
+      { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch: temporizadores de 1, 5, 10 y 25 minutos y el volumen de cada app del PC con Spotify, Chrome y Discord" },
+      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en nueve colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Rings con un botón para iniciar el reposo, chips de colección y las esferas de Claude Workstation y Buddy" }
     ]
   },
   "claude": {
-    "kicker": "Claude Code",
-    "h2": "Responde a Claude Code desde el móvil",
-    "lead": "¿Usas Claude Code en tu PC? Sigue cada sesión desde el móvil y responde a sus solicitudes de permiso sin volver al escritorio.",
+    "kicker": "Agentes",
+    "h2": "Responde a tus agentes de código desde el móvil",
+    "lead": "¿Usas Claude Code, Codex u OpenCode en tu PC? Sigue cada sesión desde el móvil y responde a sus peticiones de permiso sin volver al escritorio.",
     "points": [
-      "Cada sesión en una tarjeta: el proyecto, lo que está haciendo, el modelo y los tokens usados. La conversación se ve con los colores de la consola de Claude Code.",
-      "Permite o deniega una solicitud de permiso desde la app o desde su notificación, también en la pantalla de bloqueo. Si estás en el PC, Claude Code pregunta allí como siempre.",
+      "Cada sesión como una tarjeta: el agente, el proyecto, lo que está haciendo, el modelo y los tokens hasta ahora. La conversación se lee con los colores de la consola.",
+      "Permite o deniega una petición de permiso desde la app o su notificación, también en la pantalla de bloqueo. Cuando estás en el PC, el agente pregunta allí como siempre.",
       "Escribe la siguiente instrucción a una sesión y sigue sus subagentes y tareas en segundo plano.",
-      "El uso y tus límites de 5 horas y semanal en anillos, leídos en el PC de archivos que Claude Code ya escribe. No se gasta ningún token."
+      "Tus límites de 5 horas y semanal como anillos para Claude Code y Codex, tokens y coste para OpenCode, leídos en el PC de archivos que los agentes ya escriben. No se gasta ningún token."
     ],
-    "only": "Desactivado hasta que lo actives en la app del PC. Solo en modo local y con Tailscale: las conversaciones nunca pasan por la nube."
+    "only": "Desactivado hasta que lo configures en la app del PC, en Ajustes, Agentes. Solo en modo local y con Tailscale: las conversaciones nunca pasan por la nube.",
+    "alts": [
+      "Pestaña Agentes de SysWatch en tema oscuro: chips de filtro para Claude Code, Codex y OpenCode, una sesión de Codex esperando respuesta y una sesión de Claude Code trabajando con tres subagentes",
+      "Una conversación de Claude Code en SysWatch: pasos y resultados con colores de consola, un bloque de código y un campo para la siguiente instrucción"
+    ]
   },
   "alerts": {
     "kicker": "Alertas",
@@ -61,7 +65,8 @@
     ],
     "rule1": "Carga de CPU por encima del 90 %",
     "rule2": "Nivel de batería por debajo del 20 %",
-    "quiet": "No repetir durante 5 minutos"
+    "quiet": "No repetir durante 5 minutos",
+    "alt": "Editor de alertas de SysWatch: vigilar la carga de CPU, avisar cuando supere el 90 %, no repetir durante 5 minutos"
   },
   "look": {
     "kicker": "Estilo y diseño",
@@ -81,9 +86,9 @@
     "h2": "Una segunda pantalla para tu escritorio",
     "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: más de cuarenta esferas de reposo siempre encendidas en ocho colecciones, Claude, Relojes, Diales, Gráficos, Arte, Música, Tiempo y Mías, en vertical y en horizontal.",
     "faces": [
-      { "t": "Ink", "alt": "Esfera de reposo Ink: la carga de CPU en un gran 77 % con serifas y, debajo, GPU, memoria, red y almacenamiento" },
-      { "t": "Bauhaus", "alt": "Esfera de reposo Bauhaus: un disco rojo dentro de un anillo azul, CPU al 87 % y barras para GPU, memoria y almacenamiento" },
-      { "t": "Blocks", "alt": "Esfera de reposo Blocks: bloques rojo, crema, azul y amarillo con el tamaño de CPU, GPU, memoria y almacenamiento" }
+      { "t": "Ink", "alt": "Esfera de reposo Ink: la carga de la CPU como un gran 42 % con serifa, con GPU, memoria, red y almacenamiento debajo" },
+      { "t": "Bauhaus", "alt": "Esfera de reposo Bauhaus: un disco rojo dentro de un anillo azul, CPU al 63 % y barras para GPU, memoria y almacenamiento" },
+      { "t": "Sky", "alt": "Esfera del tiempo Sky: Lakeside a 10 grados y despejado bajo un cielo dibujado, con la hora y las próximas horas" }
     ],
     "points": [
       "8 esferas artísticas: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type y Pixel. Ink compone tus lecturas como una página impresa y Bauhaus convierte CPU, GPU y memoria en formas.",
@@ -165,7 +170,7 @@
       { "q": "¿Funciona fuera de casa?", "a": "Sí, con dos de los tres modos de conexión. La nube de DevLune funciona en cualquier lugar con internet y sin configurar nada. Tailscale funciona al instante y en privado desde cualquier lugar, tras unos cinco minutos de configuración con la <a href=\"{tailscale}\">guía de Tailscale</a>. El modo local funciona en la misma Wi-Fi." },
       { "q": "¿Necesita una cuenta?", "a": "No. Un código de emparejamiento de 6 caracteres es lo único que une el móvil con el PC. Escaneas un código QR y no hay nada que escribir." },
       { "q": "¿Qué puede hacer el móvil en mi PC?", "a": "Solo lo que tú permites. SysWatch es de solo lectura, con excepciones que controlas en los ajustes del PC, todas solo en modo local y con Tailscale. Reproducir, pausar y saltar pistas multimedia, y los temporizadores, vienen activados. El volumen y el mezclador, bloquear, suspender, la pantalla, reiniciar, apagar, finalizar un proceso, iniciar una tarea o un acceso directo guardado, el portapapeles y Claude Code siguen desactivados hasta que los activas. El móvil nunca puede ejecutar un comando que no hayas guardado tú, y los procesos propios de Windows quedan ocultos para él y nunca se finalizan." },
-      { "q": "¿Puedo responder a Claude Code desde el móvil?", "a": "Sí, si Claude Code funciona en el PC y lo activas en la app del PC. El móvil muestra cada sesión y su conversación, te deja permitir o denegar una solicitud de permiso, también desde la pantalla de bloqueo, y puede enviar la siguiente instrucción. Funciona solo en modo local y con Tailscale, nunca por la nube. Al activarlo, SysWatch añade sus hooks a los ajustes de Claude Code, y «Quitar» los retira." },
+      { "q": "¿Puedo responder a Claude Code, Codex u OpenCode desde el móvil?", "a": "Sí, si el agente se ejecuta en el PC y lo configuras en la app del PC, en Ajustes, Agentes. El móvil muestra cada sesión y su conversación, te deja permitir o denegar una petición de permiso, también desde la pantalla de bloqueo, y puede enviar la siguiente instrucción. Solo funciona en modo local y con Tailscale, nunca por la nube. Al configurarlo se añaden los hooks de SysWatch (un pequeño plugin en OpenCode) a los ajustes del agente, y Quitar los elimina." },
       { "q": "¿Puede el móvil mostrar lo que suena en mi PC?", "a": "Sí, en modo local y con Tailscale. El móvil muestra el título, el artista y la portada en el Resumen y en seis esferas musicales, y puede reproducir, pausar y saltar pistas. Nada de eso pasa por la nube." },
       { "q": "¿Qué PC son compatibles?", "a": "SysWatch funciona hoy en Windows: Windows 10 y Windows 11, de 64 bits. La app del móvil necesita Android 7.0 o posterior." },
       { "q": "¿Por qué Windows muestra un aviso con el instalador?", "a": "El instalador todavía no tiene firma de código, así que Windows SmartScreen muestra «Windows protegió su PC». Elige «Más información» y después «Ejecutar de todas formas». La <a href=\"{guide}\">guía de instalación de SysWatch</a> explica cada paso." },
@@ -193,7 +198,7 @@
     "site": "Web del estudio DevLune",
     "work": "Más trabajos de DevLune",
     "sponsor": "Patrocinar SysWatch",
-    "legal": "Windows es una marca del grupo de empresas Microsoft. Android y Google Play son marcas de Google LLC. Tailscale es una marca de Tailscale Inc. Claude y Claude Code son marcas comerciales de Anthropic; SysWatch no está afiliado a Anthropic."
+    "legal": "Windows es una marca del grupo de empresas Microsoft. Android y Google Play son marcas de Google LLC. Tailscale es una marca de Tailscale Inc. Claude y Claude Code son marcas comerciales de Anthropic; SysWatch no está afiliado a Anthropic. Codex es una marca de OpenAI; SysWatch no está afiliado a OpenAI ni a OpenCode."
   },
   "features": [
     "Lecturas en directo de CPU, GPU, memoria, red, almacenamiento y batería",
@@ -201,8 +206,19 @@
     "Más de cuarenta esferas de reposo para un móvil en el escritorio, o una tuya",
     "Reproduciendo con portada, y reproducir, pausar y saltar pistas en modo local y con Tailscale",
     "Tres formas de conectar: Local, Nube de DevLune, Tailscale",
-    "En inglés, alemán, francés, español y ruso", "Temporizadores, tareas, accesos directos, portapapeles, mezclador y árbol de procesos desde el móvil en modo local y con Tailscale, si lo permites",
-    "Sesiones, instrucciones y límites de Claude Code en el móvil en modo local y con Tailscale",
+    "En inglés, alemán, francés, español y ruso",
+    "Temporizadores, tareas, accesos directos, portapapeles, mezclador y árbol de procesos desde el móvil en modo local y con Tailscale, si lo permites",
+    "Sesiones, instrucciones y límites de Claude Code, Codex y OpenCode en el móvil en modo local y con Tailscale",
     "El tiempo de tu ciudad en el Resumen y como esferas de reposo"
-  ]
+  ],
+  "why": {
+    "kicker": "Por qué SysWatch",
+    "h2": "Hecho para tu escritorio, no para estorbar",
+    "cells": [
+      { "t": "Un escaneo, sin cuenta", "d": "Escanea el código QR que muestra la app del PC. Sin registro, sin correo, nada que escribir." },
+      { "t": "Tus lecturas se quedan en casa", "d": "En modo local nunca salen de tu Wi-Fi. Tailscale las mantiene privadas desde cualquier lugar, y la nube de DevLune está ahí cuando la quieras." },
+      { "t": "Una app nativa", "d": "Hecha para Android, no una web dentro de un marco: cristal que desenfoca lo que tiene debajo, más de 40 esferas de reposo, protección contra marcas en la pantalla." },
+      { "t": "Gratis, sin trampa", "d": "Sin anuncios, sin versión de pago, sin rastreo en esta web. GitHub Sponsors es la única forma de apoyarla." }
+    ]
+  }
 }

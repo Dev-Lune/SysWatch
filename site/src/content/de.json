@@ -5,23 +5,23 @@
   "name": "Deutsch",
   "unit": "MB",
   "title": "PC-Monitor fürs Handy: CPU, GPU, RAM live | SysWatch",
-  "description": "SysWatch zeigt CPU, GPU, Temperaturen, RAM und Netzwerk deines Windows-PCs live auf dem Android-Handy, mit Warnungen. Kostenlos, ohne Werbung, ohne Konto.",
+  "description": "CPU, GPU, Temperaturen, Speicher und Netzwerk deines Windows-PCs live auf dem Android-Handy, mit Warnungen. Ein Scan, kostenlos, ohne Werbung, ohne Konto.",
   "ogAlt": "SysWatch: den PC vom Handy aus überwachen",
   "skip": "Zum Inhalt springen",
   "nav": { "main": "Hauptnavigation", "see": "Funktionen", "connect": "Verbindung", "setup": "Einrichtung", "faq": "Fragen", "language": "Sprache", "download": "Download" },
   "hero": {
-    "kicker": "PC-Hardware-Monitor für Android",
-    "h1": "Den PC vom <em>Handy</em> aus überwachen.",
-    "lead": "SysWatch ist ein PC-Monitor für dein Handy. Eine kleine Windows-App liest CPU- und GPU-Auslastung, Temperatur, Arbeitsspeicher, Netzwerk, Speicherplatz und Akku aus. Dein Android-Handy zeigt die Werte live an, wie ein Systemmonitor zum Mitnehmen, und meldet sich, sobald ein Wert deinen Grenzwert überschreitet.",
+    "kicker": "PC-Monitor für Android",
+    "h1": "Dein PC, live auf dem <em>Handy</em>.",
+    "lead": "Eine kleine Windows-App liest Last und Temperatur von CPU und GPU, Arbeitsspeicher, Netzwerk, Speicherplatz und Akku. Dein Android-Handy zeigt sie live, steht als zweiter Bildschirm auf dem Schreibtisch und meldet sich, wenn etwas heiß läuft. Gekoppelt wird mit einem einzigen Scan eines QR-Codes.",
     "win": "Download für Windows",
     "play": "Jetzt bei Google Play",
     "meta": "Version {version} · Windows 10 und 11, 64 Bit · etwa {size}",
     "meta2": "Android 7.0 und neuer",
-    "reassure": "Kostenlos. Ohne Werbung. Ohne Konto."
+    "reassure": "Kostenlos. Ohne Werbung. Ohne Konto. Ein Scan."
   },
   "stats": [
     ["40+", "Standby-Zifferblätter"],
-    ["5", "Layouts für die Übersicht"],
+    ["1", "Scan zum Koppeln"],
     ["3", "Wege zur Verbindung"],
     ["0", "Werbung oder Konten"]
   ],
@@ -30,23 +30,27 @@
     "h2": "Die Werte deines PCs auf dem Handy, in Echtzeit",
     "lead": "Karten für CPU, GPU, Arbeitsspeicher, Netzwerk, Speicherplatz, Akku und Betriebszeit, jede mit eigenem Verlaufsdiagramm. SysWatch zeigt nur echte Werte: Was dein PC nicht meldet, wird weggelassen.",
     "items": [
-      { "t": "Live-Werte", "d": "Eine ruhige Oberfläche, große Zahlen, eine Akzentfarbe.", "alt": "SysWatch-Übersicht auf einem Android-Handy: CPU-Auslastung bei 60 % mit Verlaufsdiagramm und Warngrenze, darunter die GPU-Karte und was der PC gerade abspielt" },
-      { "t": "Warnungen", "d": "Setze einen Grenzwert für jede Anzeige und lege fest, wie oft sie sich melden darf.", "alt": "Warnungseditor in SysWatch: CPU-Last beobachten, melden, wenn sie über 90 % steigt, 5 Minuten lang nicht wiederholen" },
-      { "t": "Dein Look", "d": "Akzentfarbe, Design, Dichte und Reihenfolge der Karten.", "alt": "SysWatch-Einstellungen, Seite Look: die sechs Stile Sticker, Vollfarbe, Banner, Kacheln, Kapseln und Klassisch, Sticker ist ausgewählt" },
-      { "t": "Standby-Zifferblätter", "d": "Über vierzig Always-on-Zifferblätter in acht Sammlungen, als Vorschau mit deinen eigenen Werten.", "alt": "Tab Designs in SysWatch: das aktuelle Zifferblatt Ringe mit Start-Schaltfläche, die Sammlungen als Chips und die Sammlung Uhren" }
+      { "t": "Live-Werte", "d": "Kunstvolle Karten mit Ring, Graph und Details, oder der ruhige Classic-Look.", "alt": "SysWatch-Übersicht auf einem Android-Handy im Kartenstil Crafted: CPU bei 17 % in einem blauen Ring, GPU bei 64 % in einem violetten Ring und Arbeitsspeicher bei 70 %, jeweils mit Details" },
+      { "t": "Wetter", "d": "Wähle einen Ort für die Vorhersage in der Übersicht, auf einem eigenen Bildschirm und auf drei Zifferblättern.", "alt": "Wetterbildschirm in SysWatch für Lakeside: 10 Grad und klar, die stündliche Vorhersage als Linie und darunter zehn Tage" },
+      { "t": "Tools", "d": "Timer, die Lautstärke jeder App und das Mikrofon, Verknüpfungen und Ein/Aus.", "alt": "Tools-Tab in SysWatch: Timer mit 1, 5, 10 und 25 Minuten, darunter die Lautstärke jeder App auf dem PC mit Spotify, Chrome und Discord" },
+      { "t": "Standby-Zifferblätter", "d": "Über 40 Always-on-Zifferblätter in neun Sammlungen, oder dein eigenes.", "alt": "Zifferblätter-Tab in SysWatch: das aktuelle Zifferblatt Rings mit der Schaltfläche Standby starten, Sammlungs-Chips und die Claude-Zifferblätter Workstation und Buddy" }
     ]
   },
   "claude": {
-    "kicker": "Claude Code",
-    "h2": "Claude Code vom Handy aus beantworten",
-    "lead": "Läuft Claude Code auf deinem PC? Verfolge jede Sitzung auf dem Handy und beantworte Berechtigungsanfragen, ohne zum Schreibtisch zurückzugehen.",
+    "kicker": "Agenten",
+    "h2": "Antworte deinen Coding-Agents vom Handy aus",
+    "lead": "Läuft Claude Code, Codex oder OpenCode auf deinem PC? Verfolge jede Sitzung vom Handy aus und beantworte ihre Berechtigungsanfragen, ohne zurück zum Schreibtisch zu gehen.",
     "points": [
-      "Jede Sitzung als Karte: das Projekt, was gerade passiert, das Modell und die bisherigen Tokens. Das Gespräch erscheint in den Konsolenfarben von Claude Code.",
-      "Erlaube oder verweigere eine Berechtigungsanfrage in der App oder in ihrer Benachrichtigung, auch auf dem Sperrbildschirm. Wenn du am PC sitzt, fragt Claude Code wie gewohnt dort.",
-      "Schreib einer Sitzung den nächsten Prompt und verfolge ihre Subagents und Hintergrundaufgaben.",
-      "Nutzung und deine 5-Stunden- und Wochenlimits als Ringe, auf dem PC aus Dateien gelesen, die Claude Code ohnehin schreibt. Es werden keine Tokens verbraucht."
+      "Jede Sitzung als Karte: der Agent, das Projekt, was er gerade tut, das Modell und die bisherigen Tokens. Das Gespräch erscheint in den Farben der Konsole.",
+      "Eine Berechtigungsanfrage in der App oder in ihrer Benachrichtigung erlauben oder ablehnen, auch auf dem Sperrbildschirm. Sitzt du am PC, fragt der Agent dort wie gewohnt.",
+      "Den nächsten Prompt an eine Sitzung tippen und ihren Subagents und Hintergrundaufgaben folgen.",
+      "Deine 5-Stunden- und Wochenlimits als Ringe für Claude Code und Codex, Tokens und Kosten für OpenCode, auf dem PC aus Dateien gelesen, die die Agents ohnehin schreiben. Es werden keine Tokens verbraucht."
     ],
-    "only": "Aus, bis du es in der PC-App einschaltest. Nur im lokalen Modus und mit Tailscale: Gespräche laufen nie über die Cloud."
+    "only": "Aus, bis du es in der PC-App unter Einstellungen, Agenten einrichtest. Nur im lokalen Modus und mit Tailscale: Gespräche laufen nie über die Cloud.",
+    "alts": [
+      "Agenten-Tab in SysWatch im dunklen Design: Filter-Chips für Claude Code, Codex und OpenCode, eine Codex-Sitzung, die auf eine Antwort wartet, und eine Claude-Code-Sitzung, die mit drei Subagents arbeitet",
+      "Ein Claude-Code-Gespräch in SysWatch: Schritte und Ergebnisse in Konsolenfarben, ein Codeblock und ein Feld für den nächsten Prompt"
+    ]
   },
   "alerts": {
     "kicker": "Warnungen",
@@ -61,7 +65,8 @@
     ],
     "rule1": "CPU-Last über 90 %",
     "rule2": "Akkustand unter 20 %",
-    "quiet": "5 Minuten lang nicht wiederholen"
+    "quiet": "5 Minuten lang nicht wiederholen",
+    "alt": "Warnungseditor in SysWatch: CPU-Last beobachten, melden, wenn sie über 90 % steigt, 5 Minuten lang nicht wiederholen"
   },
   "look": {
     "kicker": "Look und Layout",
@@ -81,9 +86,9 @@
     "h2": "Ein zweiter Bildschirm für den Schreibtisch",
     "lead": "Stell das Handy neben die Tastatur und es wird zum Zweitbildschirm für deine PC-Werte: über vierzig Standby-Zifferblätter für das Always-on-Display in acht Sammlungen, Claude, Uhren, Anzeigen, Graphen, Kunst, Musik, Wetter und Meine, im Hoch- und Querformat.",
     "faces": [
-      { "t": "Ink", "alt": "Standby-Zifferblatt Ink: CPU-Auslastung als große Serifenzahl 77 %, darunter GPU, Arbeitsspeicher, Netzwerk und Speicherplatz" },
-      { "t": "Bauhaus", "alt": "Standby-Zifferblatt Bauhaus: eine rote Scheibe in einem blauen Ring, CPU bei 87 % und Balken für GPU, Arbeitsspeicher und Speicherplatz" },
-      { "t": "Blocks", "alt": "Standby-Zifferblatt Blocks: rote, cremefarbene, blaue und gelbe Flächen, so groß wie CPU, GPU, Arbeitsspeicher und Speicherplatz" }
+      { "t": "Ink", "alt": "Standby-Zifferblatt Ink: CPU-Last als große Serifenzahl 42 %, darunter GPU, Arbeitsspeicher, Netzwerk und Speicher" },
+      { "t": "Bauhaus", "alt": "Standby-Zifferblatt Bauhaus: eine rote Scheibe in einem blauen Ring, CPU bei 63 % und Balken für GPU, Arbeitsspeicher und Speicher" },
+      { "t": "Sky", "alt": "Wetter-Zifferblatt Sky: Lakeside bei 10 Grad und klar unter einem gezeichneten Himmel, mit Uhrzeit und den nächsten Stunden" }
     ],
     "points": [
       "8 Kunst-Zifferblätter: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type und Pixel. Ink setzt deine Werte wie eine gedruckte Seite, Bauhaus macht aus CPU, GPU und Arbeitsspeicher Formen.",
@@ -165,7 +170,7 @@
       { "q": "Funktioniert es auch unterwegs?", "a": "Ja, mit zwei der drei Verbindungsarten. Die Cloud von DevLune funktioniert überall mit Internet und braucht keine Einrichtung. Tailscale ist ohne Verzögerung und privat von überall nutzbar, nach etwa fünf Minuten Einrichtung mit der <a href=\"{tailscale}\">Tailscale-Anleitung</a>. Lokal funktioniert im selben WLAN." },
       { "q": "Brauche ich ein Konto?", "a": "Nein. Ein sechsstelliger Kopplungscode ist das Einzige, was Handy und PC verbindet. Du scannst einen QR-Code und musst nichts eintippen." },
       { "q": "Was kann das Handy auf meinem PC tun?", "a": "Nur, was du erlaubst. SysWatch liest nur, mit Ausnahmen, die du in den Einstellungen auf dem PC steuerst, alle nur im lokalen Modus und mit Tailscale. Abspielen, Pausieren und Überspringen von Medien sowie Timer sind von Anfang an eingeschaltet. Lautstärke und Mixer, Sperren, Standby, der Bildschirm, Neustart, Herunterfahren, das Beenden eines Prozesses, das Starten eines gespeicherten Jobs oder einer Verknüpfung, die Zwischenablage und Claude Code bleiben aus, bis du sie einschaltest. Das Handy kann nie einen Befehl ausführen, den du nicht selbst gespeichert hast, und die eigenen Prozesse von Windows bleiben ihm verborgen und werden nie beendet." },
-      { "q": "Kann ich Claude Code vom Handy aus beantworten?", "a": "Ja, wenn Claude Code auf dem PC läuft und du es in der PC-App einschaltest. Das Handy zeigt jede Sitzung und ihr Gespräch, du kannst eine Berechtigungsanfrage erlauben oder verweigern, auch auf dem Sperrbildschirm, und den nächsten Prompt senden. Das geht nur im lokalen Modus und mit Tailscale, nie über die Cloud. Beim Einschalten trägt SysWatch seine Hooks in die Einstellungen von Claude Code ein, und „Entfernen“ nimmt sie wieder heraus." },
+      { "q": "Kann ich Claude Code, Codex oder OpenCode vom Handy aus antworten?", "a": "Ja, wenn der Agent auf dem PC läuft und du ihn in der PC-App unter Einstellungen, Agenten einrichtest. Das Handy zeigt jede Sitzung und ihr Gespräch, lässt dich eine Berechtigungsanfrage erlauben oder ablehnen, auch auf dem Sperrbildschirm, und kann den nächsten Prompt senden. Das funktioniert nur im lokalen Modus und mit Tailscale, nie über die Cloud. Beim Einrichten kommen die Hooks von SysWatch (bei OpenCode ein kleines Plugin) in die Einstellungen des Agents, und Entfernen nimmt sie wieder heraus." },
       { "q": "Zeigt das Handy, was auf meinem PC läuft?", "a": "Ja, im lokalen Modus und mit Tailscale. Das Handy zeigt Titel, Interpret und Cover in der Übersicht und in sechs Musik-Zifferblättern und kann abspielen, pausieren und überspringen. Nichts davon läuft über die Cloud." },
       { "q": "Welche PCs werden unterstützt?", "a": "SysWatch läuft derzeit unter Windows: Windows 10 und Windows 11, 64 Bit. Die Handy-App braucht Android 7.0 oder neuer." },
       { "q": "Warum warnt Windows vor dem Installationsprogramm?", "a": "Das Installationsprogramm ist noch nicht code-signiert, deshalb zeigt Windows SmartScreen „Der Computer wurde durch Windows geschützt“. Wähle „Weitere Informationen“ und dann „Trotzdem ausführen“. Die <a href=\"{guide}\">Installationsanleitung für SysWatch</a> führt durch jeden Schritt." },
@@ -193,7 +198,7 @@
     "site": "Website des Studios DevLune",
     "work": "Weitere Arbeiten von DevLune",
     "sponsor": "SysWatch unterstützen",
-    "legal": "Windows ist eine Marke der Microsoft-Unternehmensgruppe. Android und Google Play sind Marken von Google LLC. Tailscale ist eine Marke von Tailscale Inc. Claude und Claude Code sind Marken von Anthropic; SysWatch ist nicht mit Anthropic verbunden."
+    "legal": "Windows ist eine Marke der Microsoft-Unternehmensgruppe. Android und Google Play sind Marken von Google LLC. Tailscale ist eine Marke von Tailscale Inc. Claude und Claude Code sind Marken von Anthropic; SysWatch ist nicht mit Anthropic verbunden. Codex ist eine Marke von OpenAI; SysWatch ist weder mit OpenAI noch mit OpenCode verbunden."
   },
   "features": [
     "Live-Werte für CPU, GPU, Arbeitsspeicher, Netzwerk, Speicherplatz und Akku",
@@ -201,8 +206,19 @@
     "Über vierzig Standby-Zifferblätter für das Handy auf dem Schreibtisch, oder ein eigenes",
     "„Läuft gerade“ mit Cover, dazu Abspielen, Pausieren und Überspringen im lokalen Modus und mit Tailscale",
     "Drei Verbindungswege: Lokal, Cloud von DevLune, Tailscale",
-    "Auf Englisch, Deutsch, Französisch, Spanisch und Russisch", "Timer, Jobs, Verknüpfungen, die Zwischenablage, ein Mixer und der Prozessbaum vom Handy aus im lokalen Modus und mit Tailscale, wenn du es erlaubst",
-    "Sitzungen, Prompts und Limits von Claude Code auf dem Handy im lokalen Modus und mit Tailscale",
+    "Auf Englisch, Deutsch, Französisch, Spanisch und Russisch",
+    "Timer, Jobs, Verknüpfungen, die Zwischenablage, ein Mixer und der Prozessbaum vom Handy aus im lokalen Modus und mit Tailscale, wenn du es erlaubst",
+    "Sitzungen, Prompts und Limits von Claude Code, Codex und OpenCode auf dem Handy im lokalen Modus und mit Tailscale",
     "Wetter für deinen Ort in der Übersicht und als Standby-Zifferblätter"
-  ]
+  ],
+  "why": {
+    "kicker": "Warum SysWatch",
+    "h2": "Gemacht für deinen Schreibtisch, nicht für den Weg",
+    "cells": [
+      { "t": "Ein Scan, kein Konto", "d": "Scanne den QR-Code, den die PC-App zeigt. Keine Anmeldung, keine E-Mail, nichts zu tippen." },
+      { "t": "Deine Werte bleiben zu Hause", "d": "Im lokalen Modus verlassen sie nie dein WLAN. Tailscale hält sie von überall privat, und Cloud von DevLune ist da, wenn du sie willst." },
+      { "t": "Eine echte Handy-App", "d": "Für Android gebaut, keine Webseite im Rahmen: Glas, das den Hintergrund weichzeichnet, über 40 Standby-Zifferblätter, Schutz vor Einbrennen." },
+      { "t": "Kostenlos, ohne Haken", "d": "Keine Werbung, keine Bezahlversion, kein Tracking auf dieser Seite. GitHub Sponsors ist der einzige Weg, es zu unterstützen." }
+    ]
+  }
 }

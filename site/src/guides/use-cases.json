@@ -1,6 +1,11 @@
 {
   "en": {
-    "nav": { "pc-temperature-on-phone": "PC temperature on your phone", "phone-as-pc-monitor": "Phone as a PC stats display" },
+    "nav": {
+      "pc-temperature-on-phone": "PC temperature on your phone",
+      "phone-as-pc-monitor": "Phone as a PC stats display",
+      "compare": "SysWatch and other PC monitor apps",
+      "claude-code-on-phone": "Claude Code from your phone"
+    },
     "pages": {
       "pc-temperature-on-phone": {
         "title": "PC temperature on your phone: CPU and GPU, live | SysWatch",
@@ -17,7 +22,7 @@
           { "h2": "Get told when it runs hot", "id": "alerts" },
           { "p": "You do not have to watch it. Open <b>Tools</b>, then <b>Alerts</b>, or tap the bell on Overview. Pick CPU temperature or GPU temperature and set a limit, for example above 85°C. The limit is drawn as a red line on the gauge, and your phone notifies you when it is crossed." },
           { "list": ["A quiet period per alert, from 1 minute to 1 hour, so one spike is one notification.", "Alerts also work on load, memory, battery, network speed and storage.", "Starter alerts set the common ones in one tap."] },
-          { "shots": ["overview", "alerts"] },
+          { "shots": ["v15-overview", "alerts"] },
           { "h2": "Keep it in view", "id": "view" },
           { "p": "For a long session, stand the phone by the keyboard and open standby: an always-on screen that shows temperature and load in large type. See <a href=\"{display}\">how to use a phone as a PC stats display</a>." },
           { "h2": "If no temperature shows", "id": "missing" },
@@ -42,18 +47,77 @@
           { "h2": "Pick a face", "id": "faces" },
           { "p": "There are over forty standby faces in eight collections, in portrait and landscape:" },
           { "list": ["21 clocks, gauges and graphs: rings, bars, big numerals and traces for CPU, GPU, memory, temperatures and network.", "8 art faces that turn the readings into shapes and colour: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type and Pixel.", "6 music faces that show what the PC is playing, with its cover, play controls and volume.", "3 weather faces for the town you pick: Sky, Forecast and Scene.", "4 Claude faces for Claude Code on your PC: Workstation, Buddy, Sessions and Usage.", "Mine: build your own face on a grid, with the readings, the clock, the weather and your own pictures."] },
-          { "shots": ["face-ink", "face-bauhaus", "face-blocks"] },
+          { "shots": ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"] },
           { "h2": "Settings worth knowing", "id": "settings" },
           { "list": ["<b>Dim after 30 seconds</b> lowers the brightness until you tap. Switch it off to stay bright.", "Full screen fills the display edge to edge; framed leaves a margin.", "The rotate button locks portrait or landscape, or follows the phone.", "A home screen widget shows the same readings when you do not want the screen on all day."] },
           { "h2": "Good to know", "id": "limits" },
           { "list": ["It works over Wi-Fi. There is no USB mode, so the phone needs your network, not a cable to the PC.", "An always-on screen uses power. Keep the phone on its charger.", "For alerts on heat, see <a href=\"{temps}\">PC temperature on your phone</a>.", "Away from home, Cloud by DevLune or <a href=\"{tailscale}\">Tailscale</a> keeps the readings coming."] },
           { "actions": true }
         ]
+      },
+      "compare": {
+        "title": "SysWatch compared with other PC monitor apps | SysWatch",
+        "description": "How SysWatch compares with Remote System Monitor, PhoneBox, PC HW Monitor, MoBro and HWMonitor PRO: platforms, price, connection and setup, side by side.",
+        "crumb": "Compared",
+        "kicker": "Comparison",
+        "h1": "SysWatch and other PC monitor apps for your phone",
+        "lead": "Several apps put a PC's readings on a phone. They differ in what runs on the PC, what they cost, how they connect and how long setup takes. Here is where each one fits, SysWatch included.",
+        "blocks": [
+          { "h2": "Side by side", "id": "table" },
+          { "p": "As of December 2026, from each app's own page or store listing. Where a fact was not published, the cell says so." },
+          {
+            "table": {
+              "head": ["App", "On the PC", "Price", "Connection", "Setup"],
+              "rows": [
+                ["SysWatch", "Windows 10 and 11", "Free, no ads, no account", "Wi-Fi, Tailscale, or Cloud by DevLune from anywhere", "Install the Windows app, scan a QR code"],
+                ["Remote System Monitor", "Windows", "Free for personal use", "Wi-Fi or USB", "Install a Windows server"],
+                ["PhoneBox", "Windows, Linux, macOS", "Free, open source (MIT)", "Wi-Fi, USB or Tailscale", "A one-line install script, settings in a browser"],
+                ["PC HW Monitor", "Windows", "Free, open source (AGPL-3.0)", "Wi-Fi, optional Cloudflare Tunnel", "A portable server, QR code or network scan; the phone app is on F-Droid"],
+                ["MoBro", "Windows", "Free", "Not stated", "Install the Windows app and HWiNFO or a similar sensor tool"],
+                ["HWMonitor PRO for Android", "Windows, Android", "Paid licence", "Your network", "Turn on Listening Mode and type the PC's address"]
+              ]
+            }
+          },
+          { "h2": "When SysWatch fits", "id": "syswatch" },
+          { "list": ["You want a phone app from Google Play and a pairing that is one scan, with no account.", "The phone sits on your desk: over forty standby faces, your own face, burn-in protection.", "You want alerts with limits drawn on the gauges, and readings away from home without a tunnel.", "You run Claude Code, Codex or OpenCode and want to answer them from the phone.", "You read English, German, French, Spanish or Russian."] },
+          { "h2": "When another app fits better", "id": "others" },
+          { "list": ["A USB cable instead of Wi-Fi: Remote System Monitor or PhoneBox.", "A Linux or macOS PC: PhoneBox. SysWatch is Windows only today.", "Game FPS or several PCs in one app: PC HW Monitor.", "Every sensor HWiNFO can see: MoBro.", "An iPhone: SysWatch has no iOS app."] },
+          { "h2": "About this page", "id": "note" },
+          { "p": "SysWatch is made by DevLune, so read this as the maker's view. The table only repeats what each app says about itself. If a line is out of date, <a href=\"{issues}\">tell us on GitHub</a> and it gets fixed." },
+          { "actions": true }
+        ]
+      },
+      "claude-code-on-phone": {
+        "title": "Claude Code, Codex and OpenCode from your phone | SysWatch",
+        "description": "Follow Claude Code, Codex and OpenCode sessions on your Android phone, allow or deny their prompts and type the next one. Free, over Wi-Fi or Tailscale.",
+        "crumb": "Agents on your phone",
+        "kicker": "Agents guide",
+        "h1": "Answer Claude Code, Codex and OpenCode from your phone",
+        "lead": "A coding agent stops to ask before it runs a command, and the answer waits until you walk back to the desk. SysWatch puts every session on your Android phone, so you can read along, allow or deny, and type the next prompt from the couch.",
+        "blocks": [
+          { "h2": "What you need", "id": "need" },
+          { "list": ["Claude Code, Codex or OpenCode running on a Windows 10 or 11 PC.", "SysWatch 0.6.0 or newer on the PC and the current SysWatch app on an Android phone.", "Local mode on the same Wi-Fi, or Tailscale. Agents never go through the cloud."] },
+          { "h2": "Set it up", "id": "setup" },
+          { "steps": ["Install SysWatch on the PC. The <a href=\"{guide}\">install guide</a> has the download.", "Open <b>Settings</b>, then <b>Agents</b>. Each agent on the PC has a card: choose <b>Install</b> on the ones you use.", "For Codex, type <b>/hooks</b> in Codex once and trust SysWatch's hooks. Codex asks again after a SysWatch update.", "Pair the phone: open <b>Pairing</b> on the PC and scan the QR code with the SysWatch app.", "Open the <b>Agents</b> tab on the phone. A session started before the hooks were installed can be watched, not answered."], "id": "setup" },
+          { "h2": "What you can do from the phone", "id": "do" },
+          { "list": ["See every session as a card: the agent, the project, what it is doing, the model and the tokens so far.", "Read the conversation in the console's own colours, with subagents and background tasks.", "Allow or Deny a permission prompt from the app or its notification, also on the lock screen.", "Type the next prompt to a session.", "Keep an eye on your 5-hour and weekly limits, and on tokens and cost for OpenCode."] },
+          { "shots": ["v15-agents", "v15-convo"] },
+          { "h2": "Agent by agent", "id": "agents" },
+          { "list": ["Claude Code: sessions, conversations, prompts, permission holds and your 5-hour and weekly limits.", "Codex: sessions, conversations and its usage limits from its own files; Allow, Deny and prompts through SysWatch's Codex hooks.", "OpenCode: sessions, tokens and cost; permissions are answered allow once or reject, never always, through a small SysWatch plugin."] },
+          { "h2": "Private by design", "id": "private" },
+          { "p": "Agent data stays on Wi-Fi and Tailscale, never the cloud. SysWatch reads the files the agents already write, so no tokens are spent, and it never reads their credentials or calls their makers' servers. Remove in Settings, Agents takes SysWatch's hooks out again. Claude Code is a trademark of Anthropic and Codex of OpenAI; SysWatch is not affiliated with either, or with OpenCode." },
+          { "actions": true }
+        ]
       }
     }
   },
   "de": {
-    "nav": { "pc-temperature-on-phone": "PC-Temperatur auf dem Handy", "phone-as-pc-monitor": "Handy als PC-Anzeige" },
+    "nav": {
+      "pc-temperature-on-phone": "PC-Temperatur auf dem Handy",
+      "phone-as-pc-monitor": "Handy als PC-Anzeige",
+      "compare": "SysWatch und andere PC-Monitor-Apps",
+      "claude-code-on-phone": "Claude Code vom Handy"
+    },
     "pages": {
       "pc-temperature-on-phone": {
         "title": "PC-Temperatur auf dem Handy: CPU und GPU live | SysWatch",
@@ -70,7 +134,7 @@
           { "h2": "Bescheid bekommen, wenn er heiß wird", "id": "alerts" },
           { "p": "Du musst nicht hinsehen. Öffne <b>Tools</b>, dann <b>Alarme</b>, oder tippe in der Übersicht auf die Glocke. Wähle CPU-Temperatur oder GPU-Temperatur und lege eine Grenze fest, zum Beispiel über 85 °C. Die Grenze erscheint als rote Linie auf der Anzeige, und dein Handy benachrichtigt dich, wenn sie überschritten wird." },
           { "list": ["Eine Ruhezeit pro Warnung, von 1 Minute bis 1 Stunde, damit eine Spitze nur eine Benachrichtigung auslöst.", "Warnungen gibt es auch für Auslastung, Arbeitsspeicher, Akku, Netzwerktempo und Speicherplatz.", "Startwarnungen richten die üblichen mit einem Tippen ein."] },
-          { "shots": ["overview", "alerts"] },
+          { "shots": ["v15-overview", "alerts"] },
           { "h2": "Im Blick behalten", "id": "view" },
           { "p": "Für eine lange Sitzung stellst du das Handy neben die Tastatur und öffnest Standby: einen dauerhaft eingeschalteten Bildschirm, der Temperatur und Auslastung groß zeigt. Mehr dazu unter <a href=\"{display}\">Handy als PC-Anzeige nutzen</a>." },
           { "h2": "Wenn keine Temperatur erscheint", "id": "missing" },
@@ -95,18 +159,77 @@
           { "h2": "Ein Design wählen", "id": "faces" },
           { "p": "Es gibt über vierzig Standby-Designs in acht Sammlungen, im Hoch- und Querformat:" },
           { "list": ["21 Uhren, Anzeigen und Graphen: Ringe, Balken, große Ziffern und Kurven für CPU, GPU, Arbeitsspeicher, Temperaturen und Netzwerk.", "8 Kunst-Designs, die die Werte in Formen und Farbe verwandeln: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type und Pixel.", "6 Musik-Designs, die zeigen, was der PC abspielt, mit Cover, Wiedergabetasten und Lautstärke.", "3 Wetter-Designs für den Ort, den du wählst: Himmel, Vorhersage und Szene.", "4 Claude-Designs für Claude Code auf deinem PC: Arbeitsplatz, Buddy, Sitzungen und Nutzung.", "Meine: Bau dir ein eigenes Design auf einem Raster, mit den Werten, der Uhr, dem Wetter und eigenen Bildern."] },
-          { "shots": ["face-ink", "face-bauhaus", "face-blocks"] },
+          { "shots": ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"] },
           { "h2": "Nützliche Einstellungen", "id": "settings" },
           { "list": ["<b>Nach 30 Sekunden abdunkeln</b> senkt die Helligkeit, bis du tippst. Schalte es aus, damit die Anzeige hell bleibt.", "Vollbild füllt das Display bis zum Rand, mit Rahmen bleibt ein Abstand.", "Die Drehen-Schaltfläche hält Hoch- oder Querformat fest oder folgt dem Handy.", "Ein Widget auf dem Startbildschirm zeigt dieselben Werte, wenn der Bildschirm nicht den ganzen Tag an sein soll."] },
           { "h2": "Gut zu wissen", "id": "limits" },
           { "list": ["Es läuft über WLAN. Einen USB-Modus gibt es nicht: Das Handy braucht dein Netzwerk, kein Kabel zum PC.", "Ein dauerhaft eingeschalteter Bildschirm braucht Strom. Lass das Handy am Ladegerät.", "Für Warnungen bei Hitze siehe <a href=\"{temps}\">PC-Temperatur auf dem Handy</a>.", "Unterwegs liefern Cloud by DevLune oder <a href=\"{tailscale}\">Tailscale</a> die Werte weiter."] },
           { "actions": true }
         ]
+      },
+      "compare": {
+        "title": "SysWatch im Vergleich mit anderen PC-Monitoren | SysWatch",
+        "description": "So schlägt sich SysWatch neben Remote System Monitor, PhoneBox, PC HW Monitor, MoBro und HWMonitor PRO: Plattformen, Preis, Verbindung, Einrichtung.",
+        "crumb": "Vergleich",
+        "kicker": "Vergleich",
+        "h1": "SysWatch und andere PC-Monitor-Apps fürs Handy",
+        "lead": "Mehrere Apps bringen die Werte eines PCs aufs Handy. Sie unterscheiden sich darin, was auf dem PC läuft, was sie kosten, wie sie sich verbinden und wie lange die Einrichtung dauert. Hier steht, wofür welche passt, SysWatch eingeschlossen.",
+        "blocks": [
+          { "h2": "Nebeneinander", "id": "table" },
+          { "p": "Stand Dezember 2026, nach der eigenen Seite oder dem Store-Eintrag jeder App. Wo eine Angabe fehlt, steht es in der Zelle." },
+          {
+            "table": {
+              "head": ["App", "Auf dem PC", "Preis", "Verbindung", "Einrichtung"],
+              "rows": [
+                ["SysWatch", "Windows 10 und 11", "Kostenlos, ohne Werbung, ohne Konto", "WLAN, Tailscale oder Cloud von DevLune von überall", "Windows-App installieren, QR-Code scannen"],
+                ["Remote System Monitor", "Windows", "Kostenlos für den privaten Gebrauch", "WLAN oder USB", "Einen Windows-Server installieren"],
+                ["PhoneBox", "Windows, Linux, macOS", "Kostenlos, Open Source (MIT)", "WLAN, USB oder Tailscale", "Ein einzeiliges Installationsskript, Einstellungen im Browser"],
+                ["PC HW Monitor", "Windows", "Kostenlos, Open Source (AGPL-3.0)", "WLAN, optional Cloudflare Tunnel", "Ein portabler Server, QR-Code oder Netzwerksuche; die Handy-App gibt es bei F-Droid"],
+                ["MoBro", "Windows", "Kostenlos", "Nicht angegeben", "Die Windows-App und HWiNFO oder ein ähnliches Sensor-Tool installieren"],
+                ["HWMonitor PRO for Android", "Windows, Android", "Kostenpflichtige Lizenz", "Dein Netzwerk", "Listening Mode einschalten und die Adresse des PCs eintippen"]
+              ]
+            }
+          },
+          { "h2": "Wann SysWatch passt", "id": "syswatch" },
+          { "list": ["Du willst eine Handy-App aus Google Play und eine Kopplung mit einem Scan, ohne Konto.", "Das Handy steht auf dem Schreibtisch: über 40 Standby-Zifferblätter, dein eigenes, Schutz vor Einbrennen.", "Du willst Warnungen mit Grenzen auf den Anzeigen und Werte unterwegs, ohne Tunnel.", "Du nutzt Claude Code, Codex oder OpenCode und willst ihnen vom Handy aus antworten.", "Du liest Englisch, Deutsch, Französisch, Spanisch oder Russisch."] },
+          { "h2": "Wann eine andere App besser passt", "id": "others" },
+          { "list": ["Ein USB-Kabel statt WLAN: Remote System Monitor oder PhoneBox.", "Ein PC mit Linux oder macOS: PhoneBox. SysWatch gibt es derzeit nur für Windows.", "FPS in Spielen oder mehrere PCs in einer App: PC HW Monitor.", "Jeder Sensor, den HWiNFO sieht: MoBro.", "Ein iPhone: SysWatch hat keine iOS-App."] },
+          { "h2": "Zu dieser Seite", "id": "note" },
+          { "p": "SysWatch kommt von DevLune, lies das also als Sicht des Herstellers. Die Tabelle gibt nur wieder, was jede App über sich selbst sagt. Ist eine Zeile veraltet, <a href=\"{issues}\">sag es uns auf GitHub</a>, dann wird sie korrigiert." },
+          { "actions": true }
+        ]
+      },
+      "claude-code-on-phone": {
+        "title": "Claude Code, Codex und OpenCode vom Handy | SysWatch",
+        "description": "Verfolge Sitzungen von Claude Code, Codex und OpenCode auf dem Android-Handy, erlaube oder lehne Anfragen ab und tippe den nächsten Prompt. Kostenlos.",
+        "crumb": "Agents auf dem Handy",
+        "kicker": "Agents-Anleitung",
+        "h1": "Claude Code, Codex und OpenCode vom Handy aus antworten",
+        "lead": "Ein Coding-Agent hält an und fragt, bevor er einen Befehl ausführt, und die Antwort wartet, bis du zurück am Schreibtisch bist. SysWatch bringt jede Sitzung auf dein Android-Handy: mitlesen, erlauben oder ablehnen und den nächsten Prompt tippen, vom Sofa aus.",
+        "blocks": [
+          { "h2": "Was du brauchst", "id": "need" },
+          { "list": ["Claude Code, Codex oder OpenCode auf einem PC mit Windows 10 oder 11.", "SysWatch 0.6.0 oder neuer auf dem PC und die aktuelle SysWatch-App auf einem Android-Handy.", "Den lokalen Modus im selben WLAN oder Tailscale. Agents laufen nie über die Cloud."] },
+          { "h2": "Einrichten", "id": "setup" },
+          { "steps": ["Installiere SysWatch auf dem PC. Die <a href=\"{guide}\">Installationsanleitung</a> hat den Download.", "Öffne <b>Einstellungen</b>, dann <b>Agenten</b>. Jeder Agent auf dem PC hat eine Karte: wähle <b>Installieren</b> bei denen, die du nutzt.", "Bei Codex tippst du einmal <b>/hooks</b> in Codex und vertraust den Hooks von SysWatch. Nach einem SysWatch-Update fragt Codex erneut.", "Kopple das Handy: Öffne <b>Kopplung</b> auf dem PC und scanne den QR-Code mit der SysWatch-App.", "Öffne den Tab <b>Agenten</b> auf dem Handy. Eine Sitzung, die vor dem Installieren der Hooks begann, kannst du verfolgen, aber nicht beantworten."], "id": "setup" },
+          { "h2": "Was du vom Handy aus tun kannst", "id": "do" },
+          { "list": ["Jede Sitzung als Karte sehen: der Agent, das Projekt, was er gerade tut, das Modell und die bisherigen Tokens.", "Das Gespräch in den Farben der Konsole lesen, mit Subagents und Hintergrundaufgaben.", "Eine Berechtigungsanfrage in der App oder ihrer Benachrichtigung erlauben oder ablehnen, auch auf dem Sperrbildschirm.", "Den nächsten Prompt an eine Sitzung tippen.", "Deine 5-Stunden- und Wochenlimits im Blick behalten, bei OpenCode Tokens und Kosten."] },
+          { "shots": ["v15-agents", "v15-convo"] },
+          { "h2": "Agent für Agent", "id": "agents" },
+          { "list": ["Claude Code: Sitzungen, Gespräche, Prompts, Berechtigungsanfragen und deine 5-Stunden- und Wochenlimits.", "Codex: Sitzungen, Gespräche und seine Nutzungslimits aus den eigenen Dateien; Erlauben, Ablehnen und Prompts über die Codex-Hooks von SysWatch.", "OpenCode: Sitzungen, Tokens und Kosten; Berechtigungen werden mit einmal erlauben oder ablehnen beantwortet, nie mit immer, über ein kleines SysWatch-Plugin."] },
+          { "h2": "Privat von Grund auf", "id": "private" },
+          { "p": "Agent-Daten bleiben in WLAN und Tailscale, nie in der Cloud. SysWatch liest die Dateien, die die Agents ohnehin schreiben, es werden also keine Tokens verbraucht, und es liest nie ihre Zugangsdaten und ruft nie die Server ihrer Hersteller auf. Entfernen unter Einstellungen, Agenten nimmt die Hooks von SysWatch wieder heraus. Claude Code ist eine Marke von Anthropic und Codex von OpenAI; SysWatch ist mit keinem von beiden verbunden, auch nicht mit OpenCode." },
+          { "actions": true }
+        ]
       }
     }
   },
   "fr": {
-    "nav": { "pc-temperature-on-phone": "Température du PC sur le téléphone", "phone-as-pc-monitor": "Téléphone en écran de stats PC" },
+    "nav": {
+      "pc-temperature-on-phone": "Température du PC sur le téléphone",
+      "phone-as-pc-monitor": "Téléphone en écran de stats PC",
+      "compare": "SysWatch et les autres moniteurs PC",
+      "claude-code-on-phone": "Claude Code sur le téléphone"
+    },
     "pages": {
       "pc-temperature-on-phone": {
         "title": "Température du PC sur le téléphone : CPU et GPU | SysWatch",
@@ -123,7 +246,7 @@
           { "h2": "Être prévenu quand il chauffe", "id": "alerts" },
           { "p": "Inutile de surveiller. Ouvrez <b>Outils</b>, puis <b>Alertes</b>, ou touchez la cloche dans la Vue d'ensemble. Choisissez la température du CPU ou du GPU et fixez une limite, par exemple au-dessus de 85 °C. La limite apparaît en ligne rouge sur la jauge, et votre téléphone vous envoie une notification quand elle est franchie." },
           { "list": ["Une période de silence par alerte, de 1 minute à 1 heure : un pic, une seule notification.", "Les alertes portent aussi sur la charge, la mémoire, la batterie, le débit réseau et le stockage.", "Les alertes de départ règlent les plus courantes d'un seul geste."] },
-          { "shots": ["overview", "alerts"] },
+          { "shots": ["v15-overview", "alerts"] },
           { "h2": "Le garder sous les yeux", "id": "view" },
           { "p": "Pour une longue session, posez le téléphone près du clavier et ouvrez la veille : un écran toujours allumé qui affiche la température et la charge en grand. Voir <a href=\"{display}\">comment utiliser un téléphone comme écran de stats PC</a>." },
           { "h2": "Si aucune température ne s'affiche", "id": "missing" },
@@ -148,18 +271,77 @@
           { "h2": "Choisir un cadran", "id": "faces" },
           { "p": "Il y a plus de quarante cadrans de veille en huit collections, en portrait et en paysage :" },
           { "list": ["21 horloges, jauges et graphiques : anneaux, barres, grands chiffres et courbes pour le CPU, le GPU, la mémoire, les températures et le réseau.", "8 cadrans artistiques qui changent les mesures en formes et en couleurs : Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type et Pixel.", "6 cadrans musique qui montrent ce que joue le PC, avec la pochette, les commandes de lecture et le volume.", "3 cadrans météo pour la ville choisie : Ciel, Prévisions et Scène.", "4 cadrans Claude pour Claude Code sur votre PC : Poste de travail, Compagnon, Sessions et Utilisation.", "Les miennes : créez votre propre cadran sur une grille, avec les mesures, l'heure, la météo et vos images."] },
-          { "shots": ["face-ink", "face-bauhaus", "face-blocks"] },
+          { "shots": ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"] },
           { "h2": "Réglages utiles", "id": "settings" },
           { "list": ["<b>Atténuer après 30 secondes</b> baisse la luminosité jusqu'à ce que vous touchiez l'écran. Désactivez-le pour rester lumineux.", "Le plein écran remplit l'affichage bord à bord ; le mode encadré laisse une marge.", "Le bouton de rotation verrouille le portrait ou le paysage, ou suit le téléphone.", "Un widget d'écran d'accueil affiche les mêmes mesures quand vous ne voulez pas garder l'écran allumé toute la journée."] },
           { "h2": "Bon à savoir", "id": "limits" },
           { "list": ["Tout passe par le Wi-Fi. Il n'y a pas de mode USB : le téléphone a besoin de votre réseau, pas d'un câble vers le PC.", "Un écran toujours allumé consomme. Laissez le téléphone sur son chargeur.", "Pour les alertes de chauffe, voir <a href=\"{temps}\">la température du PC sur le téléphone</a>.", "Loin de chez vous, Cloud by DevLune ou <a href=\"{tailscale}\">Tailscale</a> continuent de transmettre les mesures."] },
           { "actions": true }
         ]
+      },
+      "compare": {
+        "title": "SysWatch comparé aux autres moniteurs PC | SysWatch",
+        "description": "SysWatch face à Remote System Monitor, PhoneBox, PC HW Monitor, MoBro et HWMonitor PRO : plateformes, prix, connexion et installation, côte à côte.",
+        "crumb": "Comparatif",
+        "kicker": "Comparatif",
+        "h1": "SysWatch et les autres applications de suivi du PC sur téléphone",
+        "lead": "Plusieurs applications affichent les mesures d'un PC sur un téléphone. Elles diffèrent par ce qui tourne sur le PC, leur prix, leur façon de se connecter et le temps d'installation. Voici à quoi chacune convient, SysWatch compris.",
+        "blocks": [
+          { "h2": "Côte à côte", "id": "table" },
+          { "p": "En décembre 2026, d'après la page ou la fiche de chaque application. Quand une information n'est pas publiée, la case l'indique." },
+          {
+            "table": {
+              "head": ["Application", "Sur le PC", "Prix", "Connexion", "Installation"],
+              "rows": [
+                ["SysWatch", "Windows 10 et 11", "Gratuit, sans pub, sans compte", "Wi-Fi, Tailscale ou Cloud par DevLune depuis partout", "Installer l'application Windows, scanner un QR code"],
+                ["Remote System Monitor", "Windows", "Gratuit pour un usage personnel", "Wi-Fi ou USB", "Installer un serveur Windows"],
+                ["PhoneBox", "Windows, Linux, macOS", "Gratuit, open source (MIT)", "Wi-Fi, USB ou Tailscale", "Un script d'installation en une ligne, réglages dans un navigateur"],
+                ["PC HW Monitor", "Windows", "Gratuit, open source (AGPL-3.0)", "Wi-Fi, Cloudflare Tunnel en option", "Un serveur portable, QR code ou recherche sur le réseau ; l'application est sur F-Droid"],
+                ["MoBro", "Windows", "Gratuit", "Non précisé", "Installer l'application Windows et HWiNFO ou un outil de capteurs similaire"],
+                ["HWMonitor PRO for Android", "Windows, Android", "Licence payante", "Votre réseau", "Activer le Listening Mode et saisir l'adresse du PC"]
+              ]
+            }
+          },
+          { "h2": "Quand SysWatch convient", "id": "syswatch" },
+          { "list": ["Vous voulez une application sur Google Play et une association en un scan, sans compte.", "Le téléphone reste sur le bureau : plus de 40 cadrans de veille, le vôtre, une protection contre le marquage.", "Vous voulez des alertes avec des seuils tracés sur les jauges, et vos mesures hors de chez vous sans tunnel.", "Vous utilisez Claude Code, Codex ou OpenCode et voulez leur répondre depuis le téléphone.", "Vous lisez l'anglais, l'allemand, le français, l'espagnol ou le russe."] },
+          { "h2": "Quand une autre application convient mieux", "id": "others" },
+          { "list": ["Un câble USB plutôt que le Wi-Fi : Remote System Monitor ou PhoneBox.", "Un PC sous Linux ou macOS : PhoneBox. SysWatch n'existe que pour Windows pour l'instant.", "Les FPS en jeu ou plusieurs PC dans une seule application : PC HW Monitor.", "Tous les capteurs que voit HWiNFO : MoBro.", "Un iPhone : SysWatch n'a pas d'application iOS."] },
+          { "h2": "À propos de cette page", "id": "note" },
+          { "p": "SysWatch est fait par DevLune : lisez ceci comme le point de vue du fabricant. Le tableau ne reprend que ce que chaque application dit d'elle-même. Si une ligne n'est plus à jour, <a href=\"{issues}\">signalez-le sur GitHub</a> et elle sera corrigée." },
+          { "actions": true }
+        ]
+      },
+      "claude-code-on-phone": {
+        "title": "Claude Code, Codex et OpenCode sur le téléphone | SysWatch",
+        "description": "Suivez les sessions Claude Code, Codex et OpenCode sur votre téléphone Android, autorisez ou refusez leurs demandes et tapez la suite. Gratuit, en Wi-Fi.",
+        "crumb": "Agents sur le téléphone",
+        "kicker": "Guide des agents",
+        "h1": "Répondez à Claude Code, Codex et OpenCode depuis le téléphone",
+        "lead": "Un agent de code s'arrête pour demander avant de lancer une commande, et la réponse attend que vous reveniez au bureau. SysWatch met chaque session sur votre téléphone Android : suivez, autorisez ou refusez, et tapez la consigne suivante depuis le canapé.",
+        "blocks": [
+          { "h2": "Ce qu'il faut", "id": "need" },
+          { "list": ["Claude Code, Codex ou OpenCode sur un PC sous Windows 10 ou 11.", "SysWatch 0.6.0 ou plus récent sur le PC et l'application SysWatch à jour sur un téléphone Android.", "Le mode local sur le même Wi-Fi, ou Tailscale. Les agents ne passent jamais par le cloud."] },
+          { "h2": "Mise en place", "id": "setup" },
+          { "steps": ["Installez SysWatch sur le PC. Le <a href=\"{guide}\">guide d'installation</a> donne le téléchargement.", "Ouvrez <b>Paramètres</b>, puis <b>Agents</b>. Chaque agent du PC a sa carte : choisissez <b>Installer</b> pour ceux que vous utilisez.", "Pour Codex, tapez une fois <b>/hooks</b> dans Codex et faites confiance aux hooks de SysWatch. Codex redemande après une mise à jour de SysWatch.", "Associez le téléphone : ouvrez <b>Association</b> sur le PC et scannez le QR code avec l'application SysWatch.", "Ouvrez l'onglet <b>Agents</b> sur le téléphone. Une session lancée avant l'installation des hooks peut être suivie, pas répondue."], "id": "setup" },
+          { "h2": "Ce que vous pouvez faire depuis le téléphone", "id": "do" },
+          { "list": ["Voir chaque session en carte : l'agent, le projet, ce qu'il fait, le modèle et les tokens consommés.", "Lire la conversation aux couleurs de la console, avec les sous-agents et les tâches de fond.", "Autoriser ou refuser une demande depuis l'application ou sa notification, même sur l'écran de verrouillage.", "Taper la consigne suivante d'une session.", "Garder un œil sur vos limites sur 5 heures et sur la semaine, et sur les tokens et le coût pour OpenCode."] },
+          { "shots": ["v15-agents", "v15-convo"] },
+          { "h2": "Agent par agent", "id": "agents" },
+          { "list": ["Claude Code : sessions, conversations, consignes, demandes d'autorisation et vos limites sur 5 heures et sur la semaine.", "Codex : sessions, conversations et ses limites d'usage lues dans ses propres fichiers ; autoriser, refuser et consignes via les hooks Codex de SysWatch.", "OpenCode : sessions, tokens et coût ; les autorisations sont répondues par autoriser une fois ou refuser, jamais toujours, via un petit plugin SysWatch."] },
+          { "h2": "Privé par conception", "id": "private" },
+          { "p": "Les données des agents restent sur le Wi-Fi et Tailscale, jamais dans le cloud. SysWatch lit les fichiers que les agents écrivent déjà : aucun token n'est dépensé, et il ne lit jamais leurs identifiants ni n'appelle les serveurs de leurs éditeurs. Retirer, dans Paramètres, Agents, enlève les hooks de SysWatch. Claude Code est une marque d'Anthropic et Codex d'OpenAI ; SysWatch n'est affilié à aucun des deux, ni à OpenCode." },
+          { "actions": true }
+        ]
       }
     }
   },
   "es": {
-    "nav": { "pc-temperature-on-phone": "Temperatura del PC en el móvil", "phone-as-pc-monitor": "El móvil como pantalla del PC" },
+    "nav": {
+      "pc-temperature-on-phone": "Temperatura del PC en el móvil",
+      "phone-as-pc-monitor": "El móvil como pantalla del PC",
+      "compare": "SysWatch y otras apps de monitor de PC",
+      "claude-code-on-phone": "Claude Code desde el móvil"
+    },
     "pages": {
       "pc-temperature-on-phone": {
         "title": "Temperatura del PC en el móvil: CPU y GPU | SysWatch",
@@ -176,7 +358,7 @@
           { "h2": "Recibe un aviso cuando se caliente", "id": "alerts" },
           { "p": "No hace falta estar mirando. Abre <b>Herramientas</b> y luego <b>Alertas</b>, o toca la campana en Resumen. Elige temperatura de la CPU o de la GPU y pon un límite, por ejemplo por encima de 85 °C. El límite se dibuja como una línea roja en el indicador, y el móvil te avisa cuando se supera." },
           { "list": ["Un periodo de silencio por alerta, de 1 minuto a 1 hora, para que un pico sea un solo aviso.", "Las alertas también sirven para carga, memoria, batería, velocidad de red y almacenamiento.", "Las alertas iniciales configuran las más comunes con un toque."] },
-          { "shots": ["overview", "alerts"] },
+          { "shots": ["v15-overview", "alerts"] },
           { "h2": "Tenlo a la vista", "id": "view" },
           { "p": "Para una sesión larga, apoya el móvil junto al teclado y abre el modo reposo: una pantalla siempre encendida que muestra la temperatura y la carga en grande. Mira <a href=\"{display}\">cómo usar un móvil como pantalla de estadísticas del PC</a>." },
           { "h2": "Si no aparece ninguna temperatura", "id": "missing" },
@@ -201,18 +383,77 @@
           { "h2": "Elige una esfera", "id": "faces" },
           { "p": "Hay más de cuarenta esferas de reposo en ocho colecciones, en vertical y en horizontal:" },
           { "list": ["21 relojes, diales y gráficos: anillos, barras, números grandes y trazos para CPU, GPU, memoria, temperaturas y red.", "8 esferas artísticas que convierten las lecturas en formas y color: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type y Pixel.", "6 esferas de música que muestran lo que suena en el PC, con su portada, los controles de reproducción y el volumen.", "3 esferas del tiempo para la ciudad que elijas: Cielo, Pronóstico y Escena.", "4 esferas de Claude para Claude Code en tu PC: Estación, Compañero, Sesiones y Uso.", "Mías: crea tu propia esfera sobre una cuadrícula, con las lecturas, la hora, el tiempo y tus imágenes."] },
-          { "shots": ["face-ink", "face-bauhaus", "face-blocks"] },
+          { "shots": ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"] },
           { "h2": "Ajustes que conviene conocer", "id": "settings" },
           { "list": ["<b>Atenuar tras 30 segundos</b> baja el brillo hasta que tocas la pantalla. Desactívalo para que siga brillante.", "La pantalla completa ocupa todo de borde a borde; con marco queda un margen.", "El botón de girar fija la posición vertical u horizontal, o sigue al móvil.", "Un widget en la pantalla de inicio muestra las mismas lecturas cuando no quieres la pantalla encendida todo el día."] },
           { "h2": "Conviene saber", "id": "limits" },
           { "list": ["Funciona por wifi. No hay modo USB: el móvil necesita tu red, no un cable al PC.", "Una pantalla siempre encendida gasta energía. Deja el móvil en el cargador.", "Para alertas de calor, mira <a href=\"{temps}\">la temperatura del PC en el móvil</a>.", "Fuera de casa, Cloud by DevLune o <a href=\"{tailscale}\">Tailscale</a> siguen enviando las lecturas."] },
           { "actions": true }
         ]
+      },
+      "compare": {
+        "title": "SysWatch frente a otras apps de monitor de PC | SysWatch",
+        "description": "SysWatch frente a Remote System Monitor, PhoneBox, PC HW Monitor, MoBro y HWMonitor PRO: plataformas, precio, conexión e instalación, lado a lado.",
+        "crumb": "Comparativa",
+        "kicker": "Comparativa",
+        "h1": "SysWatch y otras apps para ver tu PC en el móvil",
+        "lead": "Varias apps llevan las lecturas de un PC al móvil. Se diferencian en lo que se ejecuta en el PC, lo que cuestan, cómo se conectan y cuánto tarda la instalación. Aquí está para qué sirve cada una, SysWatch incluida.",
+        "blocks": [
+          { "h2": "Lado a lado", "id": "table" },
+          { "p": "A diciembre de 2026, según la página o la ficha de cada app. Si un dato no está publicado, la celda lo indica." },
+          {
+            "table": {
+              "head": ["App", "En el PC", "Precio", "Conexión", "Instalación"],
+              "rows": [
+                ["SysWatch", "Windows 10 y 11", "Gratis, sin anuncios, sin cuenta", "Wi-Fi, Tailscale o la nube de DevLune desde cualquier lugar", "Instalar la app de Windows, escanear un código QR"],
+                ["Remote System Monitor", "Windows", "Gratis para uso personal", "Wi-Fi o USB", "Instalar un servidor en Windows"],
+                ["PhoneBox", "Windows, Linux, macOS", "Gratis, código abierto (MIT)", "Wi-Fi, USB o Tailscale", "Un script de instalación de una línea, ajustes en el navegador"],
+                ["PC HW Monitor", "Windows", "Gratis, código abierto (AGPL-3.0)", "Wi-Fi, Cloudflare Tunnel opcional", "Un servidor portátil, código QR o búsqueda en la red; la app está en F-Droid"],
+                ["MoBro", "Windows", "Gratis", "No indicado", "Instalar la app de Windows y HWiNFO u otra herramienta de sensores"],
+                ["HWMonitor PRO for Android", "Windows, Android", "Licencia de pago", "Tu red", "Activar Listening Mode y escribir la dirección del PC"]
+              ]
+            }
+          },
+          { "h2": "Cuándo encaja SysWatch", "id": "syswatch" },
+          { "list": ["Quieres una app de Google Play y vincular con un escaneo, sin cuenta.", "El móvil está en tu escritorio: más de 40 esferas de reposo, la tuya propia, protección contra marcas.", "Quieres alertas con límites dibujados en los diales y lecturas fuera de casa sin túnel.", "Usas Claude Code, Codex u OpenCode y quieres responderles desde el móvil.", "Lees inglés, alemán, francés, español o ruso."] },
+          { "h2": "Cuándo encaja mejor otra app", "id": "others" },
+          { "list": ["Un cable USB en lugar de Wi-Fi: Remote System Monitor o PhoneBox.", "Un PC con Linux o macOS: PhoneBox. SysWatch hoy solo funciona en Windows.", "FPS en juegos o varios PC en una app: PC HW Monitor.", "Todos los sensores que ve HWiNFO: MoBro.", "Un iPhone: SysWatch no tiene app para iOS."] },
+          { "h2": "Sobre esta página", "id": "note" },
+          { "p": "SysWatch es de DevLune, así que léelo como la opinión del fabricante. La tabla solo repite lo que cada app dice de sí misma. Si una fila está desactualizada, <a href=\"{issues}\">avísanos en GitHub</a> y se corrige." },
+          { "actions": true }
+        ]
+      },
+      "claude-code-on-phone": {
+        "title": "Claude Code, Codex y OpenCode desde el móvil | SysWatch",
+        "description": "Sigue las sesiones de Claude Code, Codex y OpenCode en tu móvil Android, permite o deniega sus peticiones y escribe la siguiente. Gratis, por Wi-Fi.",
+        "crumb": "Agentes en el móvil",
+        "kicker": "Guía de agentes",
+        "h1": "Responde a Claude Code, Codex y OpenCode desde el móvil",
+        "lead": "Un agente de código se detiene a preguntar antes de ejecutar un comando, y la respuesta espera a que vuelvas al escritorio. SysWatch lleva cada sesión a tu móvil Android: síguela, permite o deniega y escribe la siguiente instrucción desde el sofá.",
+        "blocks": [
+          { "h2": "Qué necesitas", "id": "need" },
+          { "list": ["Claude Code, Codex u OpenCode en un PC con Windows 10 u 11.", "SysWatch 0.6.0 o posterior en el PC y la app SysWatch actualizada en un móvil Android.", "El modo local en la misma Wi-Fi, o Tailscale. Los agentes nunca pasan por la nube."] },
+          { "h2": "Configuración", "id": "setup" },
+          { "steps": ["Instala SysWatch en el PC. La <a href=\"{guide}\">guía de instalación</a> tiene la descarga.", "Abre <b>Ajustes</b> y luego <b>Agentes</b>. Cada agente del PC tiene su tarjeta: elige <b>Instalar</b> en los que uses.", "En Codex, escribe una vez <b>/hooks</b> y confía en los hooks de SysWatch. Codex vuelve a preguntar tras una actualización de SysWatch.", "Vincula el móvil: abre <b>Vinculación</b> en el PC y escanea el código QR con la app SysWatch.", "Abre la pestaña <b>Agentes</b> en el móvil. Una sesión iniciada antes de instalar los hooks se puede seguir, pero no responder."], "id": "setup" },
+          { "h2": "Qué puedes hacer desde el móvil", "id": "do" },
+          { "list": ["Ver cada sesión como una tarjeta: el agente, el proyecto, lo que hace, el modelo y los tokens hasta ahora.", "Leer la conversación con los colores de la consola, con subagentes y tareas en segundo plano.", "Permitir o denegar una petición de permiso desde la app o su notificación, también en la pantalla de bloqueo.", "Escribir la siguiente instrucción a una sesión.", "Vigilar tus límites de 5 horas y semanal, y los tokens y el coste en OpenCode."] },
+          { "shots": ["v15-agents", "v15-convo"] },
+          { "h2": "Agente por agente", "id": "agents" },
+          { "list": ["Claude Code: sesiones, conversaciones, instrucciones, peticiones de permiso y tus límites de 5 horas y semanal.", "Codex: sesiones, conversaciones y sus límites de uso leídos de sus propios archivos; permitir, denegar e instrucciones a través de los hooks de Codex de SysWatch.", "OpenCode: sesiones, tokens y coste; los permisos se responden con permitir una vez o rechazar, nunca siempre, a través de un pequeño plugin de SysWatch."] },
+          { "h2": "Privado desde el diseño", "id": "private" },
+          { "p": "Los datos de los agentes se quedan en la Wi-Fi y Tailscale, nunca en la nube. SysWatch lee los archivos que los agentes ya escriben, así que no se gasta ningún token, y nunca lee sus credenciales ni llama a los servidores de sus fabricantes. Quitar, en Ajustes, Agentes, elimina los hooks de SysWatch. Claude Code es una marca de Anthropic y Codex de OpenAI; SysWatch no está afiliado a ninguna de las dos, ni a OpenCode." },
+          { "actions": true }
+        ]
       }
     }
   },
   "ru": {
-    "nav": { "pc-temperature-on-phone": "Температура ПК на телефоне", "phone-as-pc-monitor": "Телефон как экран статистики ПК" },
+    "nav": {
+      "pc-temperature-on-phone": "Температура ПК на телефоне",
+      "phone-as-pc-monitor": "Телефон как экран статистики ПК",
+      "compare": "SysWatch и другие мониторы ПК",
+      "claude-code-on-phone": "Claude Code с телефона"
+    },
     "pages": {
       "pc-temperature-on-phone": {
         "title": "Температура ПК на телефоне: процессор и GPU | SysWatch",
@@ -229,7 +470,7 @@
           { "h2": "Оповещение о перегреве", "id": "alerts" },
           { "p": "Следить самому не нужно. Откройте <b>Инструменты</b>, затем <b>Оповещения</b>, или нажмите на колокольчик на экране «Обзор». Выберите температуру процессора или видеокарты и задайте предел, например выше 85 °C. Предел отображается красной линией на шкале, а телефон пришлёт уведомление, когда он будет превышен." },
           { "list": ["Период тишины для каждого оповещения, от 1 минуты до 1 часа: один скачок, одно уведомление.", "Оповещения работают также для нагрузки, памяти, батареи, скорости сети и накопителей.", "Готовые оповещения включают самые нужные одним касанием."] },
-          { "shots": ["overview", "alerts"] },
+          { "shots": ["v15-overview", "alerts"] },
           { "h2": "Держите на виду", "id": "view" },
           { "p": "Для долгой сессии поставьте телефон рядом с клавиатурой и откройте режим ожидания: всегда включённый экран, где температура и нагрузка показаны крупно. Смотрите, <a href=\"{display}\">как использовать телефон как экран статистики ПК</a>." },
           { "h2": "Если температура не отображается", "id": "missing" },
@@ -254,11 +495,65 @@
           { "h2": "Выберите циферблат", "id": "faces" },
           { "p": "Доступно более сорока циферблатов режима ожидания в восьми коллекциях, в книжной и альбомной ориентации:" },
           { "list": ["21 циферблат с часами, шкалами и графиками: кольца, шкалы, крупные цифры и графики для процессора, видеокарты, памяти, температур и сети.", "8 художественных, которые превращают показания в формы и цвет: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type и Pixel.", "6 музыкальных: что играет на ПК, с обложкой, кнопками управления и громкостью.", "3 погодных для выбранного города: Небо, Прогноз и Сцена.", "4 циферблата Claude для Claude Code на ПК: Рабочее место, Приятель, Сеансы и Использование.", "Мои: соберите свой циферблат на сетке, с показаниями, часами, погодой и своими картинками."] },
-          { "shots": ["face-ink", "face-bauhaus", "face-blocks"] },
+          { "shots": ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"] },
           { "h2": "Полезные настройки", "id": "settings" },
           { "list": ["<b>Затемнять через 30 секунд</b> снижает яркость, пока вы не коснётесь экрана. Отключите, чтобы экран оставался ярким.", "Полноэкранный режим занимает экран от края до края, с рамкой остаётся отступ.", "Кнопка поворота фиксирует книжную или альбомную ориентацию либо следует за телефоном.", "Виджет на главном экране показывает те же данные, когда держать экран включённым весь день не хочется."] },
           { "h2": "Полезно знать", "id": "limits" },
           { "list": ["Всё работает по Wi-Fi. Режима USB нет: телефону нужна ваша сеть, а не кабель к ПК.", "Всегда включённый экран расходует энергию. Держите телефон на зарядке.", "Об оповещениях о перегреве читайте в разделе <a href=\"{temps}\">Температура ПК на телефоне</a>.", "Вне дома показания продолжают приходить через Cloud by DevLune или <a href=\"{tailscale}\">Tailscale</a>."] },
+          { "actions": true }
+        ]
+      },
+      "compare": {
+        "title": "SysWatch и другие приложения для мониторинга ПК | SysWatch",
+        "description": "Сравнение SysWatch с Remote System Monitor, PhoneBox, PC HW Monitor, MoBro и HWMonitor PRO: платформы, цена, подключение и настройка в одной таблице.",
+        "crumb": "Сравнение",
+        "kicker": "Сравнение",
+        "h1": "SysWatch и другие приложения для мониторинга ПК с телефона",
+        "lead": "Показания ПК на телефон выводят несколько приложений. Они различаются тем, что работает на ПК, ценой, способом подключения и временем настройки. Вот кому что подходит, включая SysWatch.",
+        "blocks": [
+          { "h2": "Рядом", "id": "table" },
+          { "p": "По состоянию на декабрь 2026 года, по странице или карточке каждого приложения. Если сведения не опубликованы, это указано в ячейке." },
+          {
+            "table": {
+              "head": ["Приложение", "На ПК", "Цена", "Подключение", "Настройка"],
+              "rows": [
+                ["SysWatch", "Windows 10 и 11", "Бесплатно, без рекламы и аккаунта", "Wi-Fi, Tailscale или облако DevLune откуда угодно", "Установить программу для Windows, отсканировать QR-код"],
+                ["Remote System Monitor", "Windows", "Бесплатно для личного использования", "Wi-Fi или USB", "Установить сервер для Windows"],
+                ["PhoneBox", "Windows, Linux, macOS", "Бесплатно, открытый код (MIT)", "Wi-Fi, USB или Tailscale", "Однострочный скрипт установки, настройки в браузере"],
+                ["PC HW Monitor", "Windows", "Бесплатно, открытый код (AGPL-3.0)", "Wi-Fi, по желанию Cloudflare Tunnel", "Портативный сервер, QR-код или поиск в сети; приложение в F-Droid"],
+                ["MoBro", "Windows", "Бесплатно", "Не указано", "Установить программу для Windows и HWiNFO или похожую утилиту датчиков"],
+                ["HWMonitor PRO for Android", "Windows, Android", "Платная лицензия", "Ваша сеть", "Включить Listening Mode и ввести адрес ПК"]
+              ]
+            }
+          },
+          { "h2": "Когда подходит SysWatch", "id": "syswatch" },
+          { "list": ["Нужно приложение из Google Play и сопряжение одним сканированием, без аккаунта.", "Телефон стоит на столе: больше 40 циферблатов, свой собственный, защита от выгорания.", "Нужны оповещения с порогами прямо на шкалах и показания вне дома без туннеля.", "Вы работаете с Claude Code, Codex или OpenCode и хотите отвечать им с телефона.", "Вы читаете по-английски, по-немецки, по-французски, по-испански или по-русски."] },
+          { "h2": "Когда лучше подойдёт другое приложение", "id": "others" },
+          { "list": ["Кабель USB вместо Wi-Fi: Remote System Monitor или PhoneBox.", "ПК на Linux или macOS: PhoneBox. SysWatch пока есть только для Windows.", "FPS в играх или несколько ПК в одном приложении: PC HW Monitor.", "Все датчики, которые видит HWiNFO: MoBro.", "iPhone: у SysWatch нет приложения для iOS."] },
+          { "h2": "Об этой странице", "id": "note" },
+          { "p": "SysWatch делает DevLune, так что это взгляд разработчика. В таблице только то, что каждое приложение пишет о себе. Если строка устарела, <a href=\"{issues}\">сообщите на GitHub</a>, и её исправят." },
+          { "actions": true }
+        ]
+      },
+      "claude-code-on-phone": {
+        "title": "Claude Code, Codex и OpenCode с телефона | SysWatch",
+        "description": "Следите за сессиями Claude Code, Codex и OpenCode на телефоне Android, разрешайте или запрещайте запросы и пишите следующий. Бесплатно, по Wi-Fi.",
+        "crumb": "Агенты на телефоне",
+        "kicker": "Руководство по агентам",
+        "h1": "Отвечайте Claude Code, Codex и OpenCode с телефона",
+        "lead": "Агент останавливается и спрашивает разрешения, прежде чем выполнить команду, а ответ ждёт, пока вы вернётесь к столу. SysWatch выводит каждую сессию на телефон Android: читайте, разрешайте или запрещайте и пишите следующий запрос прямо с дивана.",
+        "blocks": [
+          { "h2": "Что понадобится", "id": "need" },
+          { "list": ["Claude Code, Codex или OpenCode на ПК с Windows 10 или 11.", "SysWatch 0.6.0 или новее на ПК и актуальное приложение SysWatch на телефоне Android.", "Локальный режим в той же сети Wi-Fi или Tailscale. Агенты никогда не идут через облако."] },
+          { "h2": "Настройка", "id": "setup" },
+          { "steps": ["Установите SysWatch на ПК. Ссылка на загрузку есть в <a href=\"{guide}\">руководстве по установке</a>.", "Откройте <b>Настройки</b>, затем <b>Агенты</b>. У каждого агента на ПК своя карточка: нажмите <b>Установить</b> у тех, которыми пользуетесь.", "Для Codex один раз введите <b>/hooks</b> в Codex и доверьтесь хукам SysWatch. После обновления SysWatch Codex спросит снова.", "Сопрягите телефон: откройте <b>Привязка</b> на ПК и отсканируйте QR-код приложением SysWatch.", "Откройте вкладку <b>Агенты</b> на телефоне. За сессией, начатой до установки хуков, можно следить, но отвечать ей нельзя."], "id": "setup" },
+          { "h2": "Что можно делать с телефона", "id": "do" },
+          { "list": ["Видеть каждую сессию карточкой: агент, проект, что он делает, модель и потраченные токены.", "Читать разговор в цветах консоли, с субагентами и фоновыми задачами.", "Разрешать или запрещать запрос из приложения или уведомления, в том числе на экране блокировки.", "Писать следующий запрос для сессии.", "Следить за лимитами на 5 часов и на неделю, а для OpenCode за токенами и стоимостью."] },
+          { "shots": ["v15-agents", "v15-convo"] },
+          { "h2": "По агентам", "id": "agents" },
+          { "list": ["Claude Code: сессии, разговоры, запросы, ожидающие разрешения и лимиты на 5 часов и на неделю.", "Codex: сессии, разговоры и лимиты из его собственных файлов; разрешение, запрет и запросы через хуки SysWatch для Codex.", "OpenCode: сессии, токены и стоимость; на разрешения отвечают «разрешить один раз» или «отклонить», никогда «всегда», через небольшой плагин SysWatch."] },
+          { "h2": "Приватно по устройству", "id": "private" },
+          { "p": "Данные агентов остаются в Wi-Fi и Tailscale, никогда в облаке. SysWatch читает файлы, которые агенты и так пишут, поэтому токены не тратятся, и никогда не читает их учётные данные и не обращается к серверам их разработчиков. «Удалить» в разделе Настройки, Агенты убирает хуки SysWatch. Claude Code является товарным знаком Anthropic, Codex принадлежит OpenAI; SysWatch не связан ни с одной из них, ни с OpenCode." },
           { "actions": true }
         ]
       }

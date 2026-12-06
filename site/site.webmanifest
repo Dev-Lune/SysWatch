@@ -1,7 +1,7 @@
 {
   "name": "SysWatch",
   "short_name": "SysWatch",
-  "description": "SysWatch shows your Windows PC’s CPU, GPU, temperatures, memory and network live on your Android phone, with alerts. Free, no ads, no account.",
+  "description": "Your Windows PC’s CPU, GPU, temperatures, memory and network live on your Android phone, with alerts and standby faces. Free, no ads, no account.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#FFFFFF",

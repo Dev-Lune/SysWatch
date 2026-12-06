@@ -16,18 +16,27 @@ OUT = os.path.join(ROOT, "assets", "img")
 PORTRAIT = (0, 100, 1080, 2380)
 TALL = (0, 72, 1080, 2352)  # the 1080x2424 music face captures, same 9:19 crop
 APP = (0, 126, 1080, 2406)  # 1080x2424 app screens from the Pixel 9 emulator: the crop starts under its status bar
+# 1.5.0 captures (Medium Phone emulator, 1080x2400, stand-in PC): new names, so no browser keeps an old copy.
+APP15 = (0, 84, 1080, 2364)   # app screens: under the status bar, 9:19
+FACE15 = (0, 60, 1080, 2340)  # full-screen faces, same 9:19
 JOBS = {
+    "v15-overview": ("1.5.0/ov-crafted-top.png", APP15, (360, 720)),
+    "v15-overview-dark": ("1.5.0/ov-dark.png", APP15, (360, 720)),
+    "v15-weather": ("1.5.0/weather-sheet-2.png", APP15, (360, 720)),
+    "v15-tools": ("1.5.0/tools-1.png", APP15, (360, 720)),
+    "v15-gallery": ("1.5.0/faces-2.png", APP15, (360, 720)),
+    "v15-agents": ("1.5.0/agents-dark.png", APP15, (360, 720)),
+    "v15-convo": ("1.5.0/convo-dark-clean.png", APP15, (360, 720)),
+    "v15-face-ink": ("1.5.0/face-Ink.png", FACE15, (360, 720)),
+    "v15-face-bauhaus": ("1.5.0/face-Bauhaus.png", FACE15, (360, 720)),
+    "v15-face-sky": ("1.5.0/face-Sky.png", FACE15, (360, 720)),
+    "v15-face-vinyl": ("1.5.0/face-Vinyl.png", FACE15, (360, 720)),
+    "v15-face-workstation": ("1.5.0/face-Workstation.png", FACE15, (360, 720)),
+    # 1.4.0 captures of faces that did not change in 1.5.0 (Pixel 9, 1080x2424)
     "face-poster": ("11-standby-poster.png", TALL, (360, 720)),
-    "face-vinyl": ("12-standby-vinyl.png", TALL, (360, 720)),
     "face-glossy": ("13-standby-glossy.png", TALL, (360, 720)),
-    "overview": ("01-overview.png", APP, (360, 720)),
     "alerts": ("07-alert-editor.png", APP, (360, 720)),
-    "settings": ("02-settings.png", APP, (360, 720)),
-    "gallery": ("03-standby-gallery.png", APP, (360, 720)),
-    "face-ink": ("04-standby-ink.png", TALL, (360, 720)),
-    "face-bauhaus": ("05-standby-bauhaus.png", TALL, (360, 720)),
-    "face-blocks": ("09-standby-blocks.png", TALL, (360, 720)),
-    "landscape-light": ("08-overview-landscape-light.png", (0, 90, 2376, 1080), (720, 1440)),  # 2424x1080, 2.4:1 under the status bar
+    "landscape-light": ("08-overview-landscape-light.png", (0, 90, 2376, 1080), (720, 1440)),
 }
 
 os.makedirs(OUT, exist_ok=True)

@@ -157,6 +157,9 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 .tiles{display:grid;gap:14px}
 @media (min-width:600px){.tiles{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.tiles-3{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){.tiles-4{grid-template-columns:repeat(4,1fr)}}
+#why .tile{background:var(--sky)}
+#why .tile:nth-child(2n){border-radius:28px 28px 28px 8px}
 .tile{display:grid;gap:8px;align-content:start;padding:22px;border-radius:28px;background:var(--soft)}
 .tile p{font-size:16px;line-height:1.5}
 .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:18px;background:var(--blue);color:#fff;margin-bottom:4px}
@@ -179,6 +182,13 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 @media (min-width:768px){.playing{padding:48px}}
 @media (min-width:1000px){.playing{grid-template-columns:1fr 1.05fr;align-items:center}.playing .faces{margin:0}#playing .ticks{grid-template-columns:1fr}}
 .playing .sec-head{margin-bottom:24px}
+/* Agents: the points beside two phones (Agents tab, a conversation) */
+.agents{display:grid;gap:28px}
+@media (min-width:1000px){.agents{grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.sec-blue .agents .ticks{grid-template-columns:1fr}}
+.agents-art{position:relative;height:clamp(420px,110vw,520px);max-width:520px;width:100%;margin:0 auto}
+.ag-1,.ag-2{position:absolute;width:min(46vw,250px)}
+.ag-1{left:4%;top:10px;transform:rotate(-5deg);z-index:2}
+.ag-2{right:4%;top:70px;width:min(42vw,220px);transform:rotate(5deg);z-index:1}
 .only{display:inline-flex;margin-top:22px;padding:10px 18px;border-radius:22px;background:#fff;color:var(--blue-xdk);font-weight:600;font-size:16px;line-height:1.35}
 
 /* Connect */

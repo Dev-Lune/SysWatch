@@ -29,7 +29,7 @@ h1{margin-top:34px;color:#fff;font-size:${t.lang === "en" ? 64 : 52}px;line-heig
 .p2{left:290px;top:140px;width:220px;transform:rotate(6deg)}
 </style>
 <div class="c"><div><p class="brand"><img src="/assets/img/icon-96.webp" alt=""><span>SysWatch</span></p><h1>${t.hero.h1}</h1><p class="kicker">${t.hero.kicker}</p></div>
-<div class="art"><i class="blob"></i><div class="phone p1"><img src="/assets/img/overview-720.webp" alt=""></div><div class="phone p2"><img src="/assets/img/face-poster-720.webp" alt=""></div></div></div>`;
+<div class="art"><i class="blob"></i><div class="phone p1"><img src="/assets/img/v15-overview-720.webp" alt=""></div><div class="phone p2"><img src="/assets/img/v15-face-vinyl-720.webp" alt=""></div></div></div>`;
 
 mkdirSync(join(ROOT, "assets", "og"), { recursive: true });
 const browser = await chromium.launch();

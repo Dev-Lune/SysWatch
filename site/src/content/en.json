@@ -5,23 +5,23 @@
   "name": "English",
   "unit": "MB",
   "title": "PC monitor on your phone: CPU, GPU, RAM live | SysWatch",
-  "description": "SysWatch shows your Windows PC's CPU, GPU, temperatures, memory and network live on your Android phone, with alerts. Free, no ads, no account.",
+  "description": "Your Windows PC's CPU, GPU, temperatures, memory and network live on your Android phone, with alerts and standby faces. Free, no ads, no account.",
   "ogAlt": "SysWatch: monitor your PC from your phone",
   "skip": "Skip to content",
   "nav": { "main": "Main", "see": "Features", "connect": "Connect", "setup": "Set up", "faq": "Questions", "language": "Language", "download": "Download" },
   "hero": {
-    "kicker": "PC hardware monitor for Android",
-    "h1": "Monitor your PC from your <em>phone</em>.",
-    "lead": "SysWatch is a PC monitor for your phone. A small Windows app reads your CPU and GPU load and temperature, memory, network, storage and battery. Your Android phone shows them live, like a system monitor you can carry around, and tells you when one crosses a limit you set.",
+    "kicker": "PC monitor for Android",
+    "h1": "Your PC, live on your <em>phone</em>.",
+    "lead": "A small Windows app reads your CPU and GPU load and temperature, memory, network, storage and battery. Your Android phone shows them live, stands on your desk as a second screen and tells you when something runs hot. You pair them with one scan of a QR code.",
     "win": "Download for Windows",
     "play": "Get it on Google Play",
     "meta": "Version {version} · Windows 10 and 11, 64-bit · about {size}",
     "meta2": "Android 7.0 and newer",
-    "reassure": "Free. No ads. No account."
+    "reassure": "Free. No ads. No account. One scan."
   },
   "stats": [
     ["40+", "standby faces"],
-    ["5", "Overview layouts"],
+    ["1", "scan to pair"],
     ["3", "ways to connect"],
     ["0", "ads or accounts"]
   ],
@@ -30,23 +30,27 @@
     "h2": "Your PC stats on your phone, as they move",
     "lead": "Cards for CPU, GPU, memory, network, storage, battery and uptime, each with its own history graph. SysWatch only shows real readings: if your PC does not report something, it is left out.",
     "items": [
-      { "t": "Live readings", "d": "One calm panel, big numbers, one accent colour.", "alt": "SysWatch Overview on an Android phone: CPU load at 60% with its history graph and alert limit, then the GPU card and what the PC is playing" },
-      { "t": "Alerts", "d": "Set a limit on any gauge and choose how often it may repeat.", "alt": "Alert editor in SysWatch: watch CPU load, tell me when it goes above 90%, do not repeat for 5 minutes" },
-      { "t": "Your look", "d": "Accent, theme, density and the order of the cards.", "alt": "SysWatch Look settings: the six styles Stickers, Solid, Banner, Tiles, Pills and Classic, with Stickers chosen" },
-      { "t": "Standby faces", "d": "Over forty always-on faces in eight collections, previewed with your own readings.", "alt": "Faces tab in SysWatch: the current face Rings with a Start button, collection chips and the Clocks collection" }
+      { "t": "Live readings", "d": "Crafted cards with a ring, a graph and the details, or the calm Classic look.", "alt": "SysWatch Overview on an Android phone in the Crafted card style: CPU at 17% in a blue ring, GPU at 64% in a violet ring and memory at 70%, each with its details" },
+      { "t": "Weather", "d": "Pick a town for the forecast on Overview, its own screen and three faces.", "alt": "Weather screen in SysWatch for Lakeside: 10 degrees and clear, the hourly forecast as a line and a ten-day forecast below" },
+      { "t": "Tools", "d": "Timers, the volume of each app and the microphone, shortcuts and power.", "alt": "Tools tab in SysWatch: timer presets of 1, 5, 10 and 25 minutes, then the volume of each app on the PC with Spotify, Chrome and Discord" },
+      { "t": "Standby faces", "d": "Over forty always-on faces in nine collections, or your own.", "alt": "Faces tab in SysWatch: the current face Rings with a Start standby button, collection chips and the Claude faces Workstation and Buddy" }
     ]
   },
   "claude": {
-    "kicker": "Claude Code",
-    "h2": "Answer Claude Code from your phone",
-    "lead": "Running Claude Code on your PC? Follow every session from the phone and answer its permission prompts without walking back to the desk.",
+    "kicker": "Agents",
+    "h2": "Answer your coding agents from your phone",
+    "lead": "Running Claude Code, Codex or OpenCode on your PC? Follow every session from the phone and answer its permission prompts without walking back to the desk.",
     "points": [
-      "Every session as a card: the project, what it is doing, the model and the tokens so far. The conversation reads in Claude Code's own console colours.",
-      "Allow or Deny a permission prompt from the app or its notification, also on the lock screen. While you are at the PC, Claude Code asks there as usual.",
+      "Every session as a card: the agent, the project, what it is doing, the model and the tokens so far. The conversation reads in the console's own colours.",
+      "Allow or Deny a permission prompt from the app or its notification, also on the lock screen. While you are at the PC, the agent asks there as usual.",
       "Type the next prompt to a session, and follow its subagents and background tasks.",
-      "Usage and your 5-hour and weekly limits as rings, read on the PC from files Claude Code already writes. No tokens are spent."
+      "Your 5-hour and weekly limits as rings for Claude Code and Codex, tokens and cost for OpenCode, read on the PC from files the agents already write. No tokens are spent."
     ],
-    "only": "Off until you turn it on in the PC app. Local and Tailscale mode only: conversations never go through the cloud."
+    "only": "Off until you set it up in the PC app, under Settings, Agents. Local and Tailscale mode only: conversations never go through the cloud.",
+    "alts": [
+      "Agents tab in SysWatch in the dark theme: filter chips for Claude Code, Codex and OpenCode, a Codex session waiting for an answer and a Claude Code session working with three subagents",
+      "A Claude Code conversation in SysWatch: steps and results in console colours, a code block and a box to type the next prompt"
+    ]
   },
   "alerts": {
     "kicker": "Alerts",
@@ -61,7 +65,8 @@
     ],
     "rule1": "CPU load above 90%",
     "rule2": "Battery level below 20%",
-    "quiet": "Do not repeat for 5 minutes"
+    "quiet": "Do not repeat for 5 minutes",
+    "alt": "Alert editor in SysWatch: watch CPU load, tell me when it goes above 90%, do not repeat for 5 minutes"
   },
   "look": {
     "kicker": "Look and layout",
@@ -81,9 +86,9 @@
     "h2": "A second screen for your desk",
     "lead": "Stand the phone next to your keyboard and it becomes a second screen for your PC stats: over forty always-on standby faces in eight collections, Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, in portrait and landscape.",
     "faces": [
-      { "t": "Ink", "alt": "Ink standby face: CPU load as a large serif 77% with GPU, memory, network and storage listed below" },
-      { "t": "Bauhaus", "alt": "Bauhaus standby face: a red disc inside a blue ring, CPU at 87% and bars for GPU, memory and storage" },
-      { "t": "Blocks", "alt": "Blocks standby face: red, cream, blue and yellow blocks sized by CPU, GPU, memory and storage" }
+      { "t": "Ink", "alt": "Ink standby face: CPU load as a large serif 42% with GPU, memory, network and storage listed below" },
+      { "t": "Bauhaus", "alt": "Bauhaus standby face: a red disc inside a blue ring, CPU at 63% and bars for GPU, memory and storage" },
+      { "t": "Sky", "alt": "Sky weather standby face: Lakeside at 10 degrees and clear under a drawn sky, with the time and the next hours" }
     ],
     "points": [
       "8 art faces: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type and Pixel. Ink sets your readings like a printed page; Bauhaus turns CPU, GPU and memory into shapes.",
@@ -165,7 +170,7 @@
       { "q": "Does it work away from home?", "a": "Yes, in two of the three connection modes. Cloud by DevLune works from anywhere with internet and needs no setup. Tailscale is instant and private from anywhere, after about five minutes of setup with the <a href=\"{tailscale}\">Tailscale guide</a>. Local works on the same Wi-Fi." },
       { "q": "Does it need an account?", "a": "No. A 6-character pairing code is the only thing linking phone and PC. You scan one QR code and there is nothing to type." },
       { "q": "What can the phone do to my PC?", "a": "Only what you allow. SysWatch is read only, with exceptions you control in Settings on the PC, all in Local and Tailscale mode only. Play, pause and skip for media, and timers, are on by default. Volume and the mixer, lock, sleep, the display, restart, shut down, ending a process, starting a job or shortcut you saved, the clipboard and Claude Code stay off until you switch them on. The phone can never run a command you did not save yourself, and Windows' own processes are hidden from it and never ended." },
-      { "q": "Can I answer Claude Code from my phone?", "a": "Yes, if Claude Code runs on the PC and you turn it on in the PC app. The phone shows every session and its conversation, lets you Allow or Deny a permission prompt, also from the lock screen, and can send the next prompt. It works in Local and Tailscale mode only, never through the cloud. Turning it on adds SysWatch's hooks to Claude Code's settings, and Remove takes them out again." },
+      { "q": "Can I answer Claude Code, Codex or OpenCode from my phone?", "a": "Yes, if the agent runs on the PC and you set it up in the PC app, under Settings, Agents. The phone shows every session and its conversation, lets you Allow or Deny a permission prompt, also from the lock screen, and can send the next prompt. It works in Local and Tailscale mode only, never through the cloud. Setting it up adds SysWatch's hooks (a small plugin for OpenCode) to the agent's own settings, and Remove takes them out again." },
       { "q": "Can the phone show what my PC is playing?", "a": "Yes, in Local and Tailscale mode. The phone shows the title, artist and cover on Overview and in six music standby faces, and can play, pause and skip. None of it goes through the cloud." },
       { "q": "Which PCs are supported?", "a": "SysWatch runs on Windows today: Windows 10 and Windows 11, 64-bit. The phone app needs Android 7.0 or newer." },
       { "q": "Why does Windows warn about the installer?", "a": "The installer is not code signed yet, so Windows SmartScreen shows “Windows protected your PC”. Choose More info, then Run anyway. The <a href=\"{guide}\">SysWatch install guide</a> walks through every step." },
@@ -193,7 +198,7 @@
     "site": "DevLune studio website",
     "work": "More work by DevLune",
     "sponsor": "Sponsor SysWatch",
-    "legal": "Windows is a trademark of the Microsoft group of companies. Android and Google Play are trademarks of Google LLC. Tailscale is a trademark of Tailscale Inc. Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic."
+    "legal": "Windows is a trademark of the Microsoft group of companies. Android and Google Play are trademarks of Google LLC. Tailscale is a trademark of Tailscale Inc. Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic. Codex is a trademark of OpenAI; SysWatch is not affiliated with OpenAI or with OpenCode."
   },
   "features": [
     "Live CPU, GPU, memory, network, storage and battery readings",
@@ -201,8 +206,19 @@
     "Over forty standby faces for a phone on a desk, or one you build yourself",
     "Now playing with cover, plus play, pause and skip in Local and Tailscale mode",
     "Three ways to connect: Local, Cloud by DevLune, Tailscale",
-    "In English, German, French, Spanish and Russian", "Timers, jobs, shortcuts, the clipboard, a mixer and the process tree from the phone in Local and Tailscale mode, when you allow them",
-    "Claude Code sessions, prompts and limits on the phone in Local and Tailscale mode",
+    "In English, German, French, Spanish and Russian",
+    "Timers, jobs, shortcuts, the clipboard, a mixer and the process tree from the phone in Local and Tailscale mode, when you allow them",
+    "Claude Code, Codex and OpenCode sessions, prompts and limits on the phone in Local and Tailscale mode",
     "Weather for your town on Overview and as standby faces"
-  ]
+  ],
+  "why": {
+    "kicker": "Why SysWatch",
+    "h2": "Made to sit on your desk, not in your way",
+    "cells": [
+      { "t": "One scan, no account", "d": "Scan the QR code the PC app shows. No sign-up, no email, nothing to type." },
+      { "t": "Your readings stay home", "d": "In Local mode they never leave your Wi-Fi. Tailscale keeps them private from anywhere, and Cloud by DevLune is there when you want it." },
+      { "t": "A native phone app", "d": "Built for Android, not a web page in a frame: glass that blurs what is under it, over forty standby faces, burn-in protection." },
+      { "t": "Free, with no catch", "d": "No ads, no paid tier, no tracking on this site. GitHub Sponsors is the one way to support it." }
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 # SysWatch
 
-> SysWatch shows your Windows PC’s CPU, GPU, temperatures, memory and network live on your Android phone, with alerts. Free, no ads, no account.
+> Your Windows PC’s CPU, GPU, temperatures, memory and network live on your Android phone, with alerts and standby faces. Free, no ads, no account.
 
 SysWatch is two free apps made by DevLune, a software studio in Hyderabad, India. A small desktop app runs on a Windows PC and reads its hardware. An Android app shows those readings live and sends a notification when one crosses a limit the user set. There are no ads and no account. The phone only reads, except for what the user allows on the PC, in Local and Tailscale mode only. On Wi-Fi or Tailscale the phone can also follow and answer Claude Code sessions running on the PC.
 
@@ -28,6 +28,8 @@ Each guide is also in German, French, Spanish and Russian, under /de, /fr, /es a
 - [Watch your PC from anywhere with Tailscale](https://syswatch.devlune.in/tailscale): Set up Tailscale for SysWatch in about five minutes: a private, encrypted link between your phone and your Windows PC, so local mode works away from home.
 - [Check your PC’s CPU and GPU temperature from your phone](https://syswatch.devlune.in/pc-temperature-on-phone): See your Windows PC’s CPU and GPU temperature live on your Android phone and get told when it runs hot. Free, no ads, no account, set up in minutes.
 - [Turn an old Android phone into a PC stats display](https://syswatch.devlune.in/phone-as-pc-monitor): Turn a spare Android phone into an always-on display for your PC’s CPU, GPU, memory and temperatures. 40+ faces, free, no ads, set up over Wi-Fi in minutes.
+- [Answer Claude Code, Codex and OpenCode from your phone](https://syswatch.devlune.in/claude-code-on-phone): Follow Claude Code, Codex and OpenCode sessions on your Android phone, allow or deny their prompts and type the next one. Free, over Wi-Fi or Tailscale.
+- [SysWatch and other PC monitor apps for your phone](https://syswatch.devlune.in/compare): How SysWatch compares with Remote System Monitor, PhoneBox, PC HW Monitor, MoBro and HWMonitor PRO: platforms, price, connection and setup, side by side.
 - [Translate SysWatch](https://syswatch.devlune.in/translate): Add your language to SysWatch or fix a translation: copy en.xml, translate the text and open a pull request. A merged translation reaches the app by itself.
 
 ## Links

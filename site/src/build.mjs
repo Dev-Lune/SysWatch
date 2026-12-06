@@ -32,8 +32,8 @@ const LINKS = {
 // One URL per page and language: / and /de for the home page, /install and /de/install
 // for a guide. Each is one .html file (de.html, de/install.html), which Cloudflare's
 // auto-trailing-slash and Vercel's cleanUrls both serve without the extension.
-const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "translate"];
-const HOWTO = new Set(["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor"]); // guides whose steps are also HowTo markup
+const GUIDES = ["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone", "compare", "translate"];
+const HOWTO = new Set(["install", "tailscale", "pc-temperature-on-phone", "phone-as-pc-monitor", "claude-code-on-phone"]); // guides whose steps are also HowTo markup
 const KEYS = ["home", ...GUIDES];
 const prefix = (lang) => (lang === LANGS[0] ? "" : `/${lang}`);
 const pathOf = (lang, key) => (key === "home" ? prefix(lang) || "/" : `${prefix(lang)}/${key}`);
@@ -407,7 +407,7 @@ const phoneFaces = (faces, names, keep) => `<div class="faces">\n${faces.map((f,
 // ---- Home page ------------------------------------------------------------------------
 
 function homePage(t, all) {
-  const shots = ["overview", "alerts", "settings", "gallery"];
+  const shots = ["v15-overview", "v15-weather", "v15-tools", "v15-gallery"];
   const main = `<main id="main">
 <section class="hero" aria-labelledby="hero-h">
 <div class="wrap hero-in">
@@ -423,8 +423,8 @@ ${chips(t.hero.reassure).map((r) => `<li>${r}</li>`).join("\n")}
 </div>
 <div class="hero-art">
 <i class="blob blob-1" aria-hidden="true"></i><i class="blob blob-2" aria-hidden="true"></i>
-<div class="phone ph-1">${picture("overview", [360, 720], 360, 760, t.see.items[0].alt, "(min-width: 1000px) 260px, 46vw", true)}</div>
-<div class="phone ph-2">${picture("face-poster", [360, 720], 360, 760, t.playing.faces[0].alt, "(min-width: 1000px) 220px, 40vw")}</div>
+<div class="phone ph-1">${picture("v15-overview", [360, 720], 360, 760, t.see.items[0].alt, "(min-width: 1000px) 260px, 46vw", true)}</div>
+<div class="phone ph-2">${picture("v15-face-vinyl", [360, 720], 360, 760, t.playing.faces[1].alt, "(min-width: 1000px) 220px, 40vw")}</div>
 </div>
 </div>
 </section>
@@ -437,6 +437,13 @@ ${t.stats.map(([n, l]) => `<li><b>${n}</b><span>${l}</span></li>`).join("\n")}
 </div>
 </div>
 
+<section class="sec" id="why" aria-labelledby="why-h">
+<div class="wrap">
+${secHead("why", t.why, "")}
+${tiles(t.why.cells, ["user-minus", "lock-key", "squares-four", "shield-check"], "tiles tiles-4")}
+</div>
+</section>
+
 <section class="sec" id="see" aria-labelledby="see-h">
 <div class="wrap">
 ${secHead("see", t.see)}
@@ -448,9 +455,17 @@ ${t.see.items.map((it, i) => `<figure class="pop"><div class="phone">${picture(s
 
 <section class="sec sec-blue" id="claude" aria-labelledby="claude-h">
 <div class="wrap">
+<div class="agents">
+<div>
 ${secHead("claude", t.claude)}
 ${ticks(t.claude.points)}
 <p class="only">${t.claude.only}</p>
+</div>
+<div class="agents-art">
+<div class="phone ag-1">${picture("v15-agents", [360, 720], 360, 760, t.claude.alts[0], "(min-width: 1000px) 250px, 44vw")}</div>
+<div class="phone ag-2">${picture("v15-convo", [360, 720], 360, 760, t.claude.alts[1], "(min-width: 1000px) 220px, 40vw")}</div>
+</div>
+</div>
 </div>
 </section>
 
@@ -479,7 +494,7 @@ ${tiles(t.look.cells, ["palette", "moon", "squares-four", "list-numbers"])}
 <section class="sec sec-blue" id="standby" aria-labelledby="standby-h">
 <div class="wrap">
 ${secHead("standby", t.standby)}
-${phoneFaces(t.standby.faces, ["face-ink", "face-bauhaus", "face-blocks"], true)}
+${phoneFaces(t.standby.faces, ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"], true)}
 ${ticks(t.standby.points)}
 </div>
 </section>
@@ -492,7 +507,7 @@ ${secHead("playing", t.playing)}
 ${ticks(t.playing.points)}
 <p class="only">${t.playing.only}</p>
 </div>
-${phoneFaces(t.playing.faces, ["face-poster", "face-vinyl", "face-glossy"], false)}
+${phoneFaces(t.playing.faces, ["face-poster", "v15-face-vinyl", "face-glossy"], false)}
 </div>
 </div>
 </section>
@@ -589,7 +604,7 @@ function block(b, t) {
   if (b.actions) return downloadButtons(t);
   if (b.shots) {
     // App screenshots already on the home page, with the alt text written for them there.
-    const alt = { overview: t.see.items[0].alt, alerts: t.see.items[1].alt, gallery: t.see.items[3].alt, "face-ink": t.standby.faces[0].alt, "face-bauhaus": t.standby.faces[1].alt, "face-blocks": t.standby.faces[2].alt };
+    const alt = { "v15-overview": t.see.items[0].alt, "v15-weather": t.see.items[1].alt, "v15-tools": t.see.items[2].alt, "v15-gallery": t.see.items[3].alt, "v15-face-ink": t.standby.faces[0].alt, "v15-face-bauhaus": t.standby.faces[1].alt, "v15-face-sky": t.standby.faces[2].alt, "v15-agents": t.claude.alts[0], "v15-convo": t.claude.alts[1], alerts: t.alerts.alt };
     return `<div class="gshots">${b.shots.map((n) => `<div class="phone">${picture(n, [360, 720], 360, 760, alt[n], "(min-width: 700px) 190px, 30vw")}</div>`).join("")}</div>`;
   }
   if (b.steps) {

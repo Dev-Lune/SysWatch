@@ -5,23 +5,23 @@
   "name": "Français",
   "unit": "Mo",
   "title": "Moniteur PC sur téléphone : CPU, GPU en direct | SysWatch",
-  "description": "SysWatch affiche en direct le CPU, le GPU, les températures, la mémoire et le réseau de votre PC Windows sur votre téléphone Android. Gratuit, sans pub.",
+  "description": "CPU, GPU, températures, mémoire et réseau de votre PC Windows en direct sur votre téléphone Android, avec alertes. Gratuit, sans pub, sans compte.",
   "ogAlt": "SysWatch : surveillez votre PC depuis votre téléphone",
   "skip": "Aller au contenu",
   "nav": { "main": "Navigation principale", "see": "Fonctions", "connect": "Connexion", "setup": "Installation", "faq": "Questions", "language": "Langue", "download": "Télécharger" },
   "hero": {
-    "kicker": "Moniteur matériel PC pour Android",
-    "h1": "Surveillez votre PC depuis votre <em>téléphone</em>.",
-    "lead": "SysWatch est un moniteur PC pour votre téléphone. Une petite application Windows relève la charge et la température du CPU et du GPU, la mémoire, le réseau, le stockage et la batterie. Votre téléphone Android les affiche en direct, comme un moniteur système que l'on garde dans la poche, et vous prévient dès qu'une mesure franchit le seuil que vous avez fixé.",
+    "kicker": "Moniteur PC pour Android",
+    "h1": "Votre PC, en direct sur votre <em>téléphone</em>.",
+    "lead": "Une petite application Windows lit la charge et la température du CPU et du GPU, la mémoire, le réseau, le stockage et la batterie. Votre téléphone Android les affiche en direct, tient sur votre bureau comme second écran et vous prévient quand quelque chose chauffe. L'association se fait en un seul scan d'un QR code.",
     "win": "Télécharger pour Windows",
     "play": "Disponible sur Google Play",
     "meta": "Version {version} · Windows 10 et 11, 64 bits · environ {size}",
     "meta2": "Android 7.0 et versions ultérieures",
-    "reassure": "Gratuit. Sans publicité. Sans compte."
+    "reassure": "Gratuit. Sans publicité. Sans compte. Un scan."
   },
   "stats": [
     ["40+", "cadrans de veille"],
-    ["5", "dispositions de la Vue d'ensemble"],
+    ["1", "scan pour associer"],
     ["3", "façons de se connecter"],
     ["0", "publicité ni compte"]
   ],
@@ -30,23 +30,27 @@
     "h2": "Les stats de votre PC sur votre téléphone, en temps réel",
     "lead": "Des cartes pour le CPU, le GPU, la mémoire, le réseau, le stockage, la batterie et la durée de fonctionnement, chacune avec son graphique d'historique. SysWatch n'affiche que des mesures réelles : ce que votre PC ne communique pas n'apparaît pas.",
     "items": [
-      { "t": "Mesures en direct", "d": "Un seul panneau sobre, de grands chiffres, une seule couleur d'accent.", "alt": "Vue d'ensemble de SysWatch sur un téléphone Android : charge CPU à 60 % avec son graphique d'historique et la limite d'alerte, puis la carte GPU et ce que joue le PC" },
-      { "t": "Alertes", "d": "Fixez un seuil sur n'importe quelle jauge et choisissez la fréquence des rappels.", "alt": "Éditeur d'alerte de SysWatch : surveiller la charge CPU, prévenir quand elle dépasse 90 %, ne pas répéter pendant 5 minutes" },
-      { "t": "Votre style", "d": "Couleur d'accent, thème, densité et ordre des cartes.", "alt": "Réglages d'apparence de SysWatch : les six styles Autocollants, Aplat, Bandeau, Tuiles, Pastilles et Classique, avec Autocollants sélectionné" },
-      { "t": "Cadrans de veille", "d": "Plus de quarante cadrans toujours allumés en huit collections, en aperçu avec vos propres mesures.", "alt": "Onglet Cadrans de SysWatch : le cadran actuel Anneaux avec un bouton pour le lancer, les collections en pastilles et la collection Horloges" }
+      { "t": "Mesures en direct", "d": "Des cartes travaillées avec anneau, graphique et détails, ou le style Classic tout en sobriété.", "alt": "Vue d'ensemble de SysWatch sur un téléphone Android avec le style de carte Crafted : CPU à 17 % dans un anneau bleu, GPU à 64 % dans un anneau violet et mémoire à 70 %, chacun avec ses détails" },
+      { "t": "Météo", "d": "Choisissez une ville pour les prévisions dans la Vue d'ensemble, sur leur propre écran et sur trois cadrans.", "alt": "Écran météo de SysWatch pour Lakeside : 10 degrés et ciel dégagé, les prévisions heure par heure en courbe et dix jours en dessous" },
+      { "t": "Outils", "d": "Minuteurs, le volume de chaque application et le micro, raccourcis et alimentation.", "alt": "Onglet Outils de SysWatch : minuteurs de 1, 5, 10 et 25 minutes, puis le volume de chaque application du PC avec Spotify, Chrome et Discord" },
+      { "t": "Cadrans de veille", "d": "Plus de 40 cadrans toujours allumés en neuf collections, ou le vôtre.", "alt": "Onglet Cadrans de SysWatch : le cadran actuel Rings avec un bouton pour lancer la veille, des puces de collection et les cadrans Claude Workstation et Buddy" }
     ]
   },
   "claude": {
-    "kicker": "Claude Code",
-    "h2": "Répondez à Claude Code depuis votre téléphone",
-    "lead": "Claude Code tourne sur votre PC ? Suivez chaque session depuis le téléphone et répondez à ses demandes d'autorisation sans retourner au bureau.",
+    "kicker": "Agents",
+    "h2": "Répondez à vos agents de code depuis le téléphone",
+    "lead": "Claude Code, Codex ou OpenCode tourne sur votre PC ? Suivez chaque session depuis le téléphone et répondez à ses demandes d'autorisation sans retourner au bureau.",
     "points": [
-      "Chaque session sur une carte : le projet, ce qu'elle fait, le modèle et les jetons utilisés. La conversation s'affiche dans les couleurs de la console de Claude Code.",
-      "Autorisez ou refusez une demande d'autorisation dans l'application ou depuis sa notification, même sur l'écran de verrouillage. Quand vous êtes au PC, Claude Code demande là-bas, comme d'habitude.",
-      "Écrivez la prochaine instruction à une session et suivez ses sous-agents et ses tâches en arrière-plan.",
-      "L'utilisation et vos limites sur 5 heures et sur la semaine en anneaux, lues sur le PC dans les fichiers que Claude Code écrit déjà. Aucun jeton n'est consommé."
+      "Chaque session en carte : l'agent, le projet, ce qu'il fait, le modèle et les tokens consommés. La conversation s'affiche dans les couleurs de la console.",
+      "Autorisez ou refusez une demande d'autorisation depuis l'application ou sa notification, même sur l'écran de verrouillage. Quand vous êtes au PC, l'agent demande là-bas comme d'habitude.",
+      "Tapez la consigne suivante d'une session et suivez ses sous-agents et ses tâches de fond.",
+      "Vos limites sur 5 heures et sur la semaine en anneaux pour Claude Code et Codex, tokens et coût pour OpenCode, lus sur le PC dans les fichiers que les agents écrivent déjà. Aucun token n'est dépensé."
     ],
-    "only": "Désactivé tant que vous ne l'activez pas dans l'application du PC. En mode local et avec Tailscale uniquement : les conversations ne passent jamais par le cloud."
+    "only": "Désactivé tant que vous ne le configurez pas dans l'application du PC, sous Paramètres, Agents. En mode local et avec Tailscale uniquement : les conversations ne passent jamais par le cloud.",
+    "alts": [
+      "Onglet Agents de SysWatch en thème sombre : puces de filtre pour Claude Code, Codex et OpenCode, une session Codex qui attend une réponse et une session Claude Code au travail avec trois sous-agents",
+      "Une conversation Claude Code dans SysWatch : étapes et résultats aux couleurs de la console, un bloc de code et un champ pour la consigne suivante"
+    ]
   },
   "alerts": {
     "kicker": "Alertes",
@@ -61,7 +65,8 @@
     ],
     "rule1": "Charge CPU supérieure à 90 %",
     "rule2": "Niveau de batterie inférieur à 20 %",
-    "quiet": "Ne pas répéter pendant 5 minutes"
+    "quiet": "Ne pas répéter pendant 5 minutes",
+    "alt": "Éditeur d'alerte de SysWatch : surveiller la charge CPU, prévenir quand elle dépasse 90 %, ne pas répéter pendant 5 minutes"
   },
   "look": {
     "kicker": "Style et disposition",
@@ -81,9 +86,9 @@
     "h2": "Un second écran pour votre bureau",
     "lead": "Posez le téléphone à côté du clavier : il devient un second écran pour les stats de votre PC, avec plus de quarante cadrans de veille toujours allumés en huit collections, Claude, Horloges, Jauges, Graphiques, Art, Musique, Météo et Les miennes, en portrait comme en paysage.",
     "faces": [
-      { "t": "Ink", "alt": "Cadran de veille Ink : la charge CPU en grand chiffre à empattements, 77 %, puis GPU, mémoire, réseau et stockage en liste" },
-      { "t": "Bauhaus", "alt": "Cadran de veille Bauhaus : un disque rouge dans un anneau bleu, CPU à 87 % et des barres pour le GPU, la mémoire et le stockage" },
-      { "t": "Blocks", "alt": "Cadran de veille Blocks : des blocs rouge, crème, bleu et jaune dimensionnés selon le CPU, le GPU, la mémoire et le stockage" }
+      { "t": "Ink", "alt": "Cadran de veille Ink : la charge CPU en grand chiffre à empattements, 42 %, avec GPU, mémoire, réseau et stockage en dessous" },
+      { "t": "Bauhaus", "alt": "Cadran de veille Bauhaus : un disque rouge dans un anneau bleu, CPU à 63 % et des barres pour GPU, mémoire et stockage" },
+      { "t": "Sky", "alt": "Cadran météo Sky : Lakeside à 10 degrés, ciel dégagé sous un ciel dessiné, avec l'heure et les prochaines heures" }
     ],
     "points": [
       "8 cadrans artistiques : Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type et Pixel. Ink compose vos mesures comme une page imprimée, Bauhaus transforme CPU, GPU et mémoire en formes.",
@@ -165,7 +170,7 @@
       { "q": "Fonctionne-t-il hors de chez moi ?", "a": "Oui, avec deux des trois modes de connexion. Le cloud par DevLune fonctionne partout où il y a Internet, sans rien configurer. Tailscale est instantané et privé de partout, après environ cinq minutes de configuration avec le <a href=\"{tailscale}\">guide Tailscale</a>. Le mode local fonctionne sur le même Wi-Fi." },
       { "q": "Faut-il créer un compte ?", "a": "Non. Un code d'association de 6 caractères est le seul lien entre le téléphone et le PC. Vous scannez un code QR et il n'y a rien à saisir." },
       { "q": "Que peut faire le téléphone sur mon PC ?", "a": "Seulement ce que vous autorisez. SysWatch fonctionne en lecture seule, avec des exceptions que vous contrôlez dans les paramètres du PC, toutes en mode local et avec Tailscale uniquement. La lecture, la pause et le changement de piste des médias, ainsi que les minuteurs, sont activés par défaut. Le volume et le mélangeur, le verrouillage, la veille, l'écran, le redémarrage, l'arrêt, la fin d'un processus, le lancement d'une tâche ou d'un raccourci enregistré, le presse-papiers et Claude Code restent désactivés tant que vous ne les activez pas. Le téléphone ne peut jamais exécuter une commande que vous n'avez pas enregistrée vous-même, et les processus de Windows lui restent cachés et ne sont jamais terminés." },
-      { "q": "Puis-je répondre à Claude Code depuis mon téléphone ?", "a": "Oui, si Claude Code tourne sur le PC et que vous l'activez dans l'application du PC. Le téléphone affiche chaque session et sa conversation, vous permet d'autoriser ou de refuser une demande d'autorisation, même depuis l'écran de verrouillage, et peut envoyer la prochaine instruction. Cela fonctionne en mode local et avec Tailscale uniquement, jamais par le cloud. L'activer ajoute les hooks de SysWatch aux paramètres de Claude Code, et « Retirer » les enlève." },
+      { "q": "Puis-je répondre à Claude Code, Codex ou OpenCode depuis mon téléphone ?", "a": "Oui, si l'agent tourne sur le PC et que vous le configurez dans l'application du PC, sous Paramètres, Agents. Le téléphone affiche chaque session et sa conversation, permet d'autoriser ou de refuser une demande d'autorisation, même depuis l'écran de verrouillage, et peut envoyer la consigne suivante. Cela ne fonctionne qu'en mode local et avec Tailscale, jamais par le cloud. La configuration ajoute les hooks de SysWatch (un petit plugin pour OpenCode) aux paramètres de l'agent, et Retirer les enlève." },
       { "q": "Le téléphone peut-il afficher ce que joue mon PC ?", "a": "Oui, en mode local et avec Tailscale. Le téléphone affiche le titre, l'artiste et la pochette dans la Vue d'ensemble et dans six cadrans musicaux, et peut lancer, mettre en pause et changer de piste. Rien de tout cela ne passe par le cloud." },
       { "q": "Quels PC sont pris en charge ?", "a": "SysWatch fonctionne aujourd'hui sous Windows : Windows 10 et Windows 11, 64 bits. L'application mobile demande Android 7.0 ou une version ultérieure." },
       { "q": "Pourquoi Windows affiche-t-il un avertissement à l'installation ?", "a": "Le programme d'installation n'est pas encore signé numériquement : Windows SmartScreen affiche donc « Windows a protégé votre ordinateur ». Choisissez « Informations complémentaires », puis « Exécuter quand même ». Le <a href=\"{guide}\">guide d'installation de SysWatch</a> détaille chaque étape." },
@@ -193,7 +198,7 @@
     "site": "Site du studio DevLune",
     "work": "Autres réalisations de DevLune",
     "sponsor": "Soutenir SysWatch",
-    "legal": "Windows est une marque du groupe Microsoft. Android et Google Play sont des marques de Google LLC. Tailscale est une marque de Tailscale Inc. Claude et Claude Code sont des marques d'Anthropic ; SysWatch n'est pas affilié à Anthropic."
+    "legal": "Windows est une marque du groupe Microsoft. Android et Google Play sont des marques de Google LLC. Tailscale est une marque de Tailscale Inc. Claude et Claude Code sont des marques d'Anthropic ; SysWatch n'est pas affilié à Anthropic. Codex est une marque d'OpenAI ; SysWatch n'est affilié ni à OpenAI ni à OpenCode."
   },
   "features": [
     "Mesures en direct du CPU, du GPU, de la mémoire, du réseau, du stockage et de la batterie",
@@ -201,8 +206,19 @@
     "Plus de quarante cadrans de veille pour un téléphone posé sur le bureau, ou le vôtre",
     "Lecture en cours avec pochette, plus lecture, pause et changement de piste en mode local et avec Tailscale",
     "Trois façons de se connecter : Local, Cloud par DevLune, Tailscale",
-    "En anglais, allemand, français, espagnol et russe", "Minuteurs, tâches, raccourcis, presse-papiers, mélangeur et arbre des processus depuis le téléphone en mode local et avec Tailscale, si vous l'autorisez",
-    "Sessions, instructions et limites de Claude Code sur le téléphone en mode local et avec Tailscale",
+    "En anglais, allemand, français, espagnol et russe",
+    "Minuteurs, tâches, raccourcis, presse-papiers, mélangeur et arbre des processus depuis le téléphone en mode local et avec Tailscale, si vous l'autorisez",
+    "Sessions, instructions et limites de Claude Code, Codex et OpenCode sur le téléphone en mode local et avec Tailscale",
     "La météo de votre ville dans la Vue d'ensemble et en cadrans de veille"
-  ]
+  ],
+  "why": {
+    "kicker": "Pourquoi SysWatch",
+    "h2": "Fait pour votre bureau, pas pour vous gêner",
+    "cells": [
+      { "t": "Un scan, aucun compte", "d": "Scannez le QR code affiché par l'application du PC. Pas d'inscription, pas d'e-mail, rien à saisir." },
+      { "t": "Vos mesures restent chez vous", "d": "En mode local, elles ne quittent jamais votre Wi-Fi. Tailscale les garde privées depuis partout, et le Cloud par DevLune est là quand vous le voulez." },
+      { "t": "Une vraie application mobile", "d": "Conçue pour Android, pas une page web dans un cadre : un verre qui floute ce qu'il recouvre, plus de 40 cadrans de veille, une protection contre le marquage." },
+      { "t": "Gratuit, sans contrepartie", "d": "Pas de publicité, pas de version payante, pas de pistage sur ce site. GitHub Sponsors est la seule façon de le soutenir." }
+    ]
+  }
 }
