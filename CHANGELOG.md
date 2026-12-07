@@ -47,7 +47,7 @@ Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separat
 - An agent's permission prompt arrives as a notification with Allow and Deny, also on the lock screen.
 - Live updates in the status bar on Android 16: a running timer, a PC alert or an agent at work.
 - Glass everywhere: the tab bar is a floating glass pill you can hold and slide like a lens, and headers, sheets and dialogs are glass too. A Motion setting (Full, Reduced, Off) covers all of it.
-- 64 standby faces: new agent faces (Workstation, Buddy, Sessions, Usage), weather faces and an Essentials filter.
+- 63 standby faces: new agent faces (Workstation, Buddy, Sessions, Usage), weather faces and an Essentials filter.
 - 24 new art faces in place of the old eight: Blocks, Orbit Arc, Weave, Bloom, Spectrum, Horizon, Gauge, Type, Pixel, Canvas, Circuit, Minimal Stack, Retro Flip, Analog Glow, Glass, Neon Ring, Weather Mix, Media, Terminal, Matrix, Waveform, Dashboard, VHS and Space, which draws the Earth from NASA's own pictures. A face you had picked from the old set opens its nearest new one.
 - The Faces tab shows every face as a live mini card, two to a row.
 - The Crafted look: each reading in its own colours with a drawing of its hardware, on Overview, Tools, Settings and the PC offline screen. Classic stays the calm default.

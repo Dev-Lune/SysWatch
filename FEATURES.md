@@ -86,7 +86,7 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - One ongoing update in the status bar, the most pressing first: a Claude Code prompt, a PC alert, a running timer
 
 **Standby**
-- 64 always-on faces for a phone on a stand, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
+- 63 always-on faces for a phone on a stand, and one you build yourself, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
 - The Faces tab shows every face as a live mini card, two to a row
 - 24 art faces: Blocks, Orbit Arc, Weave, Bloom, Spectrum, Horizon, Gauge, Type, Pixel, Canvas, Circuit, Minimal Stack, Retro Flip, Analog Glow, Glass, Neon Ring, Weather Mix, Media, Terminal, Matrix, Waveform, Dashboard, VHS and Space, which draws the Earth from NASA's own pictures
 - Claude faces: Workstation (the buddy on its stage, the focused session's steps and a clock), Buddy, Sessions and Usage

@@ -34,7 +34,7 @@
     <td align="center" width="25%"><img src="./images/r152-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./images/r152-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>64 standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r152-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>63 standby faces</b></sub></td>
     <td align="center" width="25%"><img src="./images/r152-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
     <td align="center" width="25%"><img src="./images/r152-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
     <td align="center" width="25%"><img src="./images/r152-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
@@ -154,7 +154,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
     <td width="50%" valign="top">
       <h3>A second screen on your desk</h3>
       <ul>
-        <li>64 standby faces, portrait and landscape: clocks, gauges, graphs, music, weather, agents and 24 art faces, and one you build yourself</li>
+        <li>63 standby faces, portrait and landscape: clocks, gauges, graphs, music, weather, agents and 24 art faces, and one you build yourself</li>
         <li>Space draws the Earth from NASA's own pictures</li>
         <li>Now playing: what your PC plays, with its cover, and play, pause and skip from the phone (Local and Tailscale)</li>
         <li>Burn-in protection and auto dim</li>

@@ -20,7 +20,7 @@ Windows SmartScreen will warn that the installer is unrecognised, because it is 
 - **Mixer and microphone.** Volume for each app playing sound, the microphone's mute, display on, and pomodoro on the timers.
 - **Weather.** Type a town in Settings: one line on the PC's Overview, a sheet and three standby faces on the phone. Off until you pick one.
 - **Seven looks** on the PC: glass, Bold light, Bold dark, Fluent, Bench, Paper and Mono. The window has its own title bar.
-- **On the phone:** 64 standby faces with 24 new art faces (Space draws the Earth from NASA's own pictures) and one you build yourself; the Crafted look, each reading in its own colours with its hardware drawn; several PCs on one phone; a sample PC to look around first; glass everywhere with a Motion setting, the Your PC card, quick tools on Overview, four home screen widgets, and live updates in the status bar on Android 16.
+- **On the phone:** 63 standby faces with 24 new art faces (Space draws the Earth from NASA's own pictures) and one you build yourself; the Crafted look, each reading in its own colours with its hardware drawn; several PCs on one phone; a sample PC to look around first; glass everywhere with a Motion setting, the Your PC card, quick tools on Overview, four home screen widgets, and live updates in the status bar on Android 16.
 - **Settings look after themselves.** The last 3 good copies plus a mirror are kept, and a broken file is restored at start. The pairing now survives restarts, updates and reinstalls.
 - **Security.** Reviews of the PC app with their findings fixed: wrong pairing codes are limited per address, and ending a process checks that it is still the same process. Cloud pairing now goes through server functions.
 
