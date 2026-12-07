@@ -10,7 +10,7 @@
   "skip": "Aller au contenu",
   "nav": { "main": "Navigation principale", "see": "Fonctions", "connect": "Connexion", "setup": "Installation", "faq": "Questions", "language": "Langue", "download": "Télécharger" },
   "hero": {
-    "kicker": "Moniteur PC pour Android", "alt": "La vue d'ensemble de SysWatch sur un téléphone, avec le cadran de veille Espace derrière, devant un mur de cadrans de veille",
+    "kicker": "Moniteur PC pour Android", "alt": "L'écran Aperçu de SysWatch sur un téléphone, avec le cadran de veille Espace derrière, devant un mur de cadrans de veille",
     "h1": "Votre PC, en direct sur votre <em>téléphone</em>.",
     "lead": "Une petite application Windows lit la charge et la température du CPU et du GPU, la mémoire, le réseau, le stockage et la batterie. Votre téléphone Android les affiche en direct, tient sur votre bureau comme second écran et vous prévient quand quelque chose chauffe. L'association se fait en un seul scan d'un QR code.",
     "win": "Télécharger pour Windows",
