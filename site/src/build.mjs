@@ -96,9 +96,13 @@ function versioned(html) {
 // rel="noopener" on every link that leaves the site.
 const external = (html) => html.replace(/<a ([^>]*href="https?:\/\/[^>]*)>/g, (m, inner) => (/\brel=/.test(inner) ? m : `<a ${inner} rel="noopener">`));
 
+// The Standby Wall plate behind the hero, the guide heads and the set-up frame. Decorative: alt="", hidden.
+// High priority at the top of a page: it is small (about 20 KB on a phone) and the browser counts it as the LCP.
+const wall = (load = "high") => `<div class="wall" aria-hidden="true">${picture("c7-wall", [1000, 2000], 2000, 1250, "", "100vw", load)}</div>`;
+
 function picture(name, widths, w, h, alt, sizes, eager = false) {
   const set = (ext) => widths.map((x) => `/assets/img/${name}-${x}.${ext} ${x}w`).join(", ");
-  return `<picture><source type="image/avif" srcset="${set("avif")}" sizes="${sizes}"><source type="image/webp" srcset="${set("webp")}" sizes="${sizes}"><img src="/assets/img/${name}-${widths[0]}.webp" width="${w}" height="${h}" alt="${attr(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></picture>`;
+  return `<picture><source type="image/avif" srcset="${set("avif")}" sizes="${sizes}"><source type="image/webp" srcset="${set("webp")}" sizes="${sizes}"><img src="/assets/img/${name}-${widths[0]}.webp" width="${w}" height="${h}" alt="${attr(alt)}" ${eager === true ? 'fetchpriority="high"' : eager ? `fetchpriority="${eager}"` : 'loading="lazy"'} decoding="async"></picture>`;
 }
 
 // Phosphor icons (MIT, phosphoricons.com), regular weight, one file each in src/icons.
@@ -254,8 +258,8 @@ function guideLd(t, key) {
 // ---- Shared page parts ----------------------------------------------------------------
 
 function head(t, key, title, description, ld) {
-  const script = t.lang === "ru" ? "cyrillic" : "latin";
-  const fonts = [`unbounded-${script}`, `rubik-${script}`];
+  // Latin pages: the C pair (Bricolage, Instrument Sans). Neither has Cyrillic, so ru keeps Unbounded and Rubik.
+  const fonts = t.lang === "ru" ? ["unbounded-cyrillic", "rubik-cyrillic"] : ["bricolage-latin", "instrument-sans-latin"];
   const image = abs(og(t.lang));
   const self = abs(pathOf(t.lang, key));
   return `<meta charset="utf-8">
@@ -266,8 +270,8 @@ function head(t, key, title, description, ld) {
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(pathOf(l, key))}">`).join("\n")}
 <link rel="alternate" hreflang="x-default" href="${abs(pathOf(LANGS[0], key))}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#2B44D6">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#07080A">
+<meta name="color-scheme" content="dark">
 ${fonts.map((f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join("\n")}
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -397,7 +401,7 @@ const downloadButtons = (t) => `<div class="actions">
 </div>`;
 const meta = (t) => `<p class="meta">${t.hero.meta}<br>${t.hero.meta2}</p>`;
 const secHead = (id, s, lead = s.lead) => `<div class="sec-head">
-<h2 id="${id}-h">${s.h2}</h2>
+${s.kicker ? `<p class="kick">${s.kicker}</p>\n` : ""}<h2 id="${id}-h">${s.h2}</h2>
 ${lead ? `<p class="lead">${lead}</p>\n` : ""}</div>`;
 const ticks = (list) => `<ul class="ticks">\n${list.map((p) => `<li>${p}</li>`).join("\n")}\n</ul>`;
 const tiles = (cells, icons, cls = "tiles") => `<div class="${cls}">\n${cells.map((c, i) => `<div class="tile">${ic(icons[i])}<h3>${c.t}</h3><p>${c.d}</p></div>`).join("\n")}\n</div>`;
@@ -414,6 +418,7 @@ function homePage(t, all) {
   const shots = ["c7-overview", "c7-weather", "c7-tools", "c7-gallery"];
   const main = `<main id="main">
 <section class="hero" aria-labelledby="hero-h">
+${wall()}
 <div class="wrap hero-in">
 <div class="hero-copy">
 <p class="kicker">${t.hero.kicker}</p>
@@ -426,7 +431,7 @@ ${chips(t.hero.reassure).map((r) => `<li>${r}</li>`).join("\n")}
 </ul>
 </div>
 <div class="hero-art">
-<div class="card c-hero">${picture("c7-hero", [480, 960], 480, 600, t.hero.alt, "(min-width: 1000px) 480px, 90vw", true)}</div>
+<div class="card c-hero">${picture("c7-hero", [480, 960], 480, 600, t.hero.alt, "(min-width: 1000px) 520px, 90vw", true)}</div>
 </div>
 </div>
 </section>
@@ -449,7 +454,7 @@ ${tiles(t.why.cells, ["user-minus", "lock-key", "squares-four", "shield-check"],
 <section class="sec" id="see" aria-labelledby="see-h">
 <div class="wrap">
 ${secHead("see", t.see)}
-<div class="row4">
+<div class="row4" role="region" aria-labelledby="see-h" tabindex="0">
 ${t.see.items.map((it, i) => `<figure class="pop">${shot(shots[i], it.alt, "(min-width: 1000px) 260px, 44vw")}<figcaption><b>${it.t}</b>${it.d}</figcaption></figure>`).join("\n")}
 </div>
 </div>
@@ -473,6 +478,8 @@ ${shot("c7-convo", t.claude.alts[1], "(min-width: 1000px) 220px, 40vw", " ag-2")
 
 <section class="sec" id="alerts" aria-labelledby="alerts-h">
 <div class="wrap">
+<div class="alerting">
+<div>
 ${secHead("alerts", t.alerts)}
 <div class="say" aria-hidden="true">
 <p>${t.alerts.rule1}</p>
@@ -480,6 +487,9 @@ ${secHead("alerts", t.alerts)}
 <span>${icon("timer")}${t.alerts.quiet}</span>
 </div>
 ${ticks(t.alerts.points)}
+</div>
+${shot("c7-alerts", t.alerts.alt, "(min-width: 1000px) 400px, 90vw")}
+</div>
 </div>
 </section>
 
@@ -539,7 +549,8 @@ ${m.vals.map((v, j) => `<div><dt>${t.connect.rows[j]}</dt><dd>${v}</dd></div>`).
 </div>
 </section>
 
-<section class="sec" id="setup" aria-labelledby="setup-h">
+<section class="sec wallsec" id="setup" aria-labelledby="setup-h">
+${wall(false)}
 <div class="wrap">
 ${secHead("setup", t.setup)}
 <ol class="steps">
@@ -623,6 +634,7 @@ function guidePage(t, key, all) {
   const sections = g.blocks.filter((b) => b.h2);
   const main = `<main id="main" class="guide">
 <div class="ghero">
+${wall()}
 <div class="wrap">
 <nav class="crumbs" aria-label="${attr(t.g.crumbs)}">
 <ol><li><a href="${pathOf(t.lang, "home")}">SysWatch</a></li><li aria-current="page">${g.crumb}</li></ol>
@@ -666,9 +678,9 @@ function notFound(all) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | SysWatch</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2B44D6">
-<meta name="color-scheme" content="light">
-<link rel="preload" href="/assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#07080A">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="/assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
@@ -678,6 +690,7 @@ function notFound(all) {
 <header class="top"><div class="wrap top-in"><a class="brand" href="/" aria-label="SysWatch">${logo}${wordmark}</a></div></header>
 <main id="main" class="lost">
 <div class="ghero">
+${wall()}
 <div class="wrap"><div class="guide-head">
 <p class="ghero-n" aria-hidden="true">404</p>
 <h1>This page is not here.</h1>
@@ -736,8 +749,8 @@ out("site.webmanifest", JSON.stringify({
   description: plain(all[0].description),
   start_url: "/",
   display: "browser",
-  background_color: "#FFFFFF",
-  theme_color: "#2B44D6",
+  background_color: "#07080A",
+  theme_color: "#07080A",
   icons: [192, 512].map((s) => ({ src: `/assets/img/icon-${s}.png`, sizes: `${s}x${s}`, type: "image/png" })),
 }, null, 2) + "\n");
 

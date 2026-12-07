@@ -114,21 +114,28 @@ goes live.
 4. Optional: the social cards are rendered with the store kit (`node store-src/render-16.js web` in the app repo) and copied to `assets/og/`.
    Without one, the page uses the English card.
 
-The fonts cover Latin, Latin Extended and Cyrillic: Unbounded (display) and Rubik (body),
-one WOFF2 file per script with its `unicode-range`, so a page only downloads the scripts its
-text uses. `python -I src/fonts.py <dir with the google/fonts TTFs>` writes them. A language in
-another script needs that script added to `src/fonts.py` and `site.css`.
+The fonts: Bricolage Grotesque (display) and Instrument Sans (body) for Latin and Latin
+Extended, the Standby Wall (C) type from `play-assets/store-src/fonts`; neither has Cyrillic, so
+Russian pages use Unbounded (display) and Rubik (body). JetBrains Mono for kickers and code. One
+WOFF2 file per script with its `unicode-range`, so a page only downloads the scripts its text
+uses. `python -I src/fonts.py <dir with the TTFs>` writes them. A language in another script
+needs that script added to `src/fonts.py` and `site.css`.
 
 The German, French, Spanish and Russian pages and guides were machine written from the
 store listing's and the repository docs' wording and have not been read by a native speaker. Corrections are welcome.
 
 ## Design and contrast
 
-Direction D, "Bold cobalt": one cobalt `#2B44D6`, Unbounded for headings, Rubik for text, big
-round shapes. Contrast pairs used (WCAG AA needs 4.5:1 for body text): white on cobalt 7.2:1,
-cobalt on white 7.2:1, link `#1F33AE` on white 9.8:1, body `#383D5C` on white 10.6:1, small
-grey `#555A78` on the palest tint `#E9ECFF` 5.7:1, `#D7DCFF` on cobalt 5.4:1, footer `#B6BBDD`
-on ink 9.4:1. Check a new colour against its background before using it.
+Direction C, "Standby Wall" (7 Dec 2026), the Play listing kit as a page: near-black ground
+`#07080A`, a tilted wall of real standby faces (`c7-wall`, rendered with the same tiles and tilt
+as `render-16.js`) behind the hero, the guide heads and the set-up section, an off-white heavy
+headline under a mono kicker, one grey subline, the real screen large. Claude orange `#D97757`
+only on the agents kicker. The wall drifts a little on scroll with CSS scroll-driven animation
+(no script), and not at all with reduced motion. Contrast pairs used (WCAG AA needs 4.5:1 for
+body text): headline and buttons `#F2F3F5` on `#07080A` 18:1, body `#D2D5DC` 13.6:1, subline
+`#C4C8D0` 11.9:1, kicker and small grey `#9AA0AD` 7.6:1 (6.7:1 on the raised surface
+`#161920`), Claude orange 6.4:1. Text over the wall sits on a veil that is near solid under the
+copy. Check a new colour against its background before using it.
 
 ## Replace a screenshot
 

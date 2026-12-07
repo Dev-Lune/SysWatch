@@ -31,16 +31,20 @@ JOBS = {
     **{f"c7-{k}": (f"../../../../../SysWatch-Release-Images/web-c/cards/{k}.png", (0, 0, 1080, 1440), (360, 720))
        for k in ("overview", "weather", "tools", "gallery", "agents", "convo", "alerts", "face-space", "face-orbit", "face-neon")},
     "c7-hero": ("../../../../../SysWatch-Release-Images/web-c/cards/hero.png", (0, 0, 1080, 1350), (480, 960)),
+    # The face wall behind the hero and the guide heads: the C wall alone, dimmed and veiled on the page, so a lower
+    # quality holds. Rendered from the same tiles and tilt as render-16.js (.C .wall), 2000x1250.
+    "c7-wall": ("../../../../../SysWatch-Release-Images/web-c/cards/wall.png", (0, 0, 2000, 1250), (1000, 2000), 42, 70),
 }
 
 os.makedirs(OUT, exist_ok=True)
-for name, (src, box, widths) in JOBS.items():
+for name, (src, box, widths, *q) in JOBS.items():
+    aq, wq = q or (58, 80)
     im = Image.open(os.path.join(SHOTS, src)).convert("RGB").crop(box)
     for w in widths:
         h = round(im.height * w / im.width)
         r = im.resize((w, h), Image.LANCZOS)
-        r.save(os.path.join(OUT, f"{name}-{w}.avif"), quality=58, speed=2)
-        r.save(os.path.join(OUT, f"{name}-{w}.webp"), quality=80, method=6)
+        r.save(os.path.join(OUT, f"{name}-{w}.avif"), quality=aq, speed=2)
+        r.save(os.path.join(OUT, f"{name}-{w}.webp"), quality=wq, method=6)
         print(name, w, h, *(os.path.getsize(os.path.join(OUT, f"{name}-{w}.{e}")) for e in ("avif", "webp")))
 
 icon = Image.open(ICON).convert("RGBA")

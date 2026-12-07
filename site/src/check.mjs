@@ -66,9 +66,11 @@ for (const key of KEYS) for (const lang of LANGS) {
 
   for (const img of html.match(/<img [^>]*>/g) ?? []) {
     for (const a of ["width", "height"]) if (!new RegExp(` ${a}="[^"]+"`).test(img)) fail(f, `img without ${a}: ${img.slice(0, 80)}`);
-    // alt="" is allowed only for the logo, which sits in a link that carries aria-label="SysWatch".
-    if (!/ alt="[^"]+"/.test(img) && !(/ alt=""/.test(img) && /\/icon-\d+\.webp/.test(img))) fail(f, `img without alt: ${img.slice(0, 80)}`);
+    // alt="" is allowed only for the logo, which sits in a link that carries aria-label="SysWatch",
+    // and the face wall, which sits in an aria-hidden backdrop.
+    if (!/ alt="[^"]+"/.test(img) && !(/ alt=""/.test(img) && /\/(icon-\d+\.webp|c7-wall-\d+\.webp)/.test(img))) fail(f, `img without alt: ${img.slice(0, 80)}`);
   }
+  for (const w of html.match(/<div class="wall"[^>]*>/g) ?? []) if (!/aria-hidden="true"/.test(w)) fail(f, "face wall not aria-hidden");
 
   // The CSP allows no inline style and no script. JSON-LD is a data block, not a script the browser runs.
   if (/ style="/.test(html) || /<style/.test(html)) fail(f, "inline style (the CSP blocks it)");
@@ -98,8 +100,8 @@ for (const key of KEYS) for (const lang of LANGS) {
   // features of an unreleased build can be described, its version cannot.
   for (const v of new Set(html.match(/\b\d+\.\d+\.\d+\b/g) ?? [])) if (v !== RELEASE) fail(f, `mentions version ${v}, but the release is ${RELEASE}`);
   // Each page preloads the display and body fonts for its own script.
-  const script = lang === "ru" ? "cyrillic" : "latin";
-  for (const font of ["unbounded", "rubik"]) if (!html.includes(`<link rel="preload" href="/assets/fonts/${font}-${script}.woff2"`)) fail(f, `does not preload ${font}-${script}`);
+  // Latin: Bricolage and Instrument Sans (the C type); Russian: Unbounded and Rubik (the C pair has no Cyrillic).
+  for (const font of lang === "ru" ? ["unbounded-cyrillic", "rubik-cyrillic"] : ["bricolage-latin", "instrument-sans-latin"]) if (!html.includes(`<link rel="preload" href="/assets/fonts/${font}.woff2"`)) fail(f, `does not preload ${font}`);
 
   // Structured data.
   let graph = [];
@@ -172,7 +174,7 @@ JSON.parse(read("vercel.json"));
 })(ROOT);
 
 const cssBytes = statSync(join(ROOT, "assets/css/site.css")).size;
-if (cssBytes > 26000) fail("site.css", `${cssBytes} bytes (budget 26000)`);
+if (cssBytes > 28000) fail("site.css", `${cssBytes} bytes (budget 28000)`);
 
 console.table(rows);
 console.log(`${rows.length} pages, ${locs.length} sitemap URLs, site.css ${cssBytes} bytes`);
