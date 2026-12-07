@@ -1,6 +1,6 @@
 # SysWatch feature list
 
-Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, the clipboard, shortcuts, the mixer, the process tree and weather need both.
+Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, the clipboard, shortcuts, the mixer, the process tree and weather need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
 
 ## Connection
 
@@ -54,6 +54,8 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - Your alert limit drawn as a red line on the gauge, bar and graph
 - Show, hide and reorder cards; roomy or compact layout; five layouts: Bridge, Gauges, Strip charts, Ledger, Focus
 - When the PC stops answering: the PC drawn asleep, when it was last seen and what to check; it returns to live readings by itself
+- Several PCs on one phone, each with its own pairing: tap the PC's name to switch
+- No PC nearby? Try without a PC shows a sample PC; nothing is paired or saved
 
 **Your PC card**
 - The Windows account picture, the PC's name, user and Windows version, how it is connected, the specs it sent, the SysWatch version, and Unpair
@@ -69,6 +71,7 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - Play, pause and skip from the phone
 
 **Look**
+- Crafted or Classic: Crafted gives each reading its own colours and a drawing of its hardware, on Overview, Tools, Settings and the PC offline screen
 - Six styles: Classic (the default for new installs), Stickers, Solid, Banner, Tiles and Pills
 - One accent colour, chosen by you: cobalt, amber, cyan, green, violet, rose, mono, or matched to your wallpaper on Android 12 and newer
 - Light, dark and true black themes; the dark background is neutral graphite
@@ -83,9 +86,11 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - One ongoing update in the status bar, the most pressing first: a Claude Code prompt, a PC alert, a running timer
 
 **Standby**
-- Over forty always-on faces for a phone on a stand, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
+- 64 always-on faces for a phone on a stand, in eight collections: Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, with Essentials and Favourites as filters
+- The Faces tab shows every face as a live mini card, two to a row
+- 24 art faces: Blocks, Orbit Arc, Weave, Bloom, Spectrum, Horizon, Gauge, Type, Pixel, Canvas, Circuit, Minimal Stack, Retro Flip, Analog Glow, Glass, Neon Ring, Weather Mix, Media, Terminal, Matrix, Waveform, Dashboard, VHS and Space, which draws the Earth from NASA's own pictures
 - Claude faces: Workstation (the buddy on its stage, the focused session's steps and a clock), Buddy, Sessions and Usage
-- Weather faces: Sky, Forecast and Scene (the town's photo or a drawn sky, edge to edge)
+- Weather faces: Sky, Forecast, Scene (the town's photo or a drawn sky, edge to edge), Instruments, Postcard, Dial and Almanac
 - Mine: build your own face on a 12 by 20 grid with a clock, the date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures; save, duplicate, export and delete
 - Each face remembers its own font; Network, Thermals, Traces, Pulse and Pixel are redrawn
 - Tap the face to show or hide the controls; they hide by themselves after 4 seconds
@@ -100,8 +105,9 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - English, German, French, Spanish and Russian built in, picked on the first screen
 - New and corrected translations download by themselves; anyone can contribute one through the `translations` folder
 
-**Updates**
+**Updates and feedback**
 - Google Play in-app updates, and What's new once after each update
+- Send feedback from Settings: your message, the app and Android version and the phone model, nothing about your PC
 
 ## Desktop app 0.6.0
 

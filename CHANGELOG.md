@@ -9,14 +9,15 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.6.0] · Unreleased
 
-Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separately; Claude Code, the clipboard, shortcuts, the mixer and the process tree need both.
+Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separately; the agents, the clipboard, shortcuts, the mixer and the process tree need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
 
 ### Added
 
 **Both apps**
-- Claude Code on the phone: your sessions as cards, each conversation with its subagents and background tasks, and Allow or Deny for a permission prompt. Wi-Fi and Tailscale only, never through the cloud.
-- Type a prompt to a Claude Code session from the phone, behind one switch on the PC. A session started before SysWatch set up its hooks can only be watched.
-- Claude Code usage read from the transcripts on the PC (no tokens spent), and the 5-hour and weekly limits as rings on the phone.
+- Your coding agents on the phone: Claude Code, OpenAI's Codex CLI and OpenCode. Sessions as cards, each conversation with its subagents and background tasks, and Allow or Deny for a permission prompt. Wi-Fi and Tailscale only, never through the cloud, and off until you set it up in Settings, Agents on the PC.
+- Type the next prompt to a session from the phone, behind one switch on the PC. A session started before SysWatch set up its hooks can only be watched.
+- Usage read from the agents' own files on the PC (no tokens spent): the 5-hour and weekly limits for Claude Code and Codex, tokens and cost for OpenCode.
+- Several PCs on one phone, each with its own pairing: tap one to switch.
 - Clipboard between the PC and the phone: off, a button, or sync, each way on its own.
 - Shortcuts you make on the PC and start from the phone: seven kinds, your own name, icon and colour, groups, search, and delete or reorder from the phone.
 - A process tree: what a program started and the services it hosts, each with its own icon, and End for the whole tree. Windows' own processes are hidden and never ended.
@@ -24,17 +25,22 @@ Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separat
 - Weather for a town you type, from Open-Meteo: one line on the PC's Overview, and on the phone a sheet from Overview and three weather faces. Off until you pick a town.
 
 **Android**
-- A Claude tab: the conversation in Claude Code's own console colours, pictures Claude read as thumbnails, and an animated buddy that follows the session. Tap it and it flies out to say hi.
-- A Claude Code prompt arrives as a notification with Allow and Deny, also on the lock screen.
-- Live updates in the status bar on Android 16: a running timer, a PC alert or Claude Code at work.
+- An Agents tab for Claude Code, Codex and OpenCode: the conversation in the console's own colours, pictures the agent read as thumbnails, and an animated buddy that follows the session. Tap it and it flies out to say hi.
+- An agent's permission prompt arrives as a notification with Allow and Deny, also on the lock screen.
+- Live updates in the status bar on Android 16: a running timer, a PC alert or an agent at work.
 - Glass everywhere: the tab bar is a floating glass pill you can hold and slide like a lens, and headers, sheets and dialogs are glass too. A Motion setting (Full, Reduced, Off) covers all of it.
-- Over forty standby faces in eight collections: new Claude faces (Workstation, Buddy, Sessions, Usage), weather faces (Sky, Forecast, Scene) and an Essentials filter.
+- 64 standby faces: new agent faces (Workstation, Buddy, Sessions, Usage), weather faces and an Essentials filter.
+- 24 new art faces in place of the old eight: Blocks, Orbit Arc, Weave, Bloom, Spectrum, Horizon, Gauge, Type, Pixel, Canvas, Circuit, Minimal Stack, Retro Flip, Analog Glow, Glass, Neon Ring, Weather Mix, Media, Terminal, Matrix, Waveform, Dashboard, VHS and Space, which draws the Earth from NASA's own pictures. A face you had picked from the old set opens its nearest new one.
+- The Faces tab shows every face as a live mini card, two to a row.
+- The Crafted look: each reading in its own colours with a drawing of its hardware, on Overview, Tools, Settings and the PC offline screen. Classic stays the calm default.
 - Build your own standby face on a grid: clock, date, readings as numbers, rings, bars or graphs, weather, now playing, the timer, text and pictures. Save, duplicate, export and delete.
 - Weather with a photo of your town where a free one exists (a drawn sky otherwise), or your location read once when you tap Use my location.
 - The Your PC card: the Windows account picture, the PC's name, user and Windows version, how it is connected, its specs, and Unpair.
 - Quick tools: pin shortcuts, timers, the mixer, the clipboard, power, now playing and weather to the top of Overview.
 - Four home screen widgets (Rings, Bars, Numbers, Trace), each its own entry in the launcher's list, so several can sit on the home screen at once.
 - Custom timers on scroll wheels, What's new once after each update, and a Connected moment after pairing.
+- Try without a PC: look around with a sample PC before installing anything. Nothing is paired or saved.
+- Send feedback from Settings: your message, the app and Android version and the phone model, nothing about your PC.
 
 **Desktop**
 - Four more looks: Fluent, Bench, Paper and Mono, seven in all.
@@ -58,7 +64,8 @@ Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separat
 - Desktop: the pairing code and the Claude Code hook secret are kept in Windows Credential Manager, so pairing survives restarts, updates and reinstalls.
 - Desktop: Start with Windows keeps the choice made in setup, and Settings shows what Windows really has.
 - Desktop: the connection to the phone stays up through restarts of SysWatch, and every exit is logged with its reason.
-- Security fixes from two reviews, all fixed: wrong pairing codes are limited per address, discovery no longer confirms a guess, and ending a process checks its start time and refuses Windows' critical processes.
+- Security fixes from the reviews: wrong pairing codes are limited per address, discovery no longer confirms a guess, and ending a process checks its start time and refuses Windows' critical processes.
+- Both apps: cloud pairing now goes through server functions. Update both apps; older versions keep working for now.
 
 ## [0.5.0] · 2026-11-19
 

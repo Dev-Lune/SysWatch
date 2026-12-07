@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/readme-hero-15.png" alt="SysWatch: your PC, live on your phone. The Windows app beside two phones showing the Overview and the Workstation face" width="880">
+  <img src="./images/readme-hero-150.png" alt="SysWatch: your PC, live on your phone. The Windows app beside the Agents tab and the Crafted Overview on a phone" width="880">
 </p>
 
 <h1 align="center">SysWatch</h1>
@@ -28,16 +28,16 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./images/store15-01-overview.png" alt="Overview in the Crafted card style" width="210"><br><sub><b>Live readings</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-02-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a prompt to allow or deny" width="210"><br><sub><b>Your coding agents</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-03-faces.png" alt="Ink, Vinyl and Bauhaus standby faces" width="210"><br><sub><b>Over 40 faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-04-claude.png" alt="Workstation and Usage faces for Claude Code" width="210"><br><sub><b>Claude Code faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-01-overview.png" alt="Overview with live CPU, GPU, memory and network readings" width="210"><br><sub><b>Live readings</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-02-art.png" alt="Orbit Arc, Space and Neon Ring art faces" width="210"><br><sub><b>24 new art faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-03-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a conversation" width="210"><br><sub><b>Your coding agents</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./images/store15-05-weather.png" alt="Weather screen and the Sky face" width="210"><br><sub><b>Weather</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-06-tools.png" alt="Tools tab with timers, the mixer and shortcuts" width="210"><br><sub><b>Tools</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-07-look.png" alt="Overview in light and dark" width="210"><br><sub><b>Light or dark</b></sub></td>
-    <td align="center" width="25%"><img src="./images/store15-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>64 standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r150-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
   </tr>
 </table>
 
@@ -126,6 +126,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
         <li>History graph on every reading</li>
         <li>Five Overview layouts, phone and tablet</li>
         <li>Only real readings: nothing is shown that your PC does not report</li>
+        <li>No PC nearby? Try without a PC looks around with a sample PC</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -142,6 +143,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
     <td width="50%" valign="top">
       <h3>Make it yours</h3>
       <ul>
+        <li>Crafted or Classic: Crafted gives each reading its own colours and a drawing of its hardware</li>
         <li>Six styles, in light, dark or true black</li>
         <li>Pick your accent colour</li>
         <li>Glass throughout, with a Motion setting: Full, Reduced or Off</li>
@@ -152,7 +154,8 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
     <td width="50%" valign="top">
       <h3>A second screen on your desk</h3>
       <ul>
-        <li>Over forty standby faces in eight collections, portrait and landscape, including agent faces, weather faces and one you build yourself</li>
+        <li>64 standby faces, portrait and landscape: clocks, gauges, graphs, music, weather, agents and 24 art faces, and one you build yourself</li>
+        <li>Space draws the Earth from NASA's own pictures</li>
         <li>Now playing: what your PC plays, with its cover, and play, pause and skip from the phone (Local and Tailscale)</li>
         <li>Burn-in protection and auto dim</li>
         <li>Four home screen widgets: Rings, Bars, Numbers and Trace</li>
@@ -173,6 +176,7 @@ At home the phone uses your Wi-Fi address. Away from home, with Tailscale on, it
       <h3>Weather and your PC at a glance</h3>
       <ul>
         <li>Weather for your town, with its photo, on Overview and as standby faces</li>
+        <li>Several PCs on one phone: tap to switch</li>
         <li>The Your PC card: its name, Windows version and specs</li>
         <li>Pin your most used tools to the top of Overview</li>
         <li>Live updates in the status bar on Android 16</li>

@@ -13,18 +13,18 @@ Windows SmartScreen will warn that the installer is unrecognised, because it is 
 
 ## What is new since 0.5.0
 
-- **Claude Code on your phone.** See every session on the PC as a card, read the conversation in Claude Code's own console colours, follow subagents and background tasks, and answer a permission prompt with Allow or Deny, also from the lock screen. Type the next prompt from the phone if you switch that on. Usage and the 5-hour and weekly limits show as rings; no tokens are spent reading them.
+- **Your coding agents on your phone.** Claude Code, OpenAI's Codex CLI and OpenCode. See every session on the PC as a card, read the conversation in the console's own colours, follow subagents and background tasks, and answer a permission prompt with Allow or Deny, also from the lock screen. Type the next prompt from the phone if you switch that on. The 5-hour and weekly limits for Claude Code and Codex, tokens and cost for OpenCode; no tokens are spent reading them. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
 - **Clipboard both ways.** Off, a button, or sync, each way on its own.
 - **Shortcuts.** Make them on the PC (apps from the Start menu, links, files, folders, programs, seven kinds in all) and start them from the phone.
 - **Process tree.** See what a program started and end the whole tree. Windows' own processes are hidden and never ended.
 - **Mixer and microphone.** Volume for each app playing sound, the microphone's mute, display on, and pomodoro on the timers.
 - **Weather.** Type a town in Settings: one line on the PC's Overview, a sheet and three standby faces on the phone. Off until you pick one.
 - **Seven looks** on the PC: glass, Bold light, Bold dark, Fluent, Bench, Paper and Mono. The window has its own title bar.
-- **On the phone:** glass everywhere with a Motion setting, over forty standby faces including Claude faces and one you build yourself, the Your PC card, quick tools on Overview, four home screen widgets, and live updates in the status bar on Android 16.
+- **On the phone:** 64 standby faces with 24 new art faces (Space draws the Earth from NASA's own pictures) and one you build yourself; the Crafted look, each reading in its own colours with its hardware drawn; several PCs on one phone; a sample PC to look around first; glass everywhere with a Motion setting, the Your PC card, quick tools on Overview, four home screen widgets, and live updates in the status bar on Android 16.
 - **Settings look after themselves.** The last 3 good copies plus a mirror are kept, and a broken file is restored at start. The pairing now survives restarts, updates and reinstalls.
-- **Security.** Two reviews of the PC app, every finding fixed. Wrong pairing codes are limited per address, and ending a process checks that it is still the same process.
+- **Security.** Reviews of the PC app with their findings fixed: wrong pairing codes are limited per address, and ending a process checks that it is still the same process. Cloud pairing now goes through server functions.
 
-Claude Code, the clipboard, shortcuts, the mixer and the process tree work in Local and Tailscale mode only. Nothing about them goes through the cloud.
+The agents, the clipboard, shortcuts, the mixer and the process tree work in Local and Tailscale mode only. Nothing about them goes through the cloud.
 
 The full list is in the [changelog](./CHANGELOG.md).
 
@@ -37,7 +37,7 @@ Install 0.6.0 over the old version. Your settings are kept.
 - **Administrator rights** for ending protected tasks are offered only when SysWatch is installed for all users in Program Files. On an install for one user the switch says why it is not available.
 - **Licence.** SysWatch for Windows is now under the [SysWatch Freeware Licence](./LICENSE): free to use and share unmodified, not to sell or modify.
 
-**Claude Code, the clipboard, shortcuts, the mixer, the process tree and weather on the phone need Android app 1.5.0**, which reaches Google Play separately. Everything else works with the Android app you have.
+**The agents, the clipboard, shortcuts, the mixer, the process tree and weather on the phone need Android app 1.5.0**, which reaches Google Play separately. Everything else works with the Android app you have.
 
 ---
 
