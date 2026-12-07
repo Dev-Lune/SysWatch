@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/readme-hero-c.png" alt="SysWatch: your PC, live on your phone. The Windows app and the Crafted Overview on a phone, in front of a wall of standby faces" width="880">
+  <img src="./images/readme-hero-c2.png" alt="SysWatch: your PC, live on your phone. The Windows app and the Crafted Overview on a phone, in front of a wall of standby faces" width="880">
 </p>
 
 <h1 align="center">SysWatch</h1>
@@ -28,16 +28,16 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./images/r152-01-overview.png" alt="Overview with live CPU, GPU, memory and network readings" width="210"><br><sub><b>Live readings</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-02-art.png" alt="Orbit Arc, Space and Neon Ring art faces" width="210"><br><sub><b>24 new art faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-03-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a conversation" width="210"><br><sub><b>Your coding agents</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-01-overview.png" alt="Overview with live CPU, GPU, memory and network readings" width="210"><br><sub><b>Live readings</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-02-art.png" alt="Orbit Arc, Space and Neon Ring art faces" width="210"><br><sub><b>24 new art faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-03-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a conversation" width="210"><br><sub><b>Your coding agents</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./images/r152-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>63 standby faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r152-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>63 standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r153-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
   </tr>
 </table>
 
