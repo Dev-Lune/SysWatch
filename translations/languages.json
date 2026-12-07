@@ -3,31 +3,31 @@
   "languages": [
     {
       "code": "de",
-      "name": "Deutsch",
-      "version": "e960b61151bf",
-      "strings": 1658,
-      "total": 1658
+      "name": "de",
+      "version": "b33b62ca8850",
+      "strings": 2397,
+      "total": 2397
     },
     {
       "code": "es",
-      "name": "Español",
-      "version": "b16d4d46e5c0",
-      "strings": 1658,
-      "total": 1658
+      "name": "es",
+      "version": "5f18735cbe1c",
+      "strings": 2397,
+      "total": 2397
     },
     {
       "code": "fr",
-      "name": "Français",
-      "version": "4ee522315ff4",
-      "strings": 1658,
-      "total": 1658
+      "name": "fr",
+      "version": "556a87123bca",
+      "strings": 2397,
+      "total": 2397
     },
     {
       "code": "ru",
-      "name": "Русский",
-      "version": "3c5e59533d91",
-      "strings": 1658,
-      "total": 1658
+      "name": "ru",
+      "version": "d860aaaab87a",
+      "strings": 2397,
+      "total": 2397
     }
   ]
 }

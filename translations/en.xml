@@ -124,14 +124,6 @@
     <string name="offline_slept_hint">Wake it with its keyboard or power button. The readings come back by themselves.</string>
     <!-- Small caption above a short list of things to check. -->
     <string name="offline_checks_title">Things to check</string>
-    <!-- The checks. Each is one short line that is true when all is well. Which three are shown depends on how the phone connects. -->
-    <string name="offline_check_wifi">This phone and the PC are on the same Wi-Fi</string>
-    <string name="offline_check_awake">The PC is on and awake, not asleep</string>
-    <!-- The tray is the row of small icons by the Windows clock. -->
-    <string name="offline_check_tray">SysWatch is running in the tray on the PC</string>
-    <string name="offline_check_tailscale">Tailscale is switched on, on this phone and on the PC</string>
-    <string name="offline_check_pc_online">The PC is on and connected to the internet</string>
-    <string name="offline_check_phone_online">This phone is connected to the internet</string>
     <!-- The one filled button on that screen: look for the PC again at once. -->
     <string name="offline_retry">Try again now</string>
     <!-- The same button for a few seconds after it was tapped. -->
@@ -186,8 +178,6 @@
     <string name="standby_faces">Faces</string>
     <!-- Read aloud for the close button. -->
     <string name="standby_exit">Exit standby</string>
-    <!-- Bottom of the screen, in capitals. %1$s is the name of the face showing, for example Rings. -->
-    <string name="standby_swipe_hint">%1$s · swipe to change</string>
     <!-- Shown for a moment when the rotate button cannot turn the screen. -->
     <string name="standby_hint_landscape_only">This face is landscape only</string>
     <string name="standby_hint_portrait_only">This face is portrait only</string>
@@ -242,7 +232,6 @@
     <string name="face_network">Network</string>
     <string name="face_horizon">Horizon</string>
     <string name="face_blocks">Blocks</string>
-    <string name="face_ink">Ink</string>
     <!-- Woven cloth. -->
     <string name="face_weave">Weave</string>
     <!-- A flower opening. -->
@@ -253,16 +242,9 @@
     <string name="face_pixel">Pixel</string>
     <!-- Screen heading. -->
     <string name="gallery_title">Standby faces</string>
-    <!-- Under the heading: what the small previews show. -->
-    <string name="gallery_note_live">Previews show your PC\'s readings. Tap a face to choose it.</string>
     <string name="gallery_note_sample">Previews show sample readings until your PC sends its first. Tap a face to choose it.</string>
-    <!-- Under the orientation choice: what the chosen option does. -->
-    <string name="gallery_orientation_auto">Standby follows the way the phone is held.</string>
-    <string name="gallery_orientation_portrait">Standby opens upright. A landscape only face still turns the screen.</string>
-    <string name="gallery_orientation_landscape">Standby opens on its side. A portrait only face still turns the screen.</string>
     <!-- Section titles, in capitals. Art is the shelf of picture faces, Instruments the gauges and graphs. -->
     <string name="gallery_section_art">Art</string>
-    <string name="gallery_section_instruments">Instruments</string>
     <!-- Main button. -->
     <string name="gallery_start">Start standby</string>
     <!-- Under a face name: what this PC lacks for the face to work. One line, keep short. -->
@@ -270,18 +252,10 @@
     <string name="gallery_needs_network">Needs network data</string>
     <!-- A level metric is a reading with a percentage, such as CPU or memory. -->
     <string name="gallery_needs_level">Needs a level metric</string>
-    <!-- Under a face name when both apply. %1$s is Portrait or Landscape, %2$s one of the three lines above. -->
-    <string name="gallery_way_and_need">%1$s · %2$s</string>
-    <!-- Read aloud for a face. %1$s is the face name, for example Rings. -->
-    <string name="gallery_face_both">%1$s face, works in both orientations</string>
-    <string name="gallery_face_portrait">%1$s face, portrait only</string>
-    <string name="gallery_face_landscape">%1$s face, landscape only</string>
     <!-- Read aloud, added to the sentence above when this PC lacks something. %1$s is the sentence so far. -->
     <string name="gallery_spoken_needs_temperature">%1$s, needs temperature sensors on this PC</string>
     <string name="gallery_spoken_needs_network">%1$s, needs network data on this PC</string>
     <string name="gallery_spoken_needs_level">%1$s, needs a level metric on this PC</string>
-    <!-- Read aloud, added for the face in use. %1$s is the sentence so far. -->
-    <string name="gallery_spoken_selected">%1$s, selected</string>
     <!-- Names of the four widget looks, choice chips in Settings. One word each. -->
     <string name="widget_look_rings">Rings</string>
     <string name="widget_look_bars">Bars</string>
@@ -322,8 +296,6 @@
     <string name="face_timer_empty_body">Start one here. It counts on your PC too.</string>
     <!-- Read aloud for a chip that shows another timer. %1$s is its name, %2$s the time left. -->
     <string name="face_timer_other">Show %1$s, %2$s</string>
-    <!-- The volume plate standby shows over the Split and Desk faces after a tap. -->
-    <string name="standby_volume_plate">PC volume</string>
     <!-- The Faces tab. Collections are named for what their faces are for. -->
     <string name="faces_collection_clocks">Clocks</string>
     <string name="faces_collection_gauges">Gauges</string>
@@ -342,10 +314,8 @@
     <string name="faces_current">Current face</string>
     <!-- Read aloud when another face is chosen. %1$s is the face, %2$s its collection. -->
     <string name="faces_current_spoken">%1$s, %2$s, current face</string>
-    <!-- Start standby, where there is room for one word only. Read aloud as "Start standby". -->
-    <string name="faces_start">Start</string>
     <!-- The button that opens the sheet with orientation, dimming and size; and the sheet's title. -->
-    <string name="faces_options">Display options</string>
+    <string name="faces_options">Face options</string>
     <string name="faces_options_title">How standby shows a face</string>
     <!-- What a tap on a face does, read aloud: on one that is not chosen, and on the chosen one. -->
     <string name="faces_tile_choose">choose this face</string>
@@ -360,8 +330,6 @@
     <string name="faces_reason_local_only">Needs Wi-Fi or Tailscale</string>
     <string name="faces_reason_timers_off">Timers are off on your PC</string>
     <string name="faces_reason_old_desktop">Needs a newer SysWatch on your PC</string>
-    <!-- The strip of faces at the foot of standby, read aloud for the row. -->
-    <string name="standby_strip">Faces</string>
     <!-- Name of the Overview card that shows the song the PC is playing, and its label above the song. Short. -->
     <string name="music_card">Now playing</string>
     <!-- Heading of the gallery shelf with the music faces. One word. -->
@@ -376,10 +344,6 @@
     <string name="music_face_vinyl">Vinyl</string>
     <!-- Just the title and artist in large type, nothing else. -->
     <string name="music_face_quiet">Quiet</string>
-    <!-- Shown on the music faces and in the gallery when the phone is connected through the cloud, which carries no music. Local and Tailscale are connection modes. -->
-    <string name="music_cloud_only">Music works in Local or Tailscale mode</string>
-    <!-- Shown on a music face, under the time, when the PC is not playing anything. -->
-    <string name="music_nothing_playing">Nothing playing on your PC</string>
     <!-- Small label shown when the song on the PC is paused. -->
     <string name="music_paused">Paused</string>
     <!-- Buttons, read aloud: they are drawn as icons. -->
@@ -421,21 +385,12 @@
     </plurals>
     <string name="settings_import_empty">That file has no SysWatch alert rules. Nothing changed.</string>
     <!-- Section title. Standby is the full-screen always-on display mode. -->
-    <string name="settings_section_standby">Standby</string>
+    <string name="settings_section_standby">Faces and standby</string>
     <!-- %1$s is the name of the standby face in use, for example Rings. -->
     <string name="settings_standby_face">Face: %1$s</string>
     <string name="settings_standby_face_hint">Swipe sideways in standby to change it there too.</string>
-    <!-- Button. -->
-    <string name="settings_standby_browse">Browse standby faces</string>
     <string name="settings_standby_dim">Dim after 30 seconds</string>
     <string name="settings_standby_dim_hint">Lowers brightness of the standby face until you tap.</string>
-    <string name="gallery_dim">Dimming</string>
-    <string name="gallery_dim_on">Dim when idle</string>
-    <string name="gallery_dim_off">Stay bright</string>
-    <string name="gallery_dim_on_note">Dims after 30 seconds without a touch. A tap wakes it.</string>
-    <string name="gallery_dim_off_note">Stays at full brightness the whole time.</string>
-    <string name="gallery_size">Size</string>
-    <string name="gallery_size_framed">Framed</string>
     <string name="gallery_size_full">Full screen</string>
     <string name="gallery_size_framed_note">Keeps a margin around the face, clear of the camera.</string>
     <string name="gallery_size_full_note">Fills the whole screen, edge to edge.</string>
@@ -443,7 +398,6 @@
     <string name="settings_section_widget">Widget</string>
     <!-- Label above the choice of widget style. -->
     <string name="settings_widget_look">Look</string>
-    <string name="settings_widget_look_hint">Applies to every SysWatch widget on your home screen.</string>
     <!-- Section title: units and graph options for the measured values. -->
     <string name="settings_section_readings">Readings</string>
     <string name="settings_units">Units</string>
@@ -457,16 +411,12 @@
         <item quantity="one">%1$d sample</item>
         <item quantity="other">%1$d samples</item>
     </plurals>
-    <!-- Section title: battery and background options. -->
-    <string name="settings_section_power">Power and background</string>
     <string name="settings_keep_screen_on">Keep screen on</string>
     <string name="settings_keep_screen_on_hint">While SysWatch is open.</string>
     <string name="settings_low_power">Low power mode</string>
     <string name="settings_low_power_hint">Updates less often to save battery.</string>
     <string name="settings_background">Run in the background</string>
     <string name="settings_background_hint">Needed for alerts and the widget when the app is closed.</string>
-    <!-- Section title. -->
-    <string name="settings_section_pc">Connection and your PC</string>
     <!-- %1$s is the 6-character pairing code, for example K7M2QX. -->
     <string name="settings_paired_with">Paired with code %1$s</string>
     <string name="settings_not_paired">No PC paired</string>
@@ -508,7 +458,7 @@
     <string name="settings_section_support">Support</string>
     <string name="settings_support_body">SysWatch is free and has no ads. If it is useful to you, sponsoring keeps it maintained.</string>
     <!-- Button. -->
-    <string name="settings_support_sponsor">Sponsor on GitHub</string>
+    <string name="settings_support_sponsor">Support SysWatch</string>
     <!-- Link row. -->
     <string name="settings_support_star">Star the project on GitHub</string>
     <!-- Section title. -->
@@ -589,21 +539,15 @@
     <string name="settings_card_move_up">Move %1$s up</string>
     <!-- Read aloud for the down arrow on a card row. %1$s is the card name, for example Memory. -->
     <string name="settings_card_move_down">Move %1$s down</string>
-    <!-- Small caption above the pairing code of the PC this phone watches. -->
-    <string name="settings_header_paired_kicker">Paired PC</string>
-    <!-- Labels on the left of the status card, each with a value on the right. Keep short. -->
-    <string name="settings_header_connection">Connection</string>
-    <string name="settings_header_version">App version</string>
-    <string name="settings_header_look">Your look</string>
     <!-- The look in one line. %1$s is the accent name (Amber), %2$s the theme (Dark), %3$s the density (Comfortable). -->
     <string name="settings_header_look_value">%1$s · %2$s · %3$s</string>
     <!-- Shown as the connection type when the user has not picked Local, Cloud by DevLune or Tailscale yet. -->
     <string name="settings_connection_unknown">Not chosen yet</string>
     <!-- ===== Settings: one line under each group title saying what the group is for ===== -->
-    <string name="settings_group_look_about">Colour, theme and how tightly Overview is packed.</string>
+    <string name="settings_group_look_about">Style, colour, theme and the tab bar.</string>
     <!-- Overview is the name of the main tab. -->
-    <string name="settings_group_cards_about">What the main tab shows, and in what order.</string>
-    <string name="settings_group_standby_about">The full-screen, always-on display.</string>
+    <string name="settings_group_cards_about">What the main tab shows, in what order, and how tightly it is packed.</string>
+    <string name="settings_group_standby_about">The full-screen, always-on display: its face, its numerals and how it is shown.</string>
     <string name="settings_group_widget_about">How SysWatch looks on your home screen.</string>
     <string name="settings_group_readings_about">Units, and how much history a graph keeps.</string>
     <string name="settings_group_power_about">Battery use, and what runs when the app is closed.</string>
@@ -816,12 +760,8 @@
         <item>The app now tells you when an update is ready.</item>
         <item>Now in English, German, French, Spanish and Russian. More languages arrive by themselves, with no app update.</item>
     </string-array>
-    <!-- The name of this language, written in this language. German writes Deutsch, Russian writes Русский. -->
-    <string name="language_name">English</string>
     <!-- The choice that follows the phone's own language. %1$s is the language that gives right now, under its own name: "System default (Deutsch)". -->
     <string name="language_system">System default (%1$s)</string>
-    <!-- Button in the language dialog: closes it without changing anything. -->
-    <string name="language_cancel">Cancel</string>
     <!-- Link in the language dialog, Android 13 and newer: opens the phone's own settings page for this app's language. -->
     <string name="language_open_system_settings">Open system language settings</string>
     <!-- Small line under a language that is not on the phone yet. Tapping the row downloads it, then switches to it. -->
@@ -868,16 +808,6 @@
     <string name="onboarding_accent_system">System</string>
     <!-- Choice chip: the pure black theme. Do not translate. -->
     <string name="onboarding_theme_amoled">AMOLED</string>
-    <string name="onboarding_density_title">How much on one screen</string>
-    <string name="onboarding_density_body">Roomy cards that are easy to read from across the desk, or a tighter grid that fits more.</string>
-    <!-- Heading and one line above the five Overview layouts, on the same step as density. Overview is the name of the main tab. -->
-    <string name="onboarding_layout_title">How Overview is laid out</string>
-    <string name="onboarding_layout_body">Five ways to show the same readings. You can change it later in Settings.</string>
-    <string name="onboarding_comfortable_note">One card per row, large figures.</string>
-    <string name="onboarding_compact_note">Two cards per row, smaller figures.</string>
-    <!-- Labels on the small preview cards. Do not translate. -->
-    <string name="onboarding_preview_cpu">CPU</string>
-    <string name="onboarding_preview_gpu">GPU</string>
     <!-- Title of the Guide screen and of its row in Settings. One word. -->
     <string name="guide_title">Guide</string>
     <!-- One line under the Guide row in Settings. -->
@@ -1022,7 +952,7 @@
     <!-- Keep 100 as it is: every Tailscale address begins with it. -->
     <string name="pair_address_hint_tailscale">The code, address and port are on the PC\'s Pairing screen. A Tailscale address starts with 100.</string>
     <!-- What to do when the PC did not answer, for the Local and the Tailscale choice. Same title as pair_error_unreachable_title. -->
-    <string name="pair_error_unreachable_local_fix">Check that this phone and the PC are on the same Wi-Fi, and that you allowed SysWatch when Windows Firewall asked.</string>
+    <string name="pair_error_unreachable_local_fix">Check that this phone and the PC are on the same Wi-Fi. On the PC, open SysWatch, Pairing, Connection check: it shows whether Windows Firewall lets the phone in. Or use Tailscale.</string>
     <string name="pair_error_unreachable_tailscale_fix">Check that Tailscale is switched on, on this phone and on the PC, and signed in to the same account on both.</string>
     <!-- Pairing errors: a short title, then what to do about it. -->
     <string name="pair_error_bad_code_title">That code does not look right</string>
@@ -1064,21 +994,19 @@
     <string name="nav_tools">Tools</string>
     <!-- Tools page. -->
     <string name="tools_heading">Tools</string>
-    <string name="tools_about">What this phone can do for your PC, beyond showing its readings.</string>
     <!-- Under the Alerts card. %1$d is how many alerts are switched on, %2$d how many there are. The plural follows %2$d. -->
     <plurals name="tools_alerts_summary">
         <item quantity="one">%1$d of %2$d alert switched on</item>
         <item quantity="other">%1$d of %2$d alerts switched on</item>
     </plurals>
-    <string name="tools_alerts_none">None yet. Set a limit and get told when your PC crosses it.</string>
     <!-- Why a tool cannot work right now. -->
     <string name="tools_need_cloud">This works in Local and Tailscale mode. The cloud connection carries readings only.</string>
     <!-- Read aloud after the name of a short Overview entry that opens the Tools tab. -->
     <string name="tools_entry_opens">Opens in Tools</string>
     <!-- Settings index: the pages whose names differ from the old group names. -->
     <string name="settings_page_power">Battery and background</string>
-    <string name="settings_page_pc">Your PC</string>
-    <string name="settings_page_help">Help and about</string>
+    <string name="settings_page_pc">Connection</string>
+    <string name="settings_page_help">About and help</string>
     <!-- Two values on one line, for example "Bridge · 8 of 10 cards shown". -->
     <string name="settings_sum_join">%1$s · %2$s</string>
     <!-- %1$d is how many Overview cards are shown, %2$d how many there are. The plural follows %2$d. -->
@@ -1116,7 +1044,6 @@
     <string name="hold_hint">Hold to do it straight away, or tap to be asked first.</string>
     <!-- ===== Timers ===== -->
     <string name="timers_title">Timers</string>
-    <string name="timers_empty">Nothing is running. A timer you start here also shows on your PC, and one started there shows here.</string>
     <string name="timers_new">New timer</string>
     <!-- A preset button. Short: four of them share a line. -->
     <plurals name="timers_preset">
@@ -1142,9 +1069,6 @@
     <string name="timers_unit_hours">Hours</string>
     <string name="timers_unit_minutes">Minutes</string>
     <string name="timers_unit_seconds">Seconds</string>
-    <!-- Read aloud for the plus and minus buttons. %1$s is Hours, Minutes or Seconds. -->
-    <string name="timers_step_more">%1$s, one more</string>
-    <string name="timers_step_less">%1$s, one less</string>
     <string name="timers_label">Name (optional)</string>
     <string name="timers_start">Start</string>
     <!-- On the Start button of the sheet. %1$s is a length such as 05:00. -->
@@ -1217,32 +1141,29 @@
     <string name="proc_end_body">Anything not saved in it is lost.</string>
     <string name="proc_ended">%1$s was ended</string>
     <string name="proc_gone">%1$s had already closed</string>
-    <string name="proc_protected">Windows needs %1$s, so it is protected and cannot be ended from here.</string>
+    <string name="proc_protected">Windows protects %1$s, so it was not ended.</string>
     <string name="proc_failed">Windows would not end %1$s</string>
     <string name="proc_closed">It is no longer running</string>
     <!-- ===== Jobs ===== -->
-    <string name="jobs_title">Jobs</string>
-    <string name="jobs_empty">No jobs yet. You create them in SysWatch on your PC, under Tools, Jobs. This phone only ever sends the id of a job you saved there, never a command, so nothing can run that you did not set up yourself.</string>
+    <string name="jobs_title">Shortcuts</string>
+    <string name="jobs_empty">No shortcuts yet. You create them in SysWatch on your PC, under Tools: run a command, open an app or a link, or press a key combination. This phone only ever sends the id of one you saved there, so nothing can happen that you did not set up yourself.</string>
     <string name="jobs_state_idle">Ready</string>
     <string name="jobs_state_running">Running</string>
     <string name="jobs_state_ok">Done</string>
     <string name="jobs_state_failed">Failed</string>
-    <!-- A state with when it happened: "Done, 5 minutes ago". -->
-    <string name="jobs_state_when">%1$s, %2$s</string>
     <!-- Read aloud for a job button. %1$s is the name of the job. -->
     <string name="jobs_run_spoken">Run %1$s</string>
     <string name="jobs_confirm_title">Run %1$s?</string>
     <string name="jobs_confirm_body">It starts on your PC right away.</string>
     <string name="jobs_confirm_run">Run</string>
     <string name="jobs_started">%1$s started</string>
-    <string name="jobs_err_gone">That job was removed on your PC</string>
+    <string name="jobs_err_gone">That shortcut is no longer available</string>
     <string name="jobs_err_busy">It is still running</string>
     <!-- ===== Power ===== -->
     <string name="power_title">Power</string>
     <string name="power_display_off">Display off</string>
     <string name="power_restart">Restart</string>
     <string name="power_shutdown">Shut down</string>
-    <string name="power_hold_hint">Restart and Shut down: hold to do it straight away, or tap to be asked first. Your PC then waits 15 seconds, and you can cancel.</string>
     <string name="power_restart_title">Restart your PC?</string>
     <string name="power_restart_body">Open apps are closed. It happens after 15 seconds, and you can cancel until then.</string>
     <string name="power_shutdown_title">Shut down your PC?</string>
@@ -1267,6 +1188,1241 @@
     <!-- Read aloud as the state of the volume control. -->
     <string name="volume_state">%1$d percent</string>
     <string name="volume_state_muted">Muted</string>
+    <!-- Heading of the offline screen when the PC itself still answers but SysWatch on it does not: the app there was most likely closed. -->
+    <string name="offline_title_closed">SysWatch on your PC is not answering</string>
+    <!-- Under that heading. -->
+    <string name="offline_closed_body">It may have been closed. Start SysWatch on the PC and the readings come back by themselves.</string>
+    <!-- A button that wakes the PC's display after Display off. -->
+    <string name="power_display_on">Display on</string>
+    <string name="power_done_display_on">The display is on</string>
+    <string name="mixer_empty">Nothing on your PC is making sound right now.</string>
+    <!-- What a screen reader says for one app's slider. %1$s is the app's name. -->
+    <string name="mixer_app_volume">%1$s volume</string>
+    <!-- A button. %1$s is an app's name. -->
+    <string name="mixer_mute">Mute %1$s</string>
+    <string name="mixer_unmute">Unmute %1$s</string>
+    <string name="mixer_err_gone">That app is no longer making sound.</string>
+    <!-- The PC's microphone. -->
+    <string name="mic_title">Microphone</string>
+    <string name="mic_state_muted">Muted</string>
+    <!-- What a screen reader says for the microphone button. -->
+    <string name="mic_spoken_mute">Mute the PC\'s microphone</string>
+    <string name="mic_spoken_unmute">Unmute the PC\'s microphone</string>
+    <string name="mic_done_muted">The microphone is muted</string>
+    <string name="mic_done_on">The microphone is on</string>
+    <!-- %1$s is the shortcut's name. -->
+    <string name="jobs_done_open">%1$s opened on your PC</string>
+    <!-- %1$s is the shortcut's name. -->
+    <string name="jobs_done_keys">%1$s sent to your PC</string>
+    <!-- A timer preset: the pomodoro technique, 25 minutes of focus and 5 of break, four times. -->
+    <string name="pomo_title">Pomodoro</string>
+    <!-- What a screen reader says for the Pomodoro button. -->
+    <string name="pomo_start_spoken">Start a pomodoro: four rounds of 25 minutes of focus, with breaks</string>
+    <!-- The phase of a running pomodoro. %1$d is the round, %2$d how many rounds there are (4). -->
+    <string name="pomo_focus">Focus %1$d of %2$d</string>
+    <string name="pomo_break">Break %1$d of %2$d</string>
+    <!-- The last, longer break of a pomodoro. -->
+    <string name="pomo_long_break">Long break</string>
+    <string name="pomo_done">Pomodoro finished</string>
+    <!-- A line on the Battery card: full charge capacity as a share of what the battery held when new. -->
+    <string name="metric_battery_health">Health</string>
+    <string name="metric_battery_cycles">Charge cycles</string>
+    <!-- A line on the Battery card: what a full charge holds now, of what it held when new. -->
+    <string name="metric_battery_capacity">Full charge</string>
+    <!-- A line on the Battery card: how fast it is charging, in watts. -->
+    <string name="metric_battery_rate_in">Charging at</string>
+    <!-- A line on the Battery card: how much power the PC is drawing from it, in watts. -->
+    <string name="metric_battery_rate_out">Drawing</string>
+    <!-- The fifth tab: Claude Code sessions on the PC. A product name: do not translate. -->
+    <string name="nav_claude">Agents</string>
+    <!-- Heading of that tab. A product name: do not translate. -->
+    <string name="claude_heading">Claude Code</string>
+    <!-- Under the heading. -->
+    <string name="claude_about">The Claude Code sessions on your PC. This only watches: it never calls a model and costs no tokens.</string>
+    <!-- A group of sessions: Claude Code is waiting for the user's answer. -->
+    <string name="claude_group_waiting">Waiting for you</string>
+    <!-- A group of sessions: Claude Code is at work right now. -->
+    <string name="claude_group_working">Working</string>
+    <!-- A group of sessions: active in the last ten minutes, quiet now. -->
+    <string name="claude_group_idle">Idle</string>
+    <!-- A group of sessions: nothing for more than ten minutes. -->
+    <string name="claude_group_done">Done</string>
+    <string name="claude_need_old">This needs SysWatch 0.6.0 or newer on your PC. Update it there, then switch Claude Code on in its Settings.</string>
+    <string name="claude_need_off">Showing Claude Code sessions is switched off on your PC. Switch it on in SysWatch Settings there, under Phone access, Claude Code.</string>
+    <!-- A caution under that line. -->
+    <string name="claude_need_off_note">Conversations can contain code and secrets, and Local mode is not encrypted. Use a network you trust, or Tailscale.</string>
+    <string name="claude_empty_title">No sessions in the last day</string>
+    <string name="claude_empty_body">A Claude Code session you start on your PC shows up here within a few seconds.</string>
+    <!-- Shown for a session that has no first message yet. -->
+    <string name="claude_untitled">Untitled session</string>
+    <!-- %1$s is a short count such as 48k or 1.2M. -->
+    <string name="claude_tokens">%1$s tokens</string>
+    <!-- What a screen reader says for a session row. %1$s is the project, %2$s the title, %3$s the state (Working), %4$s how long ago (5 minutes ago). -->
+    <string name="claude_open_spoken">%1$s. %2$s. %3$s, %4$s. Open the conversation</string>
+    <!-- A note at the top of the tab when the PC shows sessions but does not let the phone answer prompts. -->
+    <string name="claude_view_only">You can watch from here. Answering prompts from the phone is switched off on your PC.</string>
+    <!-- A permission prompt. %1$s is the tool Claude Code wants to use: Bash, Edit, Read. -->
+    <string name="claude_hold_title">Claude Code asks: %1$s</string>
+    <!-- A button: let Claude Code do what it asks. -->
+    <string name="claude_allow">Allow</string>
+    <!-- A button: do not let it. -->
+    <string name="claude_deny">Deny</string>
+    <!-- How long the PC still waits for an answer from the phone. -->
+    <plurals name="claude_hold_left">
+        <item quantity="one">Your PC waits %d more second, then asks there</item>
+        <item quantity="other">Your PC waits %d more seconds, then asks there</item>
+    </plurals>
+    <string name="claude_hold_sending">Sending your answer</string>
+    <string name="claude_hold_allowed">Allowed. Claude Code carries on.</string>
+    <string name="claude_hold_denied">Denied. Claude Code was told no.</string>
+    <string name="claude_hold_err_gone">That prompt was already answered, or ran out.</string>
+    <string name="claude_hold_err_off">Answering from the phone is switched off on your PC. Answer there.</string>
+    <string name="claude_hold_err_failed">Your answer did not reach the PC. Try again, or answer there.</string>
+    <!-- Under a prompt when others are waiting behind it. -->
+    <plurals name="claude_hold_more">
+        <item quantity="one">%d more prompt is waiting</item>
+        <item quantity="other">%d more prompts are waiting</item>
+    </plurals>
+    <!-- What a screen reader says when a prompt appears. %1$s is the tool, %2$s what it wants to run or change. -->
+    <string name="claude_hold_spoken">Claude Code asks to use %1$s: %2$s</string>
+    <!-- Above a message the user typed. -->
+    <string name="claude_role_user">You</string>
+    <!-- Above a message Claude wrote. A product name. -->
+    <string name="claude_role_assistant">Claude</string>
+    <!-- Above a tool call when the tool has no name. -->
+    <string name="claude_role_tool">Tool</string>
+    <!-- Under a message the PC shortened. -->
+    <string name="claude_cut">Cut short by your PC</string>
+    <!-- A button that scrolls a conversation to its newest message. -->
+    <string name="claude_jump_latest">Jump to latest</string>
+    <string name="claude_loading">Loading the conversation</string>
+    <string name="claude_loading_older">Loading older messages</string>
+    <!-- At the very top of a conversation. -->
+    <string name="claude_convo_start">Start of the conversation</string>
+    <string name="claude_convo_empty">This conversation has no messages yet.</string>
+    <string name="claude_convo_err">The conversation could not be loaded from your PC.</string>
+    <string name="claude_convo_gone">This session is no longer on your PC\'s list.</string>
+    <string name="claude_retry">Try again</string>
+    <!-- What a screen reader says for the back arrow of a conversation. -->
+    <string name="claude_back">Back to the sessions</string>
+    <!-- What a screen reader says before a block of code. -->
+    <string name="claude_code_spoken">Code</string>
+    <!-- The name of a notification category in Android's settings. -->
+    <string name="claude_notif_channel">Agent prompts</string>
+    <string name="claude_notif_channel_description">A permission prompt from Claude Code, Codex or OpenCode on your PC, with Allow and Deny.</string>
+    <!-- Shown on a locked phone instead of what Claude Code asks. -->
+    <string name="claude_notif_public">Claude Code is waiting for an answer</string>
+    <!-- How long ago a session last moved, when it is less than a minute. -->
+    <string name="claude_age_now">just now</string>
+    <!-- A switch. Claude Code is a product name. -->
+    <string name="settings_claude_notify">Agent prompts</string>
+    <string name="settings_claude_notify_hint">A notification with Allow and Deny when an agent on your PC (Claude Code, Codex or OpenCode) asks for permission and this app is not on screen.</string>
+    <!-- What is new in 1.5.0, one sentence each, shown once after the update and in About. The order matches the icons in the card: Claude, faces, weather, tools, clipboard, widgets. -->
+    <string-array name="whatsnew_1_5_0">
+        <item>The Agents tab: watch Claude Code, Codex and OpenCode on your PC, answer their permission prompts and type to a session (Wi-Fi or Tailscale, desktop app 0.6.0).</item>
+        <item>Build your own standby face on a grid: the clock, readings, weather, music, your words and your pictures.</item>
+        <item>Weather for a town you choose: on Overview, on its own screen with a photo of the place, and on three faces.</item>
+        <item>More tools: shortcuts, a volume mixer for each app, the microphone, a pomodoro timer and the process tree with End.</item>
+        <item>A shared clipboard between your phone and your PC, when you turn it on.</item>
+        <item>Four new home screen widgets, and the app stays connected in the background more reliably.</item>
+    </string-array>
+    <!-- A tool: text moved between the PC's clipboard and this phone's. -->
+    <string name="clip_title">Clipboard</string>
+    <!-- A button: fetch the text on the PC's clipboard and put it on this phone's. -->
+    <string name="clip_copy">Copy from PC</string>
+    <!-- A button: put the text on this phone's clipboard onto the PC's. -->
+    <string name="clip_send">Send to PC</string>
+    <!-- One line under the two clipboard tiles. -->
+    <string name="clip_about">Text only. Nothing moves until you press.</string>
+    <!-- Said after Copy from PC. %1$s is the start of the first line of what was copied. -->
+    <string name="clip_copied">Copied: %1$s</string>
+    <string name="clip_sent">Sent to your PC\'s clipboard</string>
+    <string name="clip_pc_empty">The PC\'s clipboard holds no text right now.</string>
+    <string name="clip_phone_empty">This phone\'s clipboard holds no text. Copy something first.</string>
+    <!-- The PC refused because the text was copied as private there, for example from a password manager. -->
+    <string name="clip_private">That was copied as private on your PC, so it stays there. To allow it, switch on private copies in SysWatch Settings on the PC, under Phone access, Clipboard.</string>
+    <string name="clip_too_large_pc">What is on the PC\'s clipboard is over 64 KB, too long to copy.</string>
+    <string name="clip_too_large_phone">That is over 64 KB, too long to send.</string>
+    <!-- Why Copy from PC is not offered, and where to switch it on. -->
+    <string name="clip_off_to_phone">Copying from the PC is switched off there. Switch it on in SysWatch Settings on your PC, under Phone access, Clipboard.</string>
+    <!-- Why Send to PC is not offered, and where to switch it on. -->
+    <string name="clip_off_from_phone">Sending to the PC is switched off there. Switch it on in SysWatch Settings on your PC, under Phone access, Clipboard.</string>
+    <string name="clip_off_both">The clipboard is switched off on your PC, both ways. Switch it on in SysWatch Settings there, under Phone access, Clipboard.</string>
+    <!-- The name SysWatch goes by in Android's share sheet. Short. -->
+    <string name="clip_share_label">PC clipboard</string>
+    <string name="clip_share_sending">Sending to your PC</string>
+    <string name="clip_share_none">There was no text in what you shared. Only text can go to the PC\'s clipboard.</string>
+    <string name="clip_share_unpaired">No PC is paired. Open SysWatch and pair one first.</string>
+    <string name="clip_share_unreachable">Your PC is not answering, so nothing was sent. Check that SysWatch is running on it.</string>
+    <string name="clip_share_close">Close</string>
+    <!-- The name of a notification category in Android's settings. -->
+    <string name="clip_notif_channel">Clipboard</string>
+    <string name="clip_notif_channel_description">A quiet note when text from your PC was put on this phone\'s clipboard.</string>
+    <string name="clip_notif_title">Copied from PC</string>
+    <!-- The notification never shows the text itself, only that it is there. -->
+    <string name="clip_notif_text">It is on this phone\'s clipboard, ready to paste.</string>
+    <!-- Read by a screen reader on a clipboard button while its request is on its way. -->
+    <string name="clip_working">Working</string>
+    <!-- Rare: Android did not accept the text from the PC onto this phone's clipboard. -->
+    <string name="clip_phone_refused">This phone did not take the text. Try again.</string>
+    <!-- One quiet line above the preset grid while no timer exists. -->
+    <string name="timers_also_pc">Also shows on your PC.</string>
+    <!-- A short button label beside the card's title: opens the timer full screen. Keep it to one or two short words. -->
+    <string name="timers_full_screen">Full screen</string>
+    <!-- The unit under a preset's figure (1, 5, 10, 25). Three or four letters. -->
+    <string name="timers_min">min</string>
+    <!-- One quiet line under a running timer: when it ends, by this phone's clock. Short. %1$s is a time such as 10:10. -->
+    <string name="timer_ends">until %1$s</string>
+    <!-- Under a finished timer in the list. One word. -->
+    <string name="timer_done">Done</string>
+    <!-- A button under the first three timers: opens all of them full screen. %1$d is how many there are. -->
+    <string name="timers_show_all">Show all (%1$d)</string>
+    <!-- What a tap on the small Now playing row does, read by a screen reader: it scrolls to the full player card. -->
+    <string name="music_mini_open">Show the full player</string>
+    <!-- A button under a short list that shows the whole list in place. %1$d is how many there are. -->
+    <string name="show_all_count">Show all (%1$d)</string>
+    <!-- The same button once the whole list is showing. -->
+    <string name="show_fewer">Show fewer</string>
+    <!-- One short line under the power tiles. The two tinted tiles (Restart, Shut down) act at once when held; a tap asks first. -->
+    <string name="power_hold_short">Hold to do it at once. A tap asks first.</string>
+    <!-- One word beside Microphone in the mixer: it is not muted. -->
+    <string name="mic_state_short_on">On</string>
+    <!-- Beside Alerts on the Tools tab when no alert rule exists yet. Short. -->
+    <string name="tools_alerts_none_short">None yet</string>
+    <!-- Read by a screen reader: what a tap on the command in a Claude Code prompt does (it shows all of it, or two lines again). -->
+    <string name="claude_hold_expand">Show all of it, or less</string>
+    <!-- A button on a Claude Code prompt that belongs to another conversation than the one on screen: it opens that conversation. Short. -->
+    <string name="claude_hold_open">Open</string>
+    <!-- The info button on the Claude tab, and the page it opens. -->
+    <string name="claude_info">About Claude</string>
+    <!-- Beside the thin countdown bar of a Claude Code prompt: the seconds the PC still waits. As short as it can be; s is the unit. -->
+    <string name="claude_hold_seconds">%1$d s</string>
+    <!-- Under a long message in a Claude Code conversation that is shown folded: shows the rest of it. -->
+    <string name="claude_show_more">Show more</string>
+    <!-- The same button once the whole message is showing. -->
+    <string name="claude_show_less">Show less</string>
+    <!-- Read by a screen reader: what a tap on the one-row Claude Code prompt does (it opens the prompt in full, with the command). -->
+    <string name="claude_hold_show">Show what is asked</string>
+    <!-- One word under a shortcut's name: a tap runs something on the PC. -->
+    <string name="jobs_does_runs">Runs</string>
+    <!-- One word under a shortcut's name: a tap opens something on the PC. -->
+    <string name="jobs_does_opens">Opens</string>
+    <!-- One word under a shortcut's name: a tap presses keys on the PC. -->
+    <string name="jobs_does_keys">Keys</string>
+    <!-- One word under a shortcut's name: a tap types saved text on the PC. -->
+    <string name="jobs_does_types">Types</string>
+    <!-- Under a shortcut's name for a minute after it finished, beside a tick. One short word: the tile is narrow. -->
+    <string name="jobs_done_now">Done</string>
+    <!-- A button on the Shortcuts card: opens all shortcuts so they can be rearranged and deleted. -->
+    <string name="jobs_edit">Edit</string>
+    <!-- The same button while editing: leaves the editing. -->
+    <string name="jobs_edit_done">Done</string>
+    <!-- One line while the shortcuts are being edited. -->
+    <string name="jobs_edit_hint">Hold a shortcut and drag it to move it. The cross deletes it.</string>
+    <!-- The title of the sheet that lists every shortcut. -->
+    <string name="jobs_all_title">All shortcuts</string>
+    <!-- Placeholder of the search field over the list of all shortcuts. -->
+    <string name="jobs_search">Search by name</string>
+    <!-- The list of shortcuts is empty because nothing matches the search or the group. -->
+    <string name="jobs_search_none">No shortcut here has that in its name.</string>
+    <!-- The first chip over the shortcuts: every group. -->
+    <string name="jobs_group_all">All</string>
+    <!-- In the menu of one shortcut: move it one place towards the start. -->
+    <string name="jobs_menu_earlier">Move earlier</string>
+    <!-- In the menu of one shortcut: move it one place towards the end. -->
+    <string name="jobs_menu_later">Move later</string>
+    <!-- In the menu of one shortcut, and the button that confirms it. -->
+    <string name="jobs_menu_delete">Delete</string>
+    <!-- Read by a screen reader: what a long press on a shortcut does. %1$s is its name. -->
+    <string name="jobs_menu_spoken">More for %1$s</string>
+    <!-- Read by a screen reader for the cross on a shortcut while editing. %1$s is its name. -->
+    <string name="jobs_delete_spoken">Delete %1$s</string>
+    <!-- The question before a shortcut is deleted from the phone. %1$s is its name. -->
+    <string name="jobs_delete_title">Delete %1$s from your PC too?</string>
+    <string name="jobs_delete_body">Shortcuts live on your PC, so it is removed there as well. In SysWatch on the PC you can undo that for 10 minutes.</string>
+    <!-- Said after a shortcut was deleted. %1$s is its name. -->
+    <string name="jobs_deleted">%1$s deleted</string>
+    <!-- Said after the new order of the shortcuts reached the PC. -->
+    <string name="jobs_reordered">Order saved on your PC</string>
+    <!-- The PC refused to delete a shortcut because it is running. -->
+    <string name="jobs_err_running">It is running. Delete it when it has finished.</string>
+    <!-- The PC refused a new order of the shortcuts because its list changed in the meantime. -->
+    <string name="jobs_err_order">The shortcuts changed on your PC meanwhile. Try again.</string>
+    <!-- A control over a standby face: opens the typefaces its figures can be set in. One word. -->
+    <string name="standby_font">Font</string>
+    <!-- The first choice of typeface for a standby face: the one the face was designed with. Picking it forgets the choice. Short, it stands under a sample. -->
+    <string name="font_own">Face\'s own</string>
+    <!-- A choice of typeface: the phone's own. Short, it stands under a sample. -->
+    <string name="font_system">Phone\'s own</string>
+    <!-- A row on the Faces and standby page. %1$s is the name of the picked standby face. -->
+    <string name="settings_face_font">Font of %1$s</string>
+    <string name="settings_face_font_hint">Remembered for this face only. On any face, tap it and pick Font.</string>
+    <!-- Said after a backup file was read that had no alert rules but had the typefaces picked for standby faces. -->
+    <string name="settings_import_fonts">The fonts picked for your faces are back.</string>
+    <!-- On a Claude Code permission prompt whose command did not arrive whole: it cannot be allowed from the phone. -->
+    <string name="claude_hold_too_long">Too long to show here. Answer on the PC.</string>
+    <!-- First line of the notification of a Claude Code permission prompt whose command is longer than a notification shows: no Allow button there. -->
+    <string name="claude_hold_read_first">Open SysWatch to read all of it before you allow.</string>
+    <!-- A setting on Settings, Look, and on the look step of the first run: how much the app animates. -->
+    <string name="settings_motion">Motion</string>
+    <!-- Under the Motion setting. The second sentence is about the choice Off. -->
+    <string name="settings_motion_hint">How much moves when you change tabs and screens. Off uses the least memory and battery.</string>
+    <!-- A choice of Motion: everything animates. -->
+    <string name="settings_motion_full">Full</string>
+    <!-- A choice of Motion: fades only. -->
+    <string name="settings_motion_reduced">Reduced</string>
+    <!-- A choice of Motion: nothing animates. -->
+    <string name="settings_motion_off">Off</string>
+    <!-- One line under the Motion choice on the look step of the first run. -->
+    <string name="onboarding_motion_hint">Turn this down on a slower phone.</string>
+    <!-- A weather condition, one or two words, shown on a standby face. Used by day and by night. -->
+    <string name="weather_clear">Clear</string>
+    <string name="weather_mostly_clear">Mostly clear</string>
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_drizzle">Drizzle</string>
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <string name="weather_light_rain">Light rain</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_heavy_rain">Heavy rain</string>
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <string name="weather_light_snow">Light snow</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_heavy_snow">Heavy snow</string>
+    <string name="weather_showers">Showers</string>
+    <string name="weather_heavy_showers">Heavy showers</string>
+    <string name="weather_snow_showers">Snow showers</string>
+    <string name="weather_thunderstorm">Thunderstorm</string>
+    <string name="weather_thunderstorm_hail">Storm with hail</string>
+    <!-- Shown in place of a condition word when the weather service sends a condition this version has no word for. -->
+    <string name="weather_unknown">Weather</string>
+    <!-- The name of a collection of standby faces, a chip on the Faces tab. -->
+    <string name="faces_collection_weather">Weather</string>
+    <!-- The name of a standby face: the weather drawn large as a scene. -->
+    <string name="face_sky">Sky</string>
+    <!-- The name of a standby face: the weather now and the next five days. -->
+    <string name="face_forecast">Forecast</string>
+    <!-- On a weather face before a town was chosen. Says where to choose one. -->
+    <string name="weather_no_town">Choose a town in Settings, Weather</string>
+    <!-- On a weather face while the first reading for a new town has not come yet. -->
+    <string name="weather_waiting">Fetching the weather</string>
+    <!-- How old a weather reading is, when it could not be renewed. %1$d is minutes. Short. -->
+    <string name="weather_age_min">%1$d min ago</string>
+    <!-- The same in hours. %1$d is whole hours. -->
+    <string name="weather_age_h">%1$d h ago</string>
+    <!-- %1$s is a temperature, for example 19°. -->
+    <string name="weather_feels">Feels like %1$s</string>
+    <string name="weather_today">Today</string>
+    <!-- The label of the first hour in a strip of hours. -->
+    <string name="weather_now">Now</string>
+    <!-- Read by a screen reader. %1$s is a temperature, %2$s a condition, %3$s the town. -->
+    <string name="weather_spoken">%1$s, %2$s in %3$s</string>
+    <!-- Required credit. Do not translate the name Open-Meteo.com. -->
+    <string name="weather_attribution">Weather data by Open-Meteo.com</string>
+    <!-- Credit for the Earth on the Space face. Do not translate the name NASA. -->
+    <string name="earth_attribution">Earth imagery: NASA</string>
+    <string name="settings_weather_title">Weather</string>
+    <!-- Under the Weather row in Settings while no town is chosen. -->
+    <string name="settings_weather_summary_off">Off until you choose a town</string>
+    <string name="settings_weather_town">Town</string>
+    <!-- Under the Town row while none is chosen. -->
+    <string name="settings_weather_town_hint">Type its name and pick it from the list, or use this phone\'s approximate location once.</string>
+    <!-- Placeholder of the town search field. -->
+    <string name="settings_weather_search">Town or city</string>
+    <string name="settings_weather_searching">Searching</string>
+    <string name="settings_weather_none_found">No town of that name.</string>
+    <string name="settings_weather_unreachable">The weather service did not answer. Check the connection and try again.</string>
+    <string name="settings_weather_change">Change town</string>
+    <!-- A button: forgets the town, so no weather is fetched or shown anywhere. -->
+    <string name="settings_weather_remove">Turn weather off</string>
+    <!-- Title over the switches that put one line of weather on five standby faces. -->
+    <string name="settings_weather_faces">A line of weather on these faces</string>
+    <!-- A note on the Weather settings page. -->
+    <string name="settings_weather_units">Degrees and wind follow Readings, Units.</string>
+    <!-- A note on the Weather settings page. Open-Meteo is a name. -->
+    <string name="settings_weather_privacy">The phone asks Open-Meteo itself. The town\'s coordinates go there and nothing else; your PC and SysWatch\'s servers never see them. Use my location reads the phone\'s approximate location once, when you tap it, and keeps only the town.</string>
+    <!-- Read by a screen reader for the weather chip on Overview. %1$s a temperature, %2$s a condition. -->
+    <string name="overview_weather_spoken">Weather: %1$s, %2$s. Opens the forecast</string>
+    <!-- Short unit beside the hours wheel of the custom timer, like a clock app's timer picker. -->
+    <string name="timers_wheel_h">h</string>
+    <!-- Short unit beside the minutes wheel of the custom timer. -->
+    <string name="timers_wheel_min">min</string>
+    <!-- Short unit beside the seconds wheel of the custom timer. -->
+    <string name="timers_wheel_s">s</string>
+    <!-- Placeholder of the text field at the foot of a Claude Code conversation. -->
+    <string name="claude_composer_hint">Send a prompt to Claude Code</string>
+    <!-- Button that sends the typed prompt. -->
+    <string name="claude_send">Send</string>
+    <!-- After sending: the session is busy, the PC hands the prompt over when the current step ends. -->
+    <string name="claude_prompt_queued">Queued. Claude Code gets it when it finishes this step.</string>
+    <!-- After sending: typed into the idle session. -->
+    <string name="claude_prompt_sent">Sent to Claude Code.</string>
+    <!-- Refused before sending: a line starts with a character that runs a command in Claude Code. -->
+    <string name="claude_prompt_bad">A prompt cannot start a line with ! / # or &amp;. Type those at the PC.</string>
+    <!-- Refused before sending to an idle session (the PC types it): it must begin like a sentence. -->
+    <string name="claude_prompt_start">This session is at its prompt, so start with a letter or a number.</string>
+    <!-- Refused before sending: the text holds an invisible control character. -->
+    <string name="claude_prompt_control">The text holds a character that cannot be sent.</string>
+    <!-- The prompt is over the limit. %1$s is the limit, already formatted (8,000). -->
+    <string name="claude_prompt_too_long">Too long: %1$s characters at most.</string>
+    <!-- Shown near the limit. %1$s characters typed, %2$s the limit. -->
+    <string name="claude_prompt_count">%1$s of %2$s</string>
+    <!-- The PC answered that sending prompts is switched off there. -->
+    <string name="claude_prompt_off">Sending prompts is off on your PC: SysWatch, Settings, Phone access, Claude Code.</string>
+    <!-- Only from an older test build of the desktop (403 needs_tailscale): prompts are off for this phone there. Never a pairing problem. -->
+    <string name="claude_prompt_tailscale">Turn on Send prompts from the phone in SysWatch on your PC.</string>
+    <!-- Someone used the PC's keyboard or mouse in the last 30 seconds. The text stays in the field. -->
+    <string name="claude_prompt_pc_in_use">Someone is using the PC. Try again in a moment.</string>
+    <!-- A session the PC cannot type into: no text field is shown. -->
+    <string name="claude_watch_only">Typing from here needs a fresh start</string>
+    <!-- Why, and the fix. The command in brackets is typed as it is: do not translate it. -->
+    <string name="claude_watch_only_why">This session started before SysWatch\'s Claude hooks were on. Resume it in a new window (claude --resume) and you can type to it from here.</string>
+    <!-- 429: too many prompts in a short time. -->
+    <string name="claude_prompt_busy">Too many prompts. Wait a minute and try again.</string>
+    <!-- Nothing came back, or an answer this app does not know. -->
+    <string name="claude_prompt_failed">Not sent. Check the connection and try again.</string>
+    <!-- The session left the PC's list before the prompt arrived. -->
+    <string name="claude_prompt_gone">This session has ended on the PC.</string>
+    <!-- Read-only label: the session's permission mode is Claude Code's default. -->
+    <string name="claude_mode_default">Default mode</string>
+    <!-- Read-only label: Claude Code accepts file edits without asking. -->
+    <string name="claude_mode_accept">Accept edits</string>
+    <!-- Read-only label: plan mode. -->
+    <string name="claude_mode_plan">Plan mode</string>
+    <!-- Read-only label: auto mode. -->
+    <string name="claude_mode_auto">Auto mode</string>
+    <!-- Warning label: the session runs commands without asking for permission. -->
+    <string name="claude_mode_skips">Runs without asking</string>
+    <!-- The PC reports that Claude Code is not installed there. -->
+    <string name="claude_need_missing">No Claude Code setup found on your PC.</string>
+    <!-- Setting: whether the Agents tab (Claude Code, Codex, OpenCode) is in the tab bar. -->
+    <string name="settings_claude_tab">Agents tab</string>
+    <!-- Choice of the Claude tab setting. -->
+    <string name="settings_claude_tab_auto">Auto</string>
+    <!-- Choice of the Claude tab setting. -->
+    <string name="settings_claude_tab_always">Always</string>
+    <!-- Choice of the Claude tab setting. -->
+    <string name="settings_claude_tab_never">Never</string>
+    <!-- Under the Claude tab setting. -->
+    <string name="settings_claude_tab_hint">Auto shows the tab when your PC has Claude Code, Codex or OpenCode.</string>
+    <!-- In About. Keep the names as they are. -->
+    <string name="claude_trademark">Claude and Claude Code are trademarks of Anthropic; SysWatch is not affiliated with Anthropic.</string>
+    <!-- Title of the page that explains the Claude tab. -->
+    <string name="claude_intro_title">Claude Code on your phone</string>
+    <!-- One sentence under the title. -->
+    <string name="claude_intro_lede">Watch and answer your Claude Code sessions from your phone. It reads what Claude Code already writes on your PC and uses no tokens.</string>
+    <!-- Heading. -->
+    <string name="claude_intro_how">How it works</string>
+    <!-- Step 1. -->
+    <string name="claude_intro_step1">SysWatch on your PC finds Claude Code and its sessions.</string>
+    <!-- Step 2. -->
+    <string name="claude_intro_step2">Switch it on there: SysWatch, Settings, Phone access, Claude Code. Install the hooks to answer from the phone.</string>
+    <!-- Step 3. -->
+    <string name="claude_intro_step3">Your sessions show up here, live.</string>
+    <!-- Heading. -->
+    <string name="claude_intro_can">What you can do</string>
+    <!-- List item. -->
+    <string name="claude_intro_can1">See every session and what it is doing</string>
+    <!-- Card text under Read conversations. -->
+    <string name="claude_intro_can2">Read the conversation in real time</string>
+    <!-- List item. -->
+    <string name="claude_intro_can3">Allow or deny a permission prompt, with a notification when the phone is locked</string>
+    <!-- Card text under Send a prompt. -->
+    <string name="claude_intro_can4">Send a new prompt to a running session</string>
+    <!-- Card text under See the mode. -->
+    <string name="claude_intro_can5">See which mode a session is in, such as plan or accept edits</string>
+    <!-- Heading. -->
+    <string name="claude_intro_private">What stays private</string>
+    <!-- Line. -->
+    <string name="claude_intro_private1">Wi-Fi and Tailscale only, never through the cloud.</string>
+    <!-- Line. -->
+    <string name="claude_intro_private2">Conversations can hold code and secrets: use a network you trust.</string>
+    <!-- Heading of the status block about this PC. -->
+    <string name="claude_intro_here">On your PC</string>
+    <!-- Status. %1$s is the PC's name. -->
+    <string name="claude_intro_missing">Claude Code was not found on %1$s.</string>
+    <!-- What to do when Claude Code is not found. -->
+    <string name="claude_intro_missing_do">Install Claude Code on the PC, then open SysWatch there and choose Check again.</string>
+    <!-- Status. -->
+    <string name="claude_intro_off">Switched off on your PC. Turn it on in SysWatch, Settings, Phone access, Claude Code.</string>
+    <!-- Status. -->
+    <string name="claude_intro_old">Your PC\'s SysWatch is older. Update it to 0.6 or later.</string>
+    <!-- Status. -->
+    <string name="claude_intro_cloud">Not available over Cloud. Connect on Wi-Fi or Tailscale.</string>
+    <!-- Status with the number of sessions listed. -->
+    <plurals name="claude_intro_on">
+        <item quantity="one">On: %d session</item>
+        <item quantity="other">On: %d sessions</item>
+    </plurals>
+    <!-- Button back to the list of sessions. -->
+    <string name="claude_intro_show">Show sessions</string>
+    <!-- Name of a widget in the launcher's widget list. -->
+    <string name="widget_name_rings">PC rings</string>
+    <!-- Name of a widget in the launcher's widget list. -->
+    <string name="widget_name_bars">PC bars</string>
+    <!-- Name of a widget in the launcher's widget list. -->
+    <string name="widget_name_numerals">PC numbers</string>
+    <!-- Name of a widget in the launcher's widget list. -->
+    <string name="widget_name_trace">PC trace</string>
+    <!-- Description in the launcher's widget list. -->
+    <string name="widget_desc_rings">Your PC\'s CPU, GPU and memory as rings.</string>
+    <!-- Description in the launcher's widget list. -->
+    <string name="widget_desc_bars">Your PC\'s readings as bars.</string>
+    <!-- Description in the launcher's widget list. -->
+    <string name="widget_desc_numerals">Your PC\'s readings as large numbers.</string>
+    <!-- Description in the launcher's widget list. -->
+    <string name="widget_desc_trace">Your PC\'s CPU over the last minutes, as a line.</string>
+    <!-- Button under a widget's preview. %1$s is the widget's name, e.g. PC rings. -->
+    <string name="widget_add">Add %1$s</string>
+    <!-- Under the setting for the first widget's look. -->
+    <string name="widget_first_hint">The look of the first SysWatch widget. The others each keep their own.</string>
+    <!-- Row in Settings, About and help: opens the first-run steps again. -->
+    <string name="settings_setup_again">Run setup again</string>
+    <!-- Under the row. -->
+    <string name="settings_setup_again_hint">Go through the first steps again. Your PC stays paired and nothing is erased.</string>
+    <!-- Cell title in the Your PC card. -->
+    <string name="pc_card_processor">Processor</string>
+    <!-- Cell title in the Your PC card. -->
+    <string name="pc_card_graphics">Graphics</string>
+    <!-- Cell title: the SysWatch version installed on the PC. -->
+    <string name="pc_card_app">SysWatch on the PC</string>
+    <!-- Under the processor's name when only the thread count is known. -->
+    <string name="pc_card_threads">%1$d threads</string>
+    <!-- After three disks: how many more. %1$d is the count. -->
+    <string name="pc_card_more">+%1$d more</string>
+    <!-- Live state in the Your PC card. -->
+    <string name="pc_card_live_wifi">Connected on Wi-Fi</string>
+    <!-- Live state in the Your PC card. -->
+    <string name="pc_card_live_tailscale">Connected on Tailscale</string>
+    <!-- Live state in the Your PC card. -->
+    <string name="pc_card_live_cloud">Connected over Cloud</string>
+    <!-- Live state: the PC does not answer. -->
+    <string name="pc_card_quiet">Not answering</string>
+    <!-- Button in the corner of the Your PC card. -->
+    <string name="pc_card_unpair">Unpair</string>
+    <!-- Confirm title. %1$s is the PC's name. -->
+    <string name="pc_card_unpair_title">Unpair from %1$s?</string>
+    <!-- Confirm text. -->
+    <string name="pc_card_unpair_body">You will need the code on your PC to pair again.</string>
+    <!-- Screen reader: what a tap on the card does. -->
+    <string name="pc_card_open">Open connection settings</string>
+    <!-- Title of the card when the PC has not said its name. -->
+    <string name="pc_card_fallback">Your PC</string>
+    <!-- Screen reader text of the End button on a process row. %1$s is the process. -->
+    <string name="proc_end_named">End %1$s</string>
+    <!-- In the confirm when the process started others. %d is how many. -->
+    <plurals name="proc_end_under">
+        <item quantity="one">It also ends the %d task under it.</item>
+        <item quantity="other">It also ends the %d tasks under it.</item>
+    </plurals>
+    <!-- After a tree ended. %d is how many tasks ended in all. -->
+    <plurals name="proc_ended_count">
+        <item quantity="one">Ended %d task</item>
+        <item quantity="other">Ended %d tasks</item>
+    </plurals>
+    <!-- On a row that has children: how many. %d is the count. -->
+    <plurals name="proc_under_count">
+        <item quantity="one">%d under it</item>
+        <item quantity="other">%d under it</item>
+    </plurals>
+    <!-- Screen reader: what a tap on a row with children does. -->
+    <string name="proc_open_under">Show what runs under it</string>
+    <!-- Screen reader: a tap closes the open row. -->
+    <string name="proc_close_under">Hide what runs under it</string>
+    <!-- While the list of children is on its way. -->
+    <string name="proc_under_loading">Looking</string>
+    <!-- The PC did not say what runs under the process. -->
+    <string name="proc_under_failed">Could not read what runs under it.</string>
+    <!-- Heading of the services a process hosts. -->
+    <string name="proc_services">Services in this task</string>
+    <!-- Under the services when the PC has not been given administrator rights. -->
+    <string name="proc_services_admin">Stopping a service needs administrator rights, granted once on your PC.</string>
+    <!-- Dialog title when ending needs administrator rights. -->
+    <string name="proc_admin_title">This needs administrator rights on your PC</string>
+    <!-- Dialog text: how to grant them. -->
+    <string name="proc_admin_body">In SysWatch on your PC: Settings, Phone access, Allow tasks that need administrator rights. You grant it once.</string>
+    <!-- Button. -->
+    <string name="proc_admin_ok">OK</string>
+    <!-- Button on a service row. -->
+    <string name="proc_service_stop">Stop</string>
+    <!-- Confirm. %1$s is the service. -->
+    <string name="proc_service_stop_title">Stop the service %1$s on your PC?</string>
+    <!-- After a service stopped. %1$s is its name. -->
+    <string name="proc_service_stopped">%1$s stopped</string>
+    <!-- The service is no longer there. -->
+    <string name="proc_no_service">That service is no longer running.</string>
+    <!-- Switch: process rows show each program's icon from the PC. -->
+    <string name="settings_process_icons">Show app icons</string>
+    <!-- Under the switch. -->
+    <string name="settings_process_icons_hint">Each program\'s own icon in the process list, fetched once from your PC. Off saves data.</string>
+    <!-- Group header in the Settings index. -->
+    <string name="settings_group_pc">Your PC</string>
+    <!-- Group header in the Settings index. -->
+    <string name="settings_group_looks">How it looks</string>
+    <!-- Group header in the Settings index. -->
+    <string name="settings_group_behaves">How it behaves</string>
+    <!-- Group header in the Settings index. -->
+    <string name="settings_group_app">This app</string>
+    <!-- Offer on Overview. -->
+    <string name="quick_tools_add_title">Add tools to Overview</string>
+    <!-- Under the offer. -->
+    <string name="quick_tools_add_hint">Shortcuts, timers, volume and more, one tap away.</string>
+    <!-- Button under the pinned tools. -->
+    <string name="quick_tools_edit">Edit quick tools</string>
+    <!-- Title of the sheet and of the Settings group. -->
+    <string name="quick_tools_title">Quick tools on Overview</string>
+    <!-- Under the sheet title. -->
+    <string name="quick_tools_sheet_hint">Pick the tools to keep on Overview, and move them to set the order.</string>
+    <!-- Screen reader: move a pinned tool earlier. %1$s is its name. -->
+    <string name="quick_tools_up">Move %1$s up</string>
+    <!-- Screen reader: move a pinned tool later. %1$s is its name. -->
+    <string name="quick_tools_down">Move %1$s down</string>
+    <!-- Close the offer. -->
+    <string name="quick_tools_dismiss">Not now</string>
+    <!-- A quick tool's name. -->
+    <string name="quick_tools_weather">Weather</string>
+    <!-- Card title on the Claude page. -->
+    <string name="claude_can_sessions">See sessions</string>
+    <!-- Card title on the Claude page. -->
+    <string name="claude_can_read">Read conversations</string>
+    <!-- Card title on the Claude page. -->
+    <string name="claude_can_allow">Allow or deny</string>
+    <!-- Card title on the Claude page. -->
+    <string name="claude_can_send">Send a prompt</string>
+    <!-- Card title on the Claude page. -->
+    <string name="claude_can_mode">See the mode</string>
+    <!-- Above a session's subagents. -->
+    <plurals name="claude_agents_count">
+        <item quantity="one">%d agent</item>
+        <item quantity="other">%d agents</item>
+    </plurals>
+    <!-- Chip: background tasks running. -->
+    <plurals name="claude_tasks_count">
+        <item quantity="one">%d task running</item>
+        <item quantity="other">%d tasks running</item>
+    </plurals>
+    <!-- Under the buddy: a prompt waits. %1$s is the project. -->
+    <string name="claude_live_waiting">Waiting for you in %1$s</string>
+    <!-- Under the buddy: how many sessions work. -->
+    <plurals name="claude_live_working">
+        <item quantity="one">%d session working</item>
+        <item quantity="other">%d sessions working</item>
+    </plurals>
+    <!-- Under the buddy: a session just finished. -->
+    <string name="claude_live_done">Just finished</string>
+    <!-- Under the buddy: sessions open, none working. -->
+    <string name="claude_live_idle">All quiet</string>
+    <!-- Under the buddy: nothing running. -->
+    <string name="claude_live_sleeping">Nothing running</string>
+    <!-- Under the buddy: Claude Code not set up. -->
+    <string name="claude_live_setup">Not set up yet</string>
+    <!-- Section heading. -->
+    <string name="claude_usage_title">Your Claude usage</string>
+    <!-- Period. -->
+    <string name="claude_usage_today">Today</string>
+    <!-- Period. -->
+    <string name="claude_usage_week">This week</string>
+    <!-- Period. -->
+    <string name="claude_usage_month">This month</string>
+    <!-- Period. -->
+    <string name="claude_usage_all">All time</string>
+    <!-- Under the usage section. -->
+    <string name="claude_usage_note">Counted from what Claude Code already writes on your PC. Uses no tokens.</string>
+    <!-- Chart heading. -->
+    <string name="claude_usage_days">Last 30 days</string>
+    <!-- List heading. -->
+    <string name="claude_usage_projects">Most used projects</string>
+    <!-- List heading. -->
+    <string name="claude_usage_models">By model</string>
+    <!-- While the usage is asked. -->
+    <string name="claude_usage_loading">Counting your usage</string>
+    <!-- No usage counted. -->
+    <string name="claude_usage_none">No usage counted yet.</string>
+    <!-- Screen reader: %1$s is a number of tokens in words like 1.2 million, %2$s the period. -->
+    <string name="claude_usage_spoken">%1$s tokens, %2$s</string>
+    <!-- Under a figure: input, output, cache. %1$s, %2$s, %3$s are counts. -->
+    <string name="claude_usage_parts">In %1$s · out %2$s · cache %3$s</string>
+    <!-- Section heading: the poses of the character. -->
+    <string name="claude_buddy_title">Meet the buddy</string>
+    <!-- Pose name. -->
+    <string name="buddy_idle">Idle</string>
+    <!-- Pose name. -->
+    <string name="buddy_waving">Waving</string>
+    <!-- Pose name. -->
+    <string name="buddy_phone">Checking</string>
+    <!-- Pose name. -->
+    <string name="buddy_coding">Coding</string>
+    <!-- Pose name. -->
+    <string name="buddy_thinking">Thinking</string>
+    <!-- Pose name. -->
+    <string name="buddy_idea">Idea</string>
+    <!-- Pose name. -->
+    <string name="buddy_celebrating">Celebrating</string>
+    <!-- Pose name. -->
+    <string name="buddy_sleeping">Sleeping</string>
+    <!-- Pose name. -->
+    <string name="buddy_smiling">Smiling</string>
+    <!-- Label under a value. -->
+    <string name="weather_l_humidity">Humidity</string>
+    <!-- Label under a value. -->
+    <string name="weather_l_wind">Wind</string>
+    <!-- Label under a value. -->
+    <string name="weather_l_uv">UV index</string>
+    <!-- Label under a value. -->
+    <string name="weather_l_visibility">Visibility</string>
+    <!-- Label over a time. -->
+    <string name="weather_l_sunrise">Sunrise</string>
+    <!-- Label over a time. -->
+    <string name="weather_l_sunset">Sunset</string>
+    <!-- Section heading. -->
+    <string name="weather_hourly">Hourly forecast</string>
+    <!-- Beside the heading. -->
+    <string name="weather_next_24">Next 24 hours</string>
+    <!-- Section heading. -->
+    <string name="weather_five_days">5-day forecast</string>
+    <!-- At the foot: when the reading came. %1$d is minutes. -->
+    <string name="weather_updated">Updated %1$d min ago</string>
+    <!-- Button. -->
+    <string name="weather_refresh">Refresh</string>
+    <!-- Credit of the photo. %1$s author, %2$s licence. -->
+    <string name="weather_photo_credit">Photo: %1$s, %2$s, Wikimedia Commons</string>
+    <!-- Screen reader: what a tap on the town does. -->
+    <string name="weather_change_town">Change the town</string>
+    <!-- Instead of a town name. -->
+    <string name="weather_no_town_short">No town</string>
+    <!-- Button. -->
+    <string name="weather_choose_town">Choose a town</string>
+    <!-- Switch in Settings, Weather. -->
+    <string name="settings_weather_photo">Photo of the place</string>
+    <!-- Under the switch. -->
+    <string name="settings_weather_photo_hint">A free photo of the town from Wikipedia, asked once. Off: a sky drawn for the weather.</string>
+    <!-- Name of a weather face: the town's photo with the weather. -->
+    <string name="face_scene">Scene</string>
+    <!-- About Claude, when the PC has not sent usage figures. -->
+    <string name="claude_usage_missing">Your PC has not sent usage figures yet. They need SysWatch 0.6 or later on the PC.</string>
+    <!-- Beside the days heading: show every day of the forecast. -->
+    <string name="weather_see_more">See more</string>
+    <!-- Beside the days heading: back to five days. -->
+    <string name="weather_see_less">See less</string>
+    <!-- What the Claude buddy says when tapped. Two letters where the language allows; the first letter pops in, then the rest. -->
+    <string name="claude_hi">Hi</string>
+    <!-- Switch in Settings, How it behaves. -->
+    <string name="settings_sounds">Sounds</string>
+    <!-- Under the switch. -->
+    <string name="settings_sounds_hint">Little sounds, like the Claude buddy saying hi. Never on silent or vibrate.</string>
+    <!-- Screen reader: the round button with three dots on the Your PC card. -->
+    <string name="pc_card_menu">More</string>
+    <!-- Menu item: opens Settings, Connection. -->
+    <string name="pc_card_details">Connection details</string>
+    <!-- One-time hint in a Claude chat pointing at the buddy in the header. -->
+    <string name="claude_hi_hint">Tap me to say hi</string>
+    <!-- Collection of faces the person made. -->
+    <string name="faces_collection_mine">Mine</string>
+    <!-- Name of the face that shows the person's own face. -->
+    <string name="face_mine">My face</string>
+    <!-- Shown on that face before any face was made. -->
+    <string name="face_mine_empty">Make your own face: Faces, Mine, New face.</string>
+    <!-- Button: start a new face. -->
+    <string name="builder_new">New face</string>
+    <!-- Title of the list of made faces. -->
+    <string name="builder_title">Your faces</string>
+    <!-- Under that title. -->
+    <string name="builder_hint">Build a face from a clock, the date, readings, weather, the song playing, a timer, words and pictures, on a grid.</string>
+    <!-- Make this face the one standby shows. -->
+    <string name="builder_use">Use</string>
+    <!-- On the face standby shows. -->
+    <string name="builder_in_use">In use</string>
+    <!-- Button. -->
+    <string name="builder_edit">Edit</string>
+    <!-- Button. -->
+    <string name="builder_duplicate">Duplicate</string>
+    <!-- Button. -->
+    <string name="builder_delete">Delete</string>
+    <!-- Confirm. %1$s is the face's name. -->
+    <string name="builder_delete_title">Delete %1$s?</string>
+    <!-- Button: share the face as a file. -->
+    <string name="builder_export">Export</string>
+    <!-- Button: add faces from a file. -->
+    <string name="builder_import">Import</string>
+    <!-- The file picked was not a face file. -->
+    <string name="builder_import_bad">That file is not a SysWatch face.</string>
+    <!-- Name of a duplicate. %1$s is the original's name. -->
+    <string name="builder_copy_of">%1$s copy</string>
+    <!-- Field: the face's name. -->
+    <string name="builder_name">Name</string>
+    <!-- Orientation choice. -->
+    <string name="builder_upright">Upright</string>
+    <!-- Orientation choice. -->
+    <string name="builder_sideways">Sideways</string>
+    <!-- Button: add an element. -->
+    <string name="builder_add">Add</string>
+    <!-- Button: the face's ground. -->
+    <string name="builder_background">Background</string>
+    <!-- Button. -->
+    <string name="builder_undo">Undo</string>
+    <!-- Button. -->
+    <string name="builder_save">Save</string>
+    <!-- Button: remove the selected element. -->
+    <string name="builder_remove">Remove</string>
+    <!-- Field: the words of a text element. -->
+    <string name="builder_text">Words</string>
+    <!-- Button: pick a picture. -->
+    <string name="builder_picture">Pick a picture</string>
+    <!-- Switch: a second colour for the background. -->
+    <string name="builder_gradient">Gradient</string>
+    <!-- Label: how much a background picture is darkened. -->
+    <string name="builder_dim">Darken the picture</string>
+    <!-- Crop step title. -->
+    <string name="builder_crop">Move and zoom to fit</string>
+    <!-- Button. -->
+    <string name="builder_done">Done</string>
+    <!-- Element name. -->
+    <string name="builder_el_clock">Clock</string>
+    <!-- Element name. -->
+    <string name="builder_el_date">Date</string>
+    <!-- Element name. -->
+    <string name="builder_el_reading">Reading</string>
+    <!-- Element name. -->
+    <string name="builder_el_weather">Weather</string>
+    <!-- Element name. -->
+    <string name="builder_el_media">Now playing</string>
+    <!-- Element name. -->
+    <string name="builder_el_timer">Timer</string>
+    <!-- Element name. -->
+    <string name="builder_el_text">Text</string>
+    <!-- Element name. -->
+    <string name="builder_el_image">Picture</string>
+    <!-- How a reading is drawn. -->
+    <string name="builder_style_number">Number</string>
+    <!-- How a reading is drawn. -->
+    <string name="builder_style_ring">Ring</string>
+    <!-- How a reading is drawn. -->
+    <string name="builder_style_bar">Bar</string>
+    <!-- How a reading is drawn. -->
+    <string name="builder_style_graph">Graph</string>
+    <!-- Alignment. -->
+    <string name="builder_align_start">Start</string>
+    <!-- Alignment. -->
+    <string name="builder_align_center">Centre</string>
+    <!-- Alignment. -->
+    <string name="builder_align_end">End</string>
+    <!-- Under the canvas. -->
+    <string name="builder_grid_hint">Tap to select, drag to move, the corner to resize.</string>
+    <!-- Default name of a new face. -->
+    <string name="builder_untitled">My face</string>
+    <!-- Kicker over the PC's name the moment pairing works -->
+    <string name="pair_connected">Connected</string>
+    <string name="pair_connected_wifi">Connected on Wi-Fi</string>
+    <string name="pair_connected_tailscale">Connected over Tailscale</string>
+    <string name="pair_connected_cloud">Connected through the cloud</string>
+    <!-- Read by TalkBack when pairing works. %1$s is the PC's name. -->
+    <string name="pair_connected_to">Connected to %1$s</string>
+    <string name="pair_connected_skip">Tap to go on</string>
+    <!-- Stands in for the PC's name when it has not arrived yet -->
+    <string name="pair_connected_pc">Your PC</string>
+    <!-- Link under the note: opens About Claude at how it is set up -->
+    <string name="claude_watch_only_how">How</string>
+    <!-- Claude Code's five-hour limit window. %1$d is a whole percent; %% is the percent sign. -->
+    <string name="claude_limit_five">5-hour: %1$d%% used</string>
+    <!-- Claude Code's weekly limit window. %1$d is a whole percent. -->
+    <string name="claude_limit_week">Week: %1$d%% used</string>
+    <!-- %1$s is a time, or a weekday and a time -->
+    <string name="claude_limit_resets">resets %1$s</string>
+    <!-- Under greyed limit rings: when the PC last heard them. %1$d is minutes. -->
+    <string name="claude_limits_old">as of %1$d min ago</string>
+    <!-- The same, in hours. %1$d is hours. -->
+    <string name="claude_limits_old_hours">as of %1$d h ago</string>
+    <!-- A one-time callout pointing at the Claude tab in the tab bar -->
+    <string name="claude_spotlight_title">New: the Agents tab</string>
+    <string name="claude_spotlight_body">Watch Claude Code, Codex and OpenCode on your PC and answer them from here. Tap to open.</string>
+    <!-- Heading over a session's background tasks (commands and agents Claude Code runs in the background) -->
+    <string name="claude_tasks_title">Background tasks</string>
+    <!-- Button: ends a background command on the PC -->
+    <string name="claude_task_end">End</string>
+    <string name="claude_task_end_title">End this task?</string>
+    <!-- %1$s is the command, as Claude Code started it -->
+    <string name="claude_task_end_body">%1$s\n\nSysWatch ends this command and everything it started on your PC. Claude Code is told it stopped.</string>
+    <string name="claude_task_ended">Ended.</string>
+    <string name="claude_task_gone">It had already ended.</string>
+    <string name="claude_task_agent">A background agent is stopped from Claude Code itself.</string>
+    <string name="claude_task_not_found">SysWatch could not tell for certain which process this is, so it left it running.</string>
+    <string name="claude_task_control_off">Turn on answering Claude Code in SysWatch on your PC first.</string>
+    <string name="claude_task_failed">Not ended. Try again.</string>
+    <string name="claude_task_state_done">finished</string>
+    <string name="claude_task_state_failed">failed</string>
+    <!-- A video in the chat: the PC never sends videos -->
+    <string name="claude_media_video">Video, stays on the PC</string>
+    <!-- TalkBack: %1$s is the picture's file name -->
+    <string name="claude_media_open">Picture %1$s, open</string>
+    <string name="claude_media_missing">Picture not available</string>
+    <string name="claude_media_close">Close</string>
+    <!-- Standby face: Claude Code at work, the flagship -->
+    <string name="face_workstation">Workstation</string>
+    <!-- Standby face: the Claude buddy large -->
+    <string name="face_buddy">Buddy</string>
+    <!-- Standby face: every Claude Code session as a card -->
+    <string name="face_sessions">Sessions</string>
+    <!-- Standby face: Claude Code usage -->
+    <string name="face_usage">Usage</string>
+    <!-- Collection of standby faces about Claude Code -->
+    <string name="faces_collection_claude">Claude</string>
+    <!-- A filter of the most used faces -->
+    <string name="faces_filter_essentials">Essentials</string>
+    <!-- Confirm before allowing a Claude Code permission prompt from a standby face. %1$s is the tool, %2$s the project. -->
+    <string name="claude_face_allow_title">Allow %1$s in %2$s?</string>
+    <string name="claude_face_no_session">No Claude Code session yet</string>
+    <!-- Screen reader label of the round button that opens a made face's menu. %1$s is the face's name. -->
+    <string name="builder_more">More for %1$s</string>
+    <!-- Bar after deleting a made face, with Undo. %1$s is the face's name. -->
+    <string name="builder_deleted">Deleted %1$s.</string>
+    <!-- Bar after deleting the made face in use. %1$s is the deleted face, %2$s the face the Mine face shows now. -->
+    <string name="builder_deleted_now">Deleted %1$s. My face now shows %2$s.</string>
+    <!-- Bar after deleting the last made face. %1$s is the face's name. -->
+    <string name="builder_deleted_none">Deleted %1$s. My face stays empty until you make another.</string>
+    <!-- A font choice for code text on a face: the phone's own monospaced font. Next to Phone's own. -->
+    <string name="font_system_mono">Phone\'s mono</string>
+    <!-- After the words Claude Code, in orange: what it is doing now -->
+    <string name="claude_face_state_working">is working</string>
+    <!-- After the words Claude Code, in orange: a permission prompt waits for the user -->
+    <string name="claude_face_state_waiting">needs you</string>
+    <!-- After the words Claude Code, in orange: nothing running -->
+    <string name="claude_face_state_idle">is idle</string>
+    <!-- After the words Claude Code, in orange: the session finished -->
+    <string name="claude_face_state_done">is done</string>
+    <!-- How long a session has been in its state. %1$s is a time like 12:03 -->
+    <string name="claude_face_for">for %1$s</string>
+    <!-- Title of the card with the last steps of a Claude Code session -->
+    <string name="claude_face_now">Now</string>
+    <string name="claude_face_quiet">Nothing in this session yet</string>
+    <!-- How many Claude Code sessions are at work -->
+    <plurals name="claude_face_running">
+        <item quantity="one">%d running</item>
+        <item quantity="other">%d running</item>
+    </plurals>
+    <!-- Claude Code's five-hour usage limit, as a card title -->
+    <string name="claude_face_five">5-hour</string>
+    <!-- Claude Code's weekly usage limit, as a card title -->
+    <string name="claude_face_week">Week</string>
+    <!-- %1$d is a percentage of a usage limit -->
+    <string name="claude_face_used">%1$d%% used</string>
+    <!-- Card title: the permission mode of a Claude Code session -->
+    <string name="claude_face_mode">Mode</string>
+    <!-- A value the PC has not reported yet -->
+    <string name="claude_face_unknown">Not known yet</string>
+    <!-- Notification channel name: one ongoing notification kept in the status bar -->
+    <string name="live_channel">Live updates</string>
+    <string name="live_channel_description">A timer counting down, a PC alert that is on, and Claude Code at work, kept in view while they last.</string>
+    <!-- Title of the live notification while a Claude Code session works -->
+    <string name="live_working_title">Claude is working</string>
+    <!-- A paused timer in the live notification. %1$s is the time left, like 04:12 -->
+    <string name="live_paused">Paused, %1$s left</string>
+    <string name="settings_claude_status_bar">Claude in the status bar</string>
+    <string name="settings_claude_status_bar_hint">While a session works, a live notification shows how long it has been at it. Wi-Fi and Tailscale only.</string>
+    <string name="settings_live_off">Live updates are off for SysWatch on this phone, so these show as ordinary notifications.</string>
+    <string name="settings_live_open">Turn on live updates</string>
+    <string name="offline_checks_sub">Quick checks to get it back online</string>
+    <string name="offline_row_tray">SysWatch is running on the PC</string>
+    <string name="offline_row_tray_line">Look for its icon in the system tray</string>
+    <string name="offline_row_wifi">This phone and the PC are on the same Wi-Fi</string>
+    <string name="offline_row_wifi_line">Both have to be on the same network</string>
+    <string name="offline_row_tailscale">Tailscale is on, on both</string>
+    <string name="offline_row_tailscale_line">This pairing goes through Tailscale: switch it on here and on the PC</string>
+    <string name="offline_row_online">The PC is online</string>
+    <string name="offline_row_online_line">This pairing goes through the cloud: the PC needs the internet</string>
+    <string name="offline_row_awake">The PC is on and awake</string>
+    <string name="offline_row_awake_line">Not sleeping, hibernating or turned off</string>
+    <!-- Said after Try again now when the PC still does not answer -->
+    <string name="offline_still">Still no answer. Go through the checks above.</string>
+    <!-- Standby control on the Claude faces: pick which Claude Code session the face shows -->
+    <string name="standby_session">Session</string>
+    <string name="claude_follow_title">Follow a session</string>
+    <string name="claude_follow_busiest">Follow the busiest</string>
+    <string name="claude_follow_busiest_line">The session waiting on you, else the one most recently at work</string>
+    <!-- On a standby face: which session it follows. %1$s is the session's title -->
+    <string name="claude_following">Following %1$s</string>
+    <string name="claude_follow_ended">The session you followed ended. Following the busiest again.</string>
+    <!-- Chip on the SysWatch app tile of the Your PC card: the PC runs the newest desktop release. -->
+    <string name="pc_card_up_to_date">Up to date</string>
+    <!-- Chip on the SysWatch app tile: a newer desktop release is out. %1$s is its version, e.g. 0.6.1. -->
+    <string name="pc_card_update_available">%1$s available</string>
+    <!-- End with everything it started refused: one of them is Windows' own, and nothing was ended. %1$s is the program name. -->
+    <string name="proc_protected_tree">Windows protects something %1$s started, so nothing was ended.</string>
+    <!-- Heading in the process list over the user's own apps that Windows started (by a service, not from the Start menu). -->
+    <string name="proc_started_by_windows">Started by Windows</string>
+    <!-- Quiet line under the process list. %1$d is how many processes the PC leaves out. -->
+    <string name="proc_hidden_count">Windows\' own processes are hidden (%1$d)</string>
+    <!-- Screen reader name of the info button beside the hidden processes line. -->
+    <string name="proc_hidden_info">Why they are hidden</string>
+    <string name="proc_hidden_why">SysWatch never shows or ends system processes.</string>
+    <!-- Under an opened process: how many of what it started are Windows' own and not shown. %1$d is the count. -->
+    <string name="proc_under_hidden">Windows\' own, not shown: %1$d</string>
+    <!-- Stop refused: the PC will not stop this service. %1$s is its display name. -->
+    <string name="proc_service_protected">Windows protects %1$s, so it was not stopped.</string>
+    <!-- Standby control on the Usage face: picks which project the usage is shown for. -->
+    <string name="standby_project">Project</string>
+    <!-- Title of the sheet that picks a project for the Usage face. -->
+    <string name="claude_project_title">Show usage for</string>
+    <string name="claude_project_all">All projects</string>
+    <string name="claude_project_all_line">Every project Claude Code worked in on this PC</string>
+    <!-- Under a project in the sheet. %1$s is a short token count, e.g. 1.2M. -->
+    <string name="claude_project_week">%1$s tokens this week</string>
+    <!-- Heading on the Usage face when it shows one project. %1$s is the project's name. -->
+    <string name="claude_usage_in">Usage in %1$s</string>
+    <!-- Chart heading while one project is picked: the PC counts days only for all projects together. -->
+    <string name="claude_usage_days_all">Last 30 days, all projects</string>
+    <string name="claude_project_gone">That project left the PC\'s top ten, so this shows all projects again.</string>
+    <!-- Under the buddy when the PC is not answering. -->
+    <string name="claude_live_away">Your PC is not answering</string>
+    <string name="claude_intro_away">SysWatch cannot reach your PC right now, so its Claude Code sessions are not shown. They come back as soon as it answers.</string>
+    <!-- Line of the live timer notification. %1$s is the clock time it ends, e.g. 14:35. -->
+    <string name="live_ends_at">Ends at %1$s</string>
+    <!-- Under the 30-day chart, in the middle: what the tallest bar stands for. %1$s is a short token count, e.g. 1.2M. -->
+    <string name="claude_usage_peak">Busiest day %1$s</string>
+    <!-- Heading on Settings, Widget, over every widget SysWatch has. -->
+    <string name="widget_gallery_title">Every widget</string>
+    <string name="widget_gallery_hint">Each is its own widget, so several can sit on your home screen. Add one from here or from your home screen\'s widget list.</string>
+    <string name="widget_gallery_manual">Each is its own widget, so several can sit on your home screen. To add one, press and hold your home screen, open Widgets and find SysWatch.</string>
+    <!-- Button on Settings, Weather: set the town from this phone's approximate location, once. -->
+    <string name="weather_use_location">Use my location</string>
+    <string name="weather_locating">Finding where this phone is</string>
+    <string name="weather_location_failed">This phone could not say where it is. Check that location is on, or type a town.</string>
+    <string name="weather_location_denied">Location was not allowed, so nothing was read. Type a town instead.</string>
+    <!-- The town's name when the phone's location has no town name. -->
+    <string name="weather_my_location">My location</string>
+    <!-- Small caption on a standby face: the highest value in the trace shown. -->
+    <string name="face_peak">Peak</string>
+    <!-- Small caption on a standby face: the average over the trace shown. -->
+    <string name="face_average">Average</string>
+    <string name="weather_ten_days">10-day forecast</string>
+    <!-- A weather condition and the hour it starts, e.g. Overcast from 6 PM -->
+    <string name="weather_change_at">%1$s from %2$s</string>
+    <string name="weather_steady">No change in the next 24 hours</string>
+    <!-- Short compass points, clockwise from north -->
+    <string-array name="weather_compass">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+    <!-- Where the wind comes from, a compass point -->
+    <string name="weather_wind_from">From %1$s</string>
+    <string-array name="weather_uv_levels">
+        <item>Low</item>
+        <item>Moderate</item>
+        <item>High</item>
+        <item>Very high</item>
+        <item>Extreme</item>
+    </string-array>
+    <string name="weather_l_feels">Feels like</string>
+    <string name="weather_daylight">%1$d h %2$d min of daylight</string>
+    <string name="weather_feels_warmer">Feels warmer than it is</string>
+    <string name="weather_feels_colder">Feels colder than it is</string>
+    <string name="weather_feels_same">Feels about the same</string>
+    <string name="overview_effort_easy">Running easy</string>
+    <string name="overview_effort_busy">Busy</string>
+    <string name="overview_effort_hard">Working hard</string>
+    <string name="overview_head_title">Quick panel</string>
+    <string name="overview_head_none">None</string>
+    <string name="overview_head_rings">Rings</string>
+    <string name="overview_head_pulse">Pulse</string>
+    <string name="overview_head_status">Status</string>
+    <string name="overview_head_add">Add a quick panel</string>
+    <string name="overview_head_add_hint">Your PC at a glance, above the cards. Pick one of three.</string>
+    <string name="overview_head_pick">Choose a quick panel</string>
+    <string name="overview_head_save">Save</string>
+    <string name="overview_head_not_now">Not now</string>
+    <string name="weather_layout_title">Layout</string>
+    <string name="weather_layout_choose">Choose a layout</string>
+    <string name="weather_layout_done">Done</string>
+    <string name="weather_layout_sky">Sky</string>
+    <string name="weather_layout_instruments">Instruments</string>
+    <string name="weather_layout_postcard">Postcard</string>
+    <string name="weather_layout_dial">Dial</string>
+    <string name="weather_layout_type">Type</string>
+    <!-- A standby face showing the weather as words and numbers only, like an almanac -->
+    <string name="face_almanac">Almanac</string>
+    <string name="craft_title">Card style</string>
+    <string name="craft_body">Crafted gives each reading its own colours, a material and a drawing of its hardware. Classic is the plain look. Pick one for everything, or card by card below.</string>
+    <string name="craft_classic">Classic</string>
+    <string name="craft_crafted">Crafted</string>
+    <!-- How many of the cards and panels use the Crafted style -->
+    <string name="craft_mixed">Mixed: %1$d of %2$d crafted</string>
+    <string name="craft_by_card">Card by card</string>
+    <string name="craft_ring_machined">Machined</string>
+    <string name="craft_ring_ceramic">Ceramic</string>
+    <string name="craft_ring_jewel">Jewel</string>
+    <string name="onboarding_craft_title">Pick a style for Overview</string>
+    <string name="onboarding_craft_body">Crafted gives each reading its own colours and a drawing of its hardware. Classic is the plain look. You can change it card by card in Settings, Overview.</string>
+    <!-- Product name, not translated -->
+    <string name="agent_claude">Claude Code</string>
+    <!-- Product name (OpenAI's Codex CLI), not translated -->
+    <string name="agent_codex">Codex</string>
+    <!-- Product name, not translated -->
+    <string name="agent_opencode">OpenCode</string>
+    <!-- A filter: sessions of every coding agent -->
+    <string name="agents_all">All</string>
+    <string name="agents_heading">Agents</string>
+    <!-- Spoken name of the row of agent chips -->
+    <string name="agents_filter">Show sessions of</string>
+    <string name="agent_needs_setup">Needs setup</string>
+    <string name="agent_needs_update">Needs updating</string>
+    <string name="agent_setup_title">Set up %1$s</string>
+    <string name="agent_setup_why">Until then this phone can only watch %1$s. It cannot answer its prompts.</string>
+    <string name="agent_setup_pc">On the PC, open SysWatch, then Settings, Agents, and press Install on %1$s.</string>
+    <string name="agent_setup_codex">Then in Codex, type /hooks and trust the three SysWatch hooks. Codex asks once.</string>
+    <string name="agent_setup_opencode">Then run opencode service restart, or restart the PC.</string>
+    <string name="agent_setup_done">Got it</string>
+    <string name="agent_none_here">No %1$s session in the last day.</string>
+    <string name="agent_watch_off">Showing %1$s sessions is off on the PC. Switch it on there: SysWatch, Settings, Agents.</string>
+    <!-- OpenCode's own estimate of what a session cost; %1$s is a number like 0.12 -->
+    <string name="agent_cost">Cost %1$s</string>
+    <!-- Standby control on the agent faces: which coding agent the face shows -->
+    <string name="standby_agent">Agent</string>
+    <string name="face_agent_title">Agent on this face</string>
+    <string name="face_agent_all_line">Every agent, each session in its own colours</string>
+    <!-- OpenCode's own cost estimate for today, on a face -->
+    <string name="face_cost_today">Cost today</string>
+    <!-- OpenCode's own cost estimate for this week, on a face -->
+    <string name="face_cost_week">Cost this week</string>
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_title">Send feedback</string>
+    <string name="feedback_row_hint">An idea, a bug or a kind word, straight to the developer.</string>
+    <string name="feedback_rate">Rate SysWatch</string>
+    <string name="feedback_rate_hint">On Google Play. It helps other people find it.</string>
+    <string name="feedback_kind_idea">Idea</string>
+    <string name="feedback_kind_bug">Bug</string>
+    <string name="feedback_kind_praise">Praise</string>
+    <string name="feedback_kind_other">Other</string>
+    <string name="feedback_rating">Rating (optional)</string>
+    <!-- Spoken name of a star button; %1$d is 1 to 5 -->
+    <string name="feedback_stars">%1$d of 5 stars</string>
+    <string name="feedback_message">Your message</string>
+    <string name="feedback_too_short">Write at least 10 characters.</string>
+    <string name="feedback_email">Email (optional)</string>
+    <string name="feedback_email_hint">Only to reply to you.</string>
+    <string name="feedback_bad_email">That email address does not look right.</string>
+    <string name="feedback_what_is_sent">Sent to the developer at DevLune by email: your message, the kind, the stars, your email if given, the app\'s version, the Android version and the phone\'s model. Nothing about your PC.</string>
+    <string name="feedback_send">Send</string>
+    <string name="feedback_sending">Sending</string>
+    <string name="feedback_retry">Try again</string>
+    <string name="feedback_sent">Sent. Thank you.</string>
+    <string name="feedback_another">Send another</string>
+    <string name="feedback_close">Close</string>
+    <string name="feedback_busy">Too many sent in a short time. Try again in a few minutes.</string>
+    <string name="feedback_offline">No connection to the internet. Your message is kept.</string>
+    <string name="feedback_rejected">The message could not be accepted. Check it and try again.</string>
+    <string name="feedback_failed">It did not go through. Your message is kept.</string>
+    <!-- Read aloud for a permission prompt. %1$s an agent (Claude Code, Codex, OpenCode), %2$s the tool, %3$s what it asks -->
+    <string name="agent_hold_spoken">%1$s asks to use %2$s: %3$s</string>
+    <!-- %1$s an agent, %2$s the tool -->
+    <string name="agent_hold_title">%1$s asks: %2$s</string>
+    <string name="agent_hold_allowed">Allowed. %1$s carries on.</string>
+    <string name="agent_hold_denied">Denied. %1$s was told no.</string>
+    <!-- On a locked phone instead of what is asked -->
+    <string name="agent_notif_public">%1$s is waiting for an answer</string>
+    <string name="agent_composer_hint">Send a prompt to %1$s</string>
+    <string name="agent_prompt_queued">Queued. %1$s gets it when it finishes this step.</string>
+    <string name="agent_prompt_sent">Sent to %1$s.</string>
+    <string name="agent_prompt_off">Sending prompts to %1$s is off on your PC: SysWatch, Settings, Agents.</string>
+    <string name="codex_watch_only_why">This Codex session has not reached SysWatch\'s hooks yet. Start a new one, or resume it (codex resume), and you can type to it from here.</string>
+    <string name="opencode_watch_only">OpenCode can only be watched from here</string>
+    <string name="opencode_watch_only_why">Typing to OpenCode from the phone is not there yet. Its permission prompts can be answered here.</string>
+    <string name="agents_about">The coding agents on your PC. This only watches: it never calls a model and costs no tokens.</string>
+    <!-- Page title; %1$s is Claude Code, Codex or OpenCode -->
+    <string name="agent_about_title">About %1$s</string>
+    <string name="agent_about_lede">%1$s on your PC, on this phone: every session, its conversation and its usage. This only watches: it never calls a model and costs no tokens.</string>
+    <string name="agent_about_ready">Set up. This phone answers the permission prompts of %1$s.</string>
+    <string name="agent_about_usage">Usage of %1$s</string>
+    <!-- OpenCode's cost estimate, a number in the provider's currency -->
+    <string name="agent_about_cost">Cost, as OpenCode estimates it</string>
+    <string name="agent_about_limits">Limits</string>
+    <string name="agent_about_no_usage">The PC has sent no usage for it yet.</string>
+    <string name="agent_not_affiliated">Codex is a trademark of OpenAI. OpenCode is a project of its authors. SysWatch is not affiliated with either.</string>
+    <!-- Spoken name of the Agents tab's info button -->
+    <string name="agents_info">About the agents</string>
+    <!-- %1$s is a time, maybe with a day: 21:40 or Thu 21:40 -->
+    <string name="limit_forecast">At this pace: out at %1$s</string>
+    <string name="pair_error_not_running_title">SysWatch is not running on the PC</string>
+    <string name="pair_error_not_running_fix">The PC answered, but nothing listens for SysWatch. Start SysWatch on the PC, then try again.</string>
+    <string name="pair_error_starting_title">SysWatch on the PC is still starting</string>
+    <string name="pair_error_starting_fix">Wait a moment, then try again.</string>
+    <string name="pair_error_slow_down_title">Too many wrong codes</string>
+    <string name="pair_error_slow_down_fix">The PC stopped answering this phone for a minute. Wait a minute, then scan the code on the PC again.</string>
+    <string name="charge_tip_title">On the charger for two hours</string>
+    <string name="charge_tip_body">A phone that stays on a charger all day keeps its battery healthier with its own charge limit switched on: Protect battery on Samsung, Adaptive charging on Pixel, or a charge limit of 80 percent on many other phones. SysWatch cannot limit charging itself.</string>
+    <string name="charge_tip_open">Battery settings</string>
+    <string name="charge_tip_ok">Got it</string>
+    <string name="demo_kicker">No PC yet?</string>
+    <string name="demo_entry_body">Look around with a sample PC first. Nothing is paired or saved.</string>
+    <string name="demo_entry">Try without a PC</string>
+    <string name="demo_label">Demo PC</string>
+    <string name="demo_exit">Pair a PC</string>
+    <string name="net_hint_title">Windows Firewall on the PC</string>
+    <string name="net_hint_private">It drops SysWatch because the network is Public. On the PC: SysWatch, Pairing, Connection check, Open network settings, and make the network Private.</string>
+    <string name="net_hint_allow">It does not let SysWatch in yet. On the PC: SysWatch, Pairing, Connection check, Allow on private networks.</string>
+    <string name="net_hint_blocked">A firewall setting blocks SysWatch. Change it in Windows Defender Firewall on the PC, or connect through Tailscale.</string>
+    <string name="face_frames">Frames</string>
+    <string name="fps_kicker">Game</string>
+    <string name="fps_unit">fps</string>
+    <string name="fps_frame_ms">%1$s ms a frame</string>
+    <string name="fps_low">1%% low %1$s</string>
+    <string name="fps_spoken">%1$s, %2$s frames a second</string>
+    <string name="gallery_needs_game">Needs a game in front</string>
+    <string name="gallery_spoken_needs_game">%1$s, needs a game in front on this PC</string>
+    <string name="pcs_switch">Switch PC</string>
+    <string name="pcs_title">Your PCs</string>
+    <string name="pcs_add">Add a PC</string>
+    <string name="pcs_note">Each PC keeps its own pairing. The phone shows one at a time: tap another to switch to it.</string>
+    <string name="pcs_way_cloud">Cloud</string>
+    <string name="pcs_way_tailscale">Tailscale</string>
+    <string name="pcs_way_wifi">Wi-Fi</string>
+    <string name="pcs_on_screen">On screen · %1$s</string>
+    <string name="pcs_unpair_next">This phone stops showing this PC and moves to %1$s, which stays paired. Your alert rules and settings are kept.</string>
+    <!-- A standby face: one large round gauge with a glowing arc. -->
+    <string name="face_gauge">Gauge</string>
+    <!-- A standby face in the Art collection: one large glowing ring. Kept apart from the Gauges face called Orbit. -->
+    <string name="face_art_orbit">Orbit Arc</string>
+    <!-- A standby face: an audio equaliser of bars. -->
+    <string name="face_spectrum">Spectrum</string>
+    <!-- A standby face: flowing ribbons of colour, as a painting. -->
+    <string name="face_canvas">Canvas</string>
+    <!-- A standby face: a chip with glowing circuit traces. -->
+    <string name="face_circuit">Circuit</string>
+    <!-- A standby face in the Art collection: hours stacked over minutes in huge type. Kept apart from the Gauges face called Minimal. -->
+    <string name="face_art_minimal">Minimal Stack</string>
+    <!-- A standby face: a retro clock with flipping number cards. -->
+    <string name="face_retro_flip">Retro Flip</string>
+    <!-- A standby face in the Art collection: a clock with glowing hands. Kept apart from the Clocks face called Analog. -->
+    <string name="face_art_analog">Analog Glow</string>
+    <!-- A standby face: frosted glass cards. -->
+    <string name="face_glass">Glass</string>
+    <!-- A standby face: a ring of neon light. -->
+    <string name="face_neon_ring">Neon Ring</string>
+    <!-- A standby face: the weather, the time and the PC readings together. -->
+    <string name="face_weather_mix">Weather Mix</string>
+    <!-- A standby face: what the PC is playing, with buttons, beside its readings. -->
+    <string name="face_media">Media</string>
+    <!-- A standby face: the readings as lines in a command console. -->
+    <string name="face_terminal">Terminal</string>
+    <!-- A standby face: falling green characters, as in the film. -->
+    <string name="face_matrix">Matrix</string>
+    <!-- A standby face: a sound wave. -->
+    <string name="face_waveform">Waveform</string>
+    <!-- A standby face: a car's instrument cluster of dials. -->
+    <string name="face_dashboard">Dashboard</string>
+    <!-- A standby face: a VHS video tape playing. VHS is a name, keep it. -->
+    <string name="face_vhs">VHS</string>
+    <!-- A standby face: a planet seen from space. -->
+    <string name="face_space">Space</string>
+    <!-- Sample sessions the Claude faces show in the Faces tab until a PC is paired -->
+    <string name="face_sample_session_1">Polish the faces picker</string>
+    <string name="face_sample_session_2">Write the release notes</string>
+    <string name="face_sample_session_3">Fix the login redirect</string>
     <!-- Shared: shown whenever a web link could not be opened in the browser. %1$s is the system error, in English -->
     <string name="desktop_common_open_link_failed">Couldn\'t open link: %1$s</string>
     <!-- Shared: a setting could not be written to disk. %1$s is the system error, in English -->
@@ -1461,6 +2617,8 @@
     <!-- Under a round gauge: how busy the chip is -->
     <string name="desktop_tile_utilization">Utilization</string>
     <string name="desktop_tile_temperature">Temperature</string>
+    <string name="desktop_cpu_temp_needs_hwinfo">Needs HWiNFO</string>
+    <string name="desktop_cpu_temp_hint">Windows gives no CPU temperature. Install HWiNFO and turn on Shared Memory Support in its settings, and SysWatch reads it while HWiNFO runs. The free HWiNFO switches shared memory off after 12 hours; turn it on again, or use HWiNFO Pro.</string>
     <string name="desktop_tile_used">Used</string>
     <string name="desktop_tile_total">Total</string>
     <string name="desktop_tile_power">Power</string>
@@ -1662,7 +2820,7 @@
     <string name="desktop_settings_group_phone">Phone access</string>
     <string name="desktop_settings_group_readings">Readings</string>
     <string name="desktop_settings_group_advanced">Advanced</string>
-    <string name="desktop_settings_group_about">About</string>
+    <string name="desktop_settings_group_about">About and feedback</string>
     <!-- The line under the title of each page -->
     <string name="desktop_settings_group_general_lead">Language, starting with Windows, and how the window behaves.</string>
     <string name="desktop_settings_group_connection_lead">How your phone reaches this PC, and how often it hears from it.</string>
@@ -1782,8 +2940,8 @@
     <string name="desktop_settings_quit_failed">Quit failed: %1$s</string>
     <!-- Settings, About card. %1$s is the studio name, DevLune Studio -->
     <string name="desktop_about_tagline">A product of %1$s: boutique software, built right. Hyderabad, IN · Est. 2025.</string>
-    <string name="desktop_about_sponsor">Sponsor</string>
-    <string name="desktop_about_sponsor_body">Back the studio on GitHub.</string>
+    <string name="desktop_about_sponsor">Support SysWatch</string>
+    <string name="desktop_about_sponsor_body">Sponsor the work on GitHub.</string>
     <string name="desktop_about_star">Star on GitHub</string>
     <string name="desktop_about_star_body">Follow new releases.</string>
     <string name="desktop_about_setup_guide">Setup guide</string>
@@ -2363,4 +3521,83 @@
     <string name="desktop_sky_rain">Rain</string>
     <string name="desktop_sky_snow">Snow</string>
     <string name="desktop_sky_storm">Thunderstorm</string>
+    <!-- Codex and OpenCode in Settings, Phone access (spec section 11). %1$s is the agent's name. -->
+    <string name="desktop_agent_found">%1$s is on this PC.</string>
+    <string name="desktop_agent_missing">%1$s was not found on this PC.</string>
+    <string name="desktop_agent_watch">Show %1$s sessions on the phone</string>
+    <string name="desktop_agent_watch_hint">Sessions, conversations and token use, over Wi-Fi and Tailscale only.</string>
+    <string name="desktop_agent_control">Answer %1$s prompts from the phone</string>
+    <string name="desktop_agent_control_codex">Puts SysWatch\'s hooks in Codex. Codex runs them only after you trust them once, in Codex.</string>
+    <string name="desktop_agent_control_opencode">Puts a small SysWatch plugin in OpenCode. It answers allow once or reject, and never saves a rule.</string>
+    <string name="desktop_agent_prompt">Send prompts to Codex from the phone</string>
+    <string name="desktop_agent_prompt_hint">A prompt waits until the session finishes its turn, then Codex carries on with it. Nothing is typed on this PC.</string>
+    <string name="desktop_agent_codex_off">SysWatch\'s hooks are not in Codex.</string>
+    <string name="desktop_agent_codex_trust">One step left, in Codex: type /hooks (in the app: Review hooks) and trust the three SysWatch hooks. Until then Codex skips them. Codex asks again whenever SysWatch changes them.</string>
+    <string name="desktop_agent_codex_on">Codex runs SysWatch\'s hooks.</string>
+    <string name="desktop_agent_codex_moves">Removing them moves these hooks of yours, and Codex will ask you to trust them again: %1$s</string>
+    <string name="desktop_agent_opencode_off">SysWatch\'s plugin is not in OpenCode.</string>
+    <string name="desktop_agent_opencode_on">SysWatch\'s plugin is in OpenCode. OpenCode notices a change when its background service restarts: run opencode service restart, or restart the PC.</string>
+    <string name="desktop_agent_unreadable">%1$s changed its files: sessions are shown from its hooks only.</string>
+    <string name="desktop_agent_install">Install</string>
+    <string name="desktop_agents_not_affiliated">Codex is a trademark of OpenAI. OpenCode is a project of its authors. SysWatch is not affiliated with either.</string>
+    <string name="desktop_agent_not_found">That agent was not found on this PC.</string>
+    <string name="desktop_agent_hooks_failed">The agent\'s files could not be changed: %1$s</string>
+    <!-- Settings, Agents: one card per agent (owner, 6 Dec). -->
+    <string name="desktop_settings_group_agents">Agents</string>
+    <string name="desktop_settings_group_agents_lead">Claude Code, Codex and OpenCode on this PC: what your phone may see of them and answer for them. Wi-Fi and Tailscale only, never through the cloud.</string>
+    <string name="desktop_settings_agents_none">None shown</string>
+    <string name="desktop_agent_badge_installed">Installed v%1$s</string>
+    <string name="desktop_agent_badge_setup">Needs setup</string>
+    <string name="desktop_agent_badge_outdated">Needs updating</string>
+    <string name="desktop_agent_badge_missing">Not on this PC</string>
+    <string name="desktop_agent_outdated">What SysWatch put in %1$s names an older copy of SysWatch. Remove it and Install again.</string>
+    <string name="desktop_agent_check">Look for %1$s again</string>
+    <!-- Settings, About and feedback: the feedback form -->
+    <string name="desktop_feedback_title">Send feedback</string>
+    <string name="desktop_feedback_lead">Tell us what to fix or what to build next. Sidharth reads every message.</string>
+    <string name="desktop_feedback_kind">Kind of feedback</string>
+    <string name="desktop_feedback_kind_idea">Idea</string>
+    <string name="desktop_feedback_kind_bug">Bug</string>
+    <string name="desktop_feedback_kind_praise">Praise</string>
+    <string name="desktop_feedback_kind_other">Other</string>
+    <string name="desktop_feedback_rating">Rating (optional)</string>
+    <string name="desktop_feedback_stars">%1$s of 5</string>
+    <string name="desktop_feedback_message">Message</string>
+    <string name="desktop_feedback_message_hint">At least 10 characters.</string>
+    <string name="desktop_feedback_email">Your email, for a reply (optional)</string>
+    <string name="desktop_feedback_privacy">This goes to DevLune, the studio behind SysWatch: your message, the kind, the rating, your email if you give one, the SysWatch version and the Windows version. Nothing else from this PC.</string>
+    <string name="desktop_feedback_send">Send</string>
+    <string name="desktop_feedback_sending">Sending</string>
+    <string name="desktop_feedback_sent">Thank you. Your message reached DevLune.</string>
+    <string name="desktop_feedback_another">Send another</string>
+    <string name="desktop_feedback_failed">It did not send. Check the internet connection and try again; your text is kept.</string>
+    <string name="desktop_feedback_busy">Too many messages for now. Try again in a few minutes; your text is kept.</string>
+    <string name="desktop_feedback_retry">Try again</string>
+    <string name="desktop_check_title">Connection check</string>
+    <string name="desktop_check_again">Check again</string>
+    <string name="desktop_check_checking">Checking</string>
+    <string name="desktop_check_failed">The check could not run: %1$s</string>
+    <string name="desktop_check_listening">SysWatch is listening on port %1$s.</string>
+    <string name="desktop_check_not_listening">SysWatch is not listening, so no phone can connect. Restart SysWatch.</string>
+    <string name="desktop_check_network">%1$s, %2$s network</string>
+    <string name="desktop_check_private">private</string>
+    <string name="desktop_check_public">public</string>
+    <string name="desktop_check_domain">work domain</string>
+    <string name="desktop_check_fw_allowed">Windows Firewall lets phones reach SysWatch on this network.</string>
+    <string name="desktop_check_fw_not_allowed">Windows Firewall has no rule for SysWatch on this network, so phones cannot connect.</string>
+    <string name="desktop_check_fw_blocked">Windows Firewall blocks SysWatch on this network.</string>
+    <string name="desktop_check_fw_blocks_all">Windows Firewall blocks every incoming connection on this network, SysWatch included. Turn that off in Windows Security to connect over Wi-Fi.</string>
+    <string name="desktop_check_fw_off">Windows Firewall is off on this network.</string>
+    <string name="desktop_check_fw_unknown">SysWatch could not read Windows Firewall.</string>
+    <string name="desktop_check_public_fix">Windows treats this network as public and keeps phones out. If it is your home or office network, set it to Private in Windows Settings, then check again.</string>
+    <string name="desktop_check_open_settings">Open network settings</string>
+    <string name="desktop_check_allow">Allow on private networks</string>
+    <string name="desktop_check_allow_note">Windows asks for permission once, for its own Network Command Shell (netsh), which adds one rule for SysWatch, for private networks only.</string>
+    <string name="desktop_check_blocked_note">A rule in Windows Defender Firewall blocks SysWatch here. Open Windows Defender Firewall, Advanced settings, Inbound Rules, and turn off the Block rule for SysWatch.</string>
+    <string name="desktop_check_allowed_toast">SysWatch is allowed on private networks.</string>
+    <string name="desktop_check_declined_toast">Nothing changed: the Windows prompt was declined.</string>
+    <string name="desktop_check_allow_failed">Could not change Windows Firewall: %1$s</string>
+    <string name="desktop_check_no_network">This PC is not connected to a network.</string>
+    <string name="desktop_check_ts_connected">Tailscale is connected: a phone away from home can use it.</string>
+    <string name="desktop_check_ts_installed">Tailscale is installed but not connected. Sign in to Tailscale to reach this PC away from home.</string>
 </resources>
