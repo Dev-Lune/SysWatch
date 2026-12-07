@@ -7,6 +7,24 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
+## [0.6.1] · Unreleased
+
+Desktop 0.6.1, with an Android update for the mixer.
+
+### Changed
+
+**Both apps**
+- The mixer on the phone now says which control is which. The PC's own volume sits at the top under the name of the device it plays on, such as Speakers or Headphones, and moves all sound. The apps follow under their own heading.
+- Windows' own sounds (alerts, notifications and clicks) have their own row at the end of the mixer, with a bell, so it no longer reads as a second volume. It only changes those sounds, so you hear the difference at the next alert, not in the music.
+
+### Fixed
+
+**Android**
+- An app that stopped playing while you moved its slider now says so, instead of asking for a newer SysWatch.
+- A slider in the mixer stays where you let go of it while the PC catches up, instead of jumping back for a moment.
+
+---
+
 ## [0.6.0] · Unreleased
 
 Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separately; the agents, the clipboard, shortcuts, the mixer and the process tree need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
