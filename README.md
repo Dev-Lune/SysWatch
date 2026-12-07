@@ -28,16 +28,16 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./images/r150-01-overview.png" alt="Overview with live CPU, GPU, memory and network readings" width="210"><br><sub><b>Live readings</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-02-art.png" alt="Orbit Arc, Space and Neon Ring art faces" width="210"><br><sub><b>24 new art faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-03-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a conversation" width="210"><br><sub><b>Your coding agents</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-01-overview.png" alt="Overview with live CPU, GPU, memory and network readings" width="210"><br><sub><b>Live readings</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-02-art.png" alt="Orbit Arc, Space and Neon Ring art faces" width="210"><br><sub><b>24 new art faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-03-agents.png" alt="Agents tab with Claude Code, Codex and OpenCode sessions and a conversation" width="210"><br><sub><b>Your coding agents</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-04-crafted.png" alt="Overview and Tools in the Crafted look" width="210"><br><sub><b>Crafted look</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./images/r150-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>64 standby faces</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
-    <td align="center" width="25%"><img src="./images/r150-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-05-faces.png" alt="Retro Flip, the faces picker and Circuit" width="210"><br><sub><b>64 standby faces</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-06-weather.png" alt="Weather sheet over Overview and the Weather Mix face" width="210"><br><sub><b>Weather</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-07-pcs.png" alt="Your PCs: a laptop and a desktop paired to one phone" width="210"><br><sub><b>Several PCs</b></sub></td>
+    <td align="center" width="25%"><img src="./images/r151-08-connect.png" alt="The Windows app and the phone, set up in three steps" width="210"><br><sub><b>One scan</b></sub></td>
   </tr>
 </table>
 
