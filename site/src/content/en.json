@@ -30,8 +30,8 @@
     "h2": "Your PC stats on your phone, as they move",
     "lead": "Cards for CPU, GPU, memory, network, storage, battery and uptime, each with its own history graph. SysWatch only shows real readings: if your PC does not report something, it is left out.",
     "items": [
-      { "t": "Live readings", "d": "Crafted cards with a ring, a graph and the details, or the calm Classic look.", "alt": "SysWatch Overview on an Android phone in the Crafted card style: a game at 149 fps, CPU at 61% in a blue ring and GPU at 34% in a violet ring, each with its details" },
-      { "t": "Weather", "d": "Pick a town for the forecast on Overview, its own screen and the weather faces.", "alt": "Weather sheet in SysWatch for Lakeside over the Overview: 10 degrees and clear, overcast from 8 AM, and the next hours" },
+      { "t": "Live readings", "d": "Crafted cards with a ring, a graph and the details, or the calm Classic look.", "alt": "SysWatch Overview on an Android phone in the Crafted card style: CPU at 78% in a blue ring and GPU at 46% in a violet ring, each with its details" },
+      { "t": "Weather", "d": "Pick a town for the forecast on Overview, its own screen and the weather faces.", "alt": "Weather sheet in SysWatch for Lakeside over the Overview: 9 degrees and clear, partly cloudy from 8 AM, and the next hours" },
       { "t": "Tools", "d": "Timers, the volume of each app and the microphone, shortcuts and power.", "alt": "Tools tab in SysWatch in the Crafted look: timer dials for 1, 5, 10 and 25 minutes, then the volume, the microphone and each app on the PC with Spotify, Chrome and Discord" },
       { "t": "Standby faces", "d": "Over forty always-on faces in eight collections, or your own.", "alt": "Faces tab in SysWatch with the Art collection open: live cards for Blocks, Orbit Arc, Weave, Bloom, Spectrum and Horizon" }
     ]
@@ -86,9 +86,9 @@
     "h2": "A second screen for your desk",
     "lead": "Stand the phone next to your keyboard and it becomes a second screen for your PC stats: over forty always-on standby faces in eight collections, Claude, Clocks, Gauges, Graphs, Art, Music, Weather and Mine, in portrait and landscape.",
     "faces": [
-      { "t": "Space", "alt": "Space standby face: the Earth from NASA pictures beside CPU 32%, GPU 50%, memory 59% and storage 62%" },
-      { "t": "Orbit Arc", "alt": "Orbit Arc standby face: CPU at 9% on an orange arc, with GPU, memory and storage listed below" },
-      { "t": "Neon Ring", "alt": "Neon Ring standby face: CPU at 71% in a glowing blue and violet ring, with GPU, memory and storage below" }
+      { "t": "Space", "alt": "Space standby face: the Earth from NASA pictures beside CPU 83%, GPU 47%, memory 71% and storage 62%" },
+      { "t": "Orbit Arc", "alt": "Orbit Arc standby face: CPU at 35% on an orange arc, with GPU, memory and storage listed below" },
+      { "t": "Neon Ring", "alt": "Neon Ring standby face: CPU at 81% in a glowing blue and violet ring, with GPU, memory and storage below" }
     ],
     "points": [
       "24 art faces, among them Space, which draws the Earth from NASA's own pictures, Orbit Arc, Neon Ring, Retro Flip, Circuit and Terminal.",

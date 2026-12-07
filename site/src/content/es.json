@@ -30,8 +30,8 @@
     "h2": "Las estadísticas de tu PC en el móvil, en tiempo real",
     "lead": "Tarjetas para CPU, GPU, memoria, red, almacenamiento, batería y tiempo de actividad, cada una con su gráfica de historial. SysWatch solo muestra lecturas reales: lo que tu PC no informa, no aparece.",
     "items": [
-      { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjetas Crafted: un juego a 149 fps, la CPU al 61 % en un anillo azul y la GPU al 34 % en un anillo violeta, cada una con sus detalles" },
-      { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en las esferas del tiempo.", "alt": "Panel del tiempo de SysWatch para Lakeside sobre el Resumen: 10 grados y despejado, nublado desde las 8 y las próximas horas" },
+      { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjetas Crafted: la CPU al 78 % en un anillo azul y la GPU al 46 % en un anillo violeta, cada una con sus detalles" },
+      { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en las esferas del tiempo.", "alt": "Panel del tiempo de SysWatch para Lakeside sobre el Resumen: 9 grados y despejado, parcialmente nublado desde las 8 y las próximas horas" },
       { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch con el estilo Crafted: diales de temporizador de 1, 5, 10 y 25 minutos, después el volumen, el micrófono y cada app del PC con Spotify, Chrome y Discord" },
       { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch con la colección Arte abierta: tarjetas en vivo de Blocks, Arco orbital, Weave, Bloom, Spectrum y Horizon" }
     ]
@@ -86,9 +86,9 @@
     "h2": "Una segunda pantalla para tu escritorio",
     "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: más de cuarenta esferas de reposo siempre encendidas en ocho colecciones, Claude, Relojes, Diales, Gráficos, Arte, Música, Tiempo y Mías, en vertical y en horizontal.",
     "faces": [
-      { "t": "Espacio", "alt": "Esfera de reposo Espacio: la Tierra a partir de imágenes de la NASA junto a CPU 32 %, GPU 50 %, memoria 59 % y almacenamiento 62 %" },
-      { "t": "Arco orbital", "alt": "Esfera de reposo Arco orbital: la CPU al 9 % sobre un arco naranja, con GPU, memoria y almacenamiento debajo" },
-      { "t": "Anillo neón", "alt": "Esfera de reposo Anillo neón: la CPU al 71 % en un anillo brillante azul y violeta, con GPU, memoria y almacenamiento debajo" }
+      { "t": "Espacio", "alt": "Esfera de reposo Espacio: la Tierra a partir de imágenes de la NASA junto a CPU 83 %, GPU 47 %, memoria 71 % y almacenamiento 62 %" },
+      { "t": "Arco orbital", "alt": "Esfera de reposo Arco orbital: la CPU al 35 % sobre un arco naranja, con GPU, memoria y almacenamiento debajo" },
+      { "t": "Anillo neón", "alt": "Esfera de reposo Anillo neón: la CPU al 81 % en un anillo brillante azul y violeta, con GPU, memoria y almacenamiento debajo" }
     ],
     "points": [
       "24 esferas artísticas, entre ellas Espacio, que dibuja la Tierra a partir de imágenes de la NASA, Arco orbital, Anillo neón, Flip retro, Circuito y Terminal.",
