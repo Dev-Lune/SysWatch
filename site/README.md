@@ -50,6 +50,7 @@ Console and Bing Webmaster Tools.
 | `src/guides/<lang>.json` | Every word in the three guides, one file per language. |
 | `src/check.mjs` | Checks the generated output. |
 | `src/images.py`, `src/fonts.py` | Re-encode screenshots, the Standby Wall cards and icons; subset the fonts. The social cards (`assets/og/og-c-<lang>.jpg`) and the cards come from `play-assets/store-src/render-16.js web` in the app repo. |
+| `src/wall.mjs` | Renders the face wall plate (`c7-wall`) from the app's face captures, the same tiles and tilt as render-16.js; usage in its header. |
 | `src/icons` | Phosphor icons (MIT, phosphoricons.com), inlined into the pages by the generator. |
 
 `src` and this README are not deployed (`.vercelignore`).

@@ -32,7 +32,7 @@ JOBS = {
        for k in ("overview", "weather", "tools", "gallery", "agents", "convo", "alerts", "face-space", "face-orbit", "face-neon")},
     "c7-hero": ("../../../../../SysWatch-Release-Images/web-c/cards/hero.png", (0, 0, 1080, 1350), (480, 960)),
     # The face wall behind the hero and the guide heads: the C wall alone, dimmed and veiled on the page, so a lower
-    # quality holds. Rendered from the same tiles and tilt as render-16.js (.C .wall), 2000x1250.
+    # quality holds. Rendered by src/wall.mjs with the same tiles and tilt as render-16.js (.C .wall), 2000x1250.
     "c7-wall": ("../../../../../SysWatch-Release-Images/web-c/cards/wall.png", (0, 0, 2000, 1250), (1000, 2000), 42, 70),
 }
 

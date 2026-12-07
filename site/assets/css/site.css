@@ -197,6 +197,13 @@ h1 em{font-style:normal}
 .faces .phone{width:100%;border-radius:22px;padding:4px}
 .faces .phone img{border-radius:18px}
 .faces .card{width:100%;border-radius:16px}
+/* On a phone: a row to flip through, each face large */
+@media (max-width:699px){
+  .faces{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(70vw,280px);gap:14px;align-items:start;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px 40px;padding:0 20px 12px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+  .faces figure{scroll-snap-align:start}
+  .faces figure:nth-child(n) :is(.card,.phone){filter:none}
+  .faces figure:nth-child(2){transform:none}
+}
 .playing{display:grid;gap:44px}
 @media (min-width:1000px){.playing{grid-template-columns:1fr 1.05fr;align-items:center;gap:64px}.playing .faces{margin:0}}
 .playing .sec-head{margin-bottom:28px}

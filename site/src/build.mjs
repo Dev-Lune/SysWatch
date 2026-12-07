@@ -410,7 +410,8 @@ const tiles = (cells, icons, cls = "tiles") => `<div class="${cls}">\n${cells.ma
 const shot = (name, alt, sizes, cls = "") => name.startsWith("c7-")
   ? `<div class="card${cls}">${picture(name, [360, 720], 360, 480, alt, sizes)}</div>`
   : `<div class="phone${cls}">${picture(name, [360, 720], 360, 760, alt, sizes)}</div>`;
-const phoneFaces = (faces, names, keep) => `<div class="faces">\n${faces.map((f, i) => `<figure>${shot(names[i], f.alt, "(min-width: 1000px) 220px, 30vw")}<figcaption${keep ? ' translate="no"' : ""}>${f.t}</figcaption></figure>`).join("\n")}\n</div>`;
+// On a phone the faces are a row to flip through (like .row4), so each one shows large: a labelled, focusable region.
+const phoneFaces = (faces, names, keep, label) => `<div class="faces" role="region" aria-labelledby="${label}" tabindex="0">\n${faces.map((f, i) => `<figure>${shot(names[i], f.alt, "(min-width: 1000px) 340px, (min-width: 700px) 30vw, 70vw")}<figcaption${keep ? ' translate="no"' : ""}>${f.t}</figcaption></figure>`).join("\n")}\n</div>`;
 
 // ---- Home page ------------------------------------------------------------------------
 
@@ -506,7 +507,7 @@ ${tiles(t.look.cells, ["palette", "moon", "squares-four", "list-numbers"])}
 <section class="sec sec-blue" id="standby" aria-labelledby="standby-h">
 <div class="wrap">
 ${secHead("standby", t.standby)}
-${phoneFaces(t.standby.faces, ["c7-face-space", "c7-face-orbit", "c7-face-neon"], true)}
+${phoneFaces(t.standby.faces, ["c7-face-space", "c7-face-orbit", "c7-face-neon"], true, "standby-h")}
 ${ticks(t.standby.points)}
 </div>
 </section>
@@ -519,7 +520,7 @@ ${secHead("playing", t.playing)}
 ${ticks(t.playing.points)}
 <p class="only">${t.playing.only}</p>
 </div>
-${phoneFaces(t.playing.faces, ["face-poster", "v15-face-vinyl", "face-glossy"], false)}
+${phoneFaces(t.playing.faces, ["face-poster", "v15-face-vinyl", "face-glossy"], false, "playing-h")}
 </div>
 </div>
 </section>
