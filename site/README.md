@@ -133,7 +133,7 @@ on ink 9.4:1. Check a new colour against its background before using it.
 ## Replace a screenshot
 
 ```sh
-python src/images.py <folder with the raw 1080x2400 captures> <app icon.png>
+python src/images.py <play-assets/screenshots folder> <app icon.png>
 node src/build.mjs
 ```
 

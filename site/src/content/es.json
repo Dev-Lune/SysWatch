@@ -30,10 +30,10 @@
     "h2": "Las estadísticas de tu PC en el móvil, en tiempo real",
     "lead": "Tarjetas para CPU, GPU, memoria, red, almacenamiento, batería y tiempo de actividad, cada una con su gráfica de historial. SysWatch solo muestra lecturas reales: lo que tu PC no informa, no aparece.",
     "items": [
-      { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjeta Crafted: CPU al 17 % en un anillo azul, GPU al 64 % en un anillo violeta y memoria al 70 %, cada una con sus datos" },
-      { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en tres esferas.", "alt": "Pantalla del tiempo de SysWatch para Lakeside: 10 grados y despejado, el pronóstico por horas como una línea y diez días debajo" },
-      { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch: temporizadores de 1, 5, 10 y 25 minutos y el volumen de cada app del PC con Spotify, Chrome y Discord" },
-      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch: la esfera actual Rings con un botón para iniciar el reposo, chips de colección y las esferas de Claude Workstation y Buddy" }
+      { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjetas Crafted: un juego a 149 fps, la CPU al 61 % en un anillo azul y la GPU al 34 % en un anillo violeta, cada una con sus detalles" },
+      { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en las esferas del tiempo.", "alt": "Panel del tiempo de SysWatch para Lakeside sobre el Resumen: 10 grados y despejado, nublado desde las 8 y las próximas horas" },
+      { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch con el estilo Crafted: diales de temporizador de 1, 5, 10 y 25 minutos, después el volumen, el micrófono y cada app del PC con Spotify, Chrome y Discord" },
+      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch con la colección Arte abierta: tarjetas en vivo de Blocks, Arco orbital, Weave, Bloom, Spectrum y Horizon" }
     ]
   },
   "claude": {
@@ -48,7 +48,7 @@
     ],
     "only": "Desactivado hasta que lo configures en la app del PC, en Ajustes, Agentes. Solo en modo local y con Tailscale: las conversaciones nunca pasan por la nube.",
     "alts": [
-      "Pestaña Agentes de SysWatch en tema oscuro: chips de filtro para Claude Code, Codex y OpenCode, una sesión de Codex esperando respuesta y una sesión de Claude Code trabajando con tres subagentes",
+      "Pestaña Agentes de SysWatch en tema oscuro: filtros para Claude Code, Codex y OpenCode, y una sesión de Claude Code trabajando con tres subagentes y sus tareas en segundo plano",
       "Una conversación de Claude Code en SysWatch: pasos y resultados con colores de consola, un bloque de código y un campo para la siguiente instrucción"
     ]
   },
@@ -86,13 +86,13 @@
     "h2": "Una segunda pantalla para tu escritorio",
     "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: más de cuarenta esferas de reposo siempre encendidas en ocho colecciones, Claude, Relojes, Diales, Gráficos, Arte, Música, Tiempo y Mías, en vertical y en horizontal.",
     "faces": [
-      { "t": "Ink", "alt": "Esfera de reposo Ink: la carga de la CPU como un gran 42 % con serifa, con GPU, memoria, red y almacenamiento debajo" },
-      { "t": "Bauhaus", "alt": "Esfera de reposo Bauhaus: un disco rojo dentro de un anillo azul, CPU al 63 % y barras para GPU, memoria y almacenamiento" },
-      { "t": "Sky", "alt": "Esfera del tiempo Sky: Lakeside a 10 grados y despejado bajo un cielo dibujado, con la hora y las próximas horas" }
+      { "t": "Espacio", "alt": "Esfera de reposo Espacio: la Tierra a partir de imágenes de la NASA junto a CPU 32 %, GPU 50 %, memoria 59 % y almacenamiento 62 %" },
+      { "t": "Arco orbital", "alt": "Esfera de reposo Arco orbital: la CPU al 9 % sobre un arco naranja, con GPU, memoria y almacenamiento debajo" },
+      { "t": "Anillo neón", "alt": "Esfera de reposo Anillo neón: la CPU al 71 % en un anillo brillante azul y violeta, con GPU, memoria y almacenamiento debajo" }
     ],
     "points": [
-      "8 esferas artísticas: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type y Pixel. Ink compone tus lecturas como una página impresa y Bauhaus convierte CPU, GPU y memoria en formas.",
-      "21 relojes, diales y gráficos, tres esferas del tiempo y cuatro esferas de Claude, para elegir en la pestaña Esferas, que muestra cada una con tus propias lecturas. Con los favoritos encuentras las tuyas enseguida.",
+      "24 esferas artísticas, entre ellas Espacio, que dibuja la Tierra a partir de imágenes de la NASA, Arco orbital, Anillo neón, Flip retro, Circuito y Terminal.",
+      "22 relojes, diales y gráficos, seis esferas de música, siete esferas del tiempo y cuatro esferas de Claude, para elegir en la pestaña Esferas, que muestra cada una como una tarjeta en vivo con tus propias lecturas. Con los favoritos encuentras las tuyas enseguida.",
       "Crea tu propia esfera sobre una cuadrícula: la hora, la fecha, cualquier lectura como número, anillo, barra o gráfico, el tiempo, lo que suena, el temporizador, texto e imágenes.",
       "Protección contra quemado de pantalla. Las esferas pueden atenuarse en reposo o seguir brillantes, con marco o a pantalla completa.",
       "Cuatro widgets para la pantalla de inicio: anillos, barras, cifras y trazo. Cada uno es un widget aparte, así que puedes poner varios."

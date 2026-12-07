@@ -30,10 +30,10 @@
     "h2": "Die Werte deines PCs auf dem Handy, in Echtzeit",
     "lead": "Karten für CPU, GPU, Arbeitsspeicher, Netzwerk, Speicherplatz, Akku und Betriebszeit, jede mit eigenem Verlaufsdiagramm. SysWatch zeigt nur echte Werte: Was dein PC nicht meldet, wird weggelassen.",
     "items": [
-      { "t": "Live-Werte", "d": "Kunstvolle Karten mit Ring, Graph und Details, oder der ruhige Classic-Look.", "alt": "SysWatch-Übersicht auf einem Android-Handy im Kartenstil Crafted: CPU bei 17 % in einem blauen Ring, GPU bei 64 % in einem violetten Ring und Arbeitsspeicher bei 70 %, jeweils mit Details" },
-      { "t": "Wetter", "d": "Wähle einen Ort für die Vorhersage in der Übersicht, auf einem eigenen Bildschirm und auf drei Zifferblättern.", "alt": "Wetterbildschirm in SysWatch für Lakeside: 10 Grad und klar, die stündliche Vorhersage als Linie und darunter zehn Tage" },
-      { "t": "Tools", "d": "Timer, die Lautstärke jeder App und das Mikrofon, Verknüpfungen und Ein/Aus.", "alt": "Tools-Tab in SysWatch: Timer mit 1, 5, 10 und 25 Minuten, darunter die Lautstärke jeder App auf dem PC mit Spotify, Chrome und Discord" },
-      { "t": "Standby-Zifferblätter", "d": "Über 40 Always-on-Zifferblätter in acht Sammlungen, oder dein eigenes.", "alt": "Zifferblätter-Tab in SysWatch: das aktuelle Zifferblatt Rings mit der Schaltfläche Standby starten, Sammlungs-Chips und die Claude-Zifferblätter Workstation und Buddy" }
+      { "t": "Live-Werte", "d": "Kunstvolle Karten mit Ring, Graph und Details, oder der ruhige Classic-Look.", "alt": "SysWatch-Übersicht auf einem Android-Handy im Kartenstil Crafted: ein Spiel mit 149 fps, CPU bei 61 % in einem blauen Ring und GPU bei 34 % in einem violetten Ring, jeweils mit Details" },
+      { "t": "Wetter", "d": "Wähle einen Ort für die Vorhersage in der Übersicht, auf einem eigenen Bildschirm und auf den Wetter-Zifferblättern.", "alt": "Wetterfenster in SysWatch für Lakeside über der Übersicht: 10 Grad und klar, ab 8 Uhr bedeckt, und die nächsten Stunden" },
+      { "t": "Tools", "d": "Timer, die Lautstärke jeder App und das Mikrofon, Verknüpfungen und Ein/Aus.", "alt": "Tab Werkzeuge in SysWatch im Stil Crafted: Timer-Scheiben für 1, 5, 10 und 25 Minuten, darunter Lautstärke, Mikrofon und jede App auf dem PC mit Spotify, Chrome und Discord" },
+      { "t": "Standby-Zifferblätter", "d": "Über 40 Always-on-Zifferblätter in acht Sammlungen, oder dein eigenes.", "alt": "Tab Designs in SysWatch mit der Sammlung Kunst: Live-Karten für Blocks, Orbit-Bogen, Weave, Bloom, Spectrum und Horizon" }
     ]
   },
   "claude": {
@@ -48,7 +48,7 @@
     ],
     "only": "Aus, bis du es in der PC-App unter Einstellungen, Agenten einrichtest. Nur im lokalen Modus und mit Tailscale: Gespräche laufen nie über die Cloud.",
     "alts": [
-      "Agenten-Tab in SysWatch im dunklen Design: Filter-Chips für Claude Code, Codex und OpenCode, eine Codex-Sitzung, die auf eine Antwort wartet, und eine Claude-Code-Sitzung, die mit drei Subagents arbeitet",
+      "Tab Agenten in SysWatch im dunklen Design: Filter für Claude Code, Codex und OpenCode und eine Claude-Code-Sitzung, die mit drei Subagenten und ihren Hintergrundaufgaben arbeitet",
       "Ein Claude-Code-Gespräch in SysWatch: Schritte und Ergebnisse in Konsolenfarben, ein Codeblock und ein Feld für den nächsten Prompt"
     ]
   },
@@ -86,13 +86,13 @@
     "h2": "Ein zweiter Bildschirm für den Schreibtisch",
     "lead": "Stell das Handy neben die Tastatur und es wird zum Zweitbildschirm für deine PC-Werte: über vierzig Standby-Zifferblätter für das Always-on-Display in acht Sammlungen, Claude, Uhren, Anzeigen, Graphen, Kunst, Musik, Wetter und Meine, im Hoch- und Querformat.",
     "faces": [
-      { "t": "Ink", "alt": "Standby-Zifferblatt Ink: CPU-Last als große Serifenzahl 42 %, darunter GPU, Arbeitsspeicher, Netzwerk und Speicher" },
-      { "t": "Bauhaus", "alt": "Standby-Zifferblatt Bauhaus: eine rote Scheibe in einem blauen Ring, CPU bei 63 % und Balken für GPU, Arbeitsspeicher und Speicher" },
-      { "t": "Sky", "alt": "Wetter-Zifferblatt Sky: Lakeside bei 10 Grad und klar unter einem gezeichneten Himmel, mit Uhrzeit und den nächsten Stunden" }
+      { "t": "Weltraum", "alt": "Standby-Zifferblatt Weltraum: die Erde aus NASA-Bildern neben CPU 32 %, GPU 50 %, Arbeitsspeicher 59 % und Speicher 62 %" },
+      { "t": "Orbit-Bogen", "alt": "Standby-Zifferblatt Orbit-Bogen: CPU bei 9 % auf einem orangen Bogen, darunter GPU, Arbeitsspeicher und Speicher" },
+      { "t": "Neonring", "alt": "Standby-Zifferblatt Neonring: CPU bei 71 % in einem leuchtend blau-violetten Ring, darunter GPU, Arbeitsspeicher und Speicher" }
     ],
     "points": [
-      "8 Kunst-Zifferblätter: Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type und Pixel. Ink setzt deine Werte wie eine gedruckte Seite, Bauhaus macht aus CPU, GPU und Arbeitsspeicher Formen.",
-      "21 Uhren, Anzeigen und Graphen, drei Wetter- und vier Claude-Zifferblätter, ausgewählt im Tab Designs, der jedes Zifferblatt mit deinen eigenen Werten zeigt. Mit Favoriten findest du deine schnell wieder.",
+      "24 Kunst-Zifferblätter, darunter Weltraum, das die Erde aus NASA-Bildern zeichnet, Orbit-Bogen, Neonring, Retro-Klappuhr, Schaltkreis und Terminal.",
+      "22 Uhren, Anzeigen und Graphen, sechs Musik-, sieben Wetter- und vier Claude-Zifferblätter, ausgewählt im Tab Designs, der jedes als Live-Karte mit deinen eigenen Werten zeigt. Mit Favoriten findest du deine schnell wieder.",
       "Bau dir dein eigenes Zifferblatt auf einem Raster: Uhr, Datum, jeder Wert als Zahl, Ring, Balken oder Graph, das Wetter, „Läuft gerade“, der Timer, Text und Bilder.",
       "Einbrennschutz. Die Zifferblätter können sich im Leerlauf abdunkeln oder hell bleiben, gerahmt oder bildschirmfüllend.",
       "Vier Widgets für den Startbildschirm: Ringe, Balken, Ziffern und Kurve. Jedes ist ein eigenes Widget, so passen mehrere auf den Startbildschirm."

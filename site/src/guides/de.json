@@ -119,7 +119,7 @@
         { "h3": "2. Vor einen Apostroph gehört ein Backslash" },
         { "p": "<code>l\\'application</code>, nicht <code>l'application</code>. Schreib <code>&amp;amp;</code> für &amp; und <code>&amp;lt;</code> für &lt;." },
         { "h3": "3. Namen und Einheiten nicht übersetzen" },
-        { "p": "SysWatch, DevLune, CPU, GPU, RAM, Wi-Fi, Tailscale, Google Play, Windows, Android und Einheiten wie MB, GB, GHz, °C bleiben, wie sie sind. Auch die Kunst-Zifferblätter (Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type, Pixel) behalten ihre Namen." },
+        { "p": "SysWatch, DevLune, CPU, GPU, RAM, Wi-Fi, Tailscale, Google Play, Windows, Android und Einheiten wie MB, GB, GHz, °C bleiben, wie sie sind." },
         { "h3": "4. Pluralformen folgen deiner Sprache" },
         { "p": "Englisch hat zwei Formen, <code>one</code> und <code>other</code>. Hat deine Sprache mehr (Russisch, Polnisch, Arabisch…), füge die Formen hinzu, die sie braucht:" },
         { "code": "<plurals name=\"settings_import_done\">\n    <item quantity=\"one\">Импортировано %1$d правило.</item>\n    <item quantity=\"few\">Импортировано %1$d правила.</item>\n    <item quantity=\"many\">Импортировано %1$d правил.</item>\n    <item quantity=\"other\">Импортировано %1$d правила.</item>\n</plurals>" },

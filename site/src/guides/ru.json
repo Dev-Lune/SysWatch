@@ -119,7 +119,7 @@
         { "h3": "2. Ставьте обратную косую черту перед апострофом" },
         { "p": "<code>l\\'application</code>, а не <code>l'application</code>. Пишите <code>&amp;amp;</code> вместо &amp; и <code>&amp;lt;</code> вместо &lt;." },
         { "h3": "3. Не переводите названия и единицы" },
-        { "p": "SysWatch, DevLune, CPU, GPU, RAM, Wi-Fi, Tailscale, Google Play, Windows, Android и единицы вроде MB, GB, GHz, °C остаются как есть. Художественные циферблаты (Horizon, Blocks, Bauhaus, Ink, Weave, Bloom, Type, Pixel) тоже сохраняют свои названия." },
+        { "p": "SysWatch, DevLune, CPU, GPU, RAM, Wi-Fi, Tailscale, Google Play, Windows, Android и единицы вроде MB, GB, GHz, °C остаются как есть." },
         { "h3": "4. Множественное число по правилам вашего языка" },
         { "p": "В английском две формы, <code>one</code> и <code>other</code>. Если в вашем языке их больше (русский, польский, арабский…), добавьте нужные:" },
         { "code": "<plurals name=\"settings_import_done\">\n    <item quantity=\"one\">Импортировано %1$d правило.</item>\n    <item quantity=\"few\">Импортировано %1$d правила.</item>\n    <item quantity=\"many\">Импортировано %1$d правил.</item>\n    <item quantity=\"other\">Импортировано %1$d правила.</item>\n</plurals>" },

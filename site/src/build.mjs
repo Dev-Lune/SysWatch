@@ -494,7 +494,7 @@ ${tiles(t.look.cells, ["palette", "moon", "squares-four", "list-numbers"])}
 <section class="sec sec-blue" id="standby" aria-labelledby="standby-h">
 <div class="wrap">
 ${secHead("standby", t.standby)}
-${phoneFaces(t.standby.faces, ["v15-face-ink", "v15-face-bauhaus", "v15-face-sky"], true)}
+${phoneFaces(t.standby.faces, ["v15-face-space", "v15-face-orbit", "v15-face-neon"], true)}
 ${ticks(t.standby.points)}
 </div>
 </section>
@@ -604,7 +604,7 @@ function block(b, t) {
   if (b.actions) return downloadButtons(t);
   if (b.shots) {
     // App screenshots already on the home page, with the alt text written for them there.
-    const alt = { "v15-overview": t.see.items[0].alt, "v15-weather": t.see.items[1].alt, "v15-tools": t.see.items[2].alt, "v15-gallery": t.see.items[3].alt, "v15-face-ink": t.standby.faces[0].alt, "v15-face-bauhaus": t.standby.faces[1].alt, "v15-face-sky": t.standby.faces[2].alt, "v15-agents": t.claude.alts[0], "v15-convo": t.claude.alts[1], alerts: t.alerts.alt };
+    const alt = { "v15-overview": t.see.items[0].alt, "v15-weather": t.see.items[1].alt, "v15-tools": t.see.items[2].alt, "v15-gallery": t.see.items[3].alt, "v15-face-space": t.standby.faces[0].alt, "v15-face-orbit": t.standby.faces[1].alt, "v15-face-neon": t.standby.faces[2].alt, "v15-agents": t.claude.alts[0], "v15-convo": t.claude.alts[1], alerts: t.alerts.alt };
     return `<div class="gshots">${b.shots.map((n) => `<div class="phone">${picture(n, [360, 720], 360, 760, alt[n], "(min-width: 700px) 190px, 30vw")}</div>`).join("")}</div>`;
   }
   if (b.steps) {
