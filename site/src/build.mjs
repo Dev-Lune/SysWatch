@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 // The one thing to change when a new desktop version ships.
-const RELEASE = { version: "0.6.0", sizeMb: 4.3, date: "2026-12-02" };
+const RELEASE = { version: "0.6.0", sizeMb: 5.3, date: "2026-12-07" };
 
 const ORIGIN = "https://syswatch.devlune.in";
 const LANGS = ["en", "de", "fr", "es", "ru"]; // first one is the default, served at /
