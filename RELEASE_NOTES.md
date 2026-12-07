@@ -1,6 +1,6 @@
 # SysWatch 0.6.0 release notes
 
-**Released:** not yet · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.5.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
+**Released:** 7 Dec 2026 · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.5.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
 
 ## Download
 
