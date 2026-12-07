@@ -10,7 +10,7 @@
   "skip": "Zum Inhalt springen",
   "nav": { "main": "Hauptnavigation", "see": "Funktionen", "connect": "Verbindung", "setup": "Einrichtung", "faq": "Fragen", "language": "Sprache", "download": "Download" },
   "hero": {
-    "kicker": "PC-Monitor für Android",
+    "kicker": "PC-Monitor für Android", "alt": "Die SysWatch-Übersicht auf einem Handy, dahinter das Standby-Zifferblatt Weltraum, vor einer Wand aus Standby-Zifferblättern",
     "h1": "Dein PC, live auf dem <em>Handy</em>.",
     "lead": "Eine kleine Windows-App liest Last und Temperatur von CPU und GPU, Arbeitsspeicher, Netzwerk, Speicherplatz und Akku. Dein Android-Handy zeigt sie live, steht als zweiter Bildschirm auf dem Schreibtisch und meldet sich, wenn etwas heiß läuft. Gekoppelt wird mit einem einzigen Scan eines QR-Codes.",
     "win": "Download für Windows",

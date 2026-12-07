@@ -58,7 +58,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const plain = (s) => String(s).replace(/<[^>]+>/g, "");
 const decode = (s) => s.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 const text = (s) => decode(plain(s));
-const og = (lang) => `/assets/og/og-${existsSync(join(ROOT, "assets", "og", `og-${lang}.jpg`)) ? lang : LANGS[0]}.jpg`;
+const og = (lang) => `/assets/og/og-c-${existsSync(join(ROOT, "assets", "og", `og-c-${lang}.jpg`)) ? lang : LANGS[0]}.jpg`;
 
 // Typographic apostrophes, and non-breaking spaces where a line must not break:
 // before a unit, and around French punctuation. Text inside <code> is left exactly as written.
@@ -402,12 +402,16 @@ ${lead ? `<p class="lead">${lead}</p>\n` : ""}</div>`;
 const ticks = (list) => `<ul class="ticks">\n${list.map((p) => `<li>${p}</li>`).join("\n")}\n</ul>`;
 const tiles = (cells, icons, cls = "tiles") => `<div class="${cls}">\n${cells.map((c, i) => `<div class="tile">${ic(icons[i])}<h3>${c.t}</h3><p>${c.d}</p></div>`).join("\n")}\n</div>`;
 // Art face names are never translated; music face names are, as in the app.
-const phoneFaces = (faces, names, keep) => `<div class="faces">\n${faces.map((f, i) => `<figure><div class="phone">${picture(names[i], [360, 720], 360, 760, f.alt, "(min-width: 1000px) 220px, 30vw")}</div><figcaption${keep ? ' translate="no"' : ""}>${f.t}</figcaption></figure>`).join("\n")}\n</div>`;
+// c7-* are the Standby Wall (C) cards: 3:4 with their own device drawn in, so no .phone bezel (owner, 7 Dec 2026).
+const shot = (name, alt, sizes, cls = "") => name.startsWith("c7-")
+  ? `<div class="card${cls}">${picture(name, [360, 720], 360, 480, alt, sizes)}</div>`
+  : `<div class="phone${cls}">${picture(name, [360, 720], 360, 760, alt, sizes)}</div>`;
+const phoneFaces = (faces, names, keep) => `<div class="faces">\n${faces.map((f, i) => `<figure>${shot(names[i], f.alt, "(min-width: 1000px) 220px, 30vw")}<figcaption${keep ? ' translate="no"' : ""}>${f.t}</figcaption></figure>`).join("\n")}\n</div>`;
 
 // ---- Home page ------------------------------------------------------------------------
 
 function homePage(t, all) {
-  const shots = ["v15-overview", "v15-weather", "v15-tools", "v15-gallery"];
+  const shots = ["c7-overview", "c7-weather", "c7-tools", "c7-gallery"];
   const main = `<main id="main">
 <section class="hero" aria-labelledby="hero-h">
 <div class="wrap hero-in">
@@ -422,9 +426,7 @@ ${chips(t.hero.reassure).map((r) => `<li>${r}</li>`).join("\n")}
 </ul>
 </div>
 <div class="hero-art">
-<i class="blob blob-1" aria-hidden="true"></i><i class="blob blob-2" aria-hidden="true"></i>
-<div class="phone ph-1">${picture("v15-overview", [360, 720], 360, 760, t.see.items[0].alt, "(min-width: 1000px) 260px, 46vw", true)}</div>
-<div class="phone ph-2">${picture("v15-face-vinyl", [360, 720], 360, 760, t.playing.faces[1].alt, "(min-width: 1000px) 220px, 40vw")}</div>
+<div class="card c-hero">${picture("c7-hero", [480, 960], 480, 600, t.hero.alt, "(min-width: 1000px) 480px, 90vw", true)}</div>
 </div>
 </div>
 </section>
@@ -448,7 +450,7 @@ ${tiles(t.why.cells, ["user-minus", "lock-key", "squares-four", "shield-check"],
 <div class="wrap">
 ${secHead("see", t.see)}
 <div class="row4">
-${t.see.items.map((it, i) => `<figure class="pop"><div class="phone">${picture(shots[i], [360, 720], 360, 760, it.alt, "(min-width: 1000px) 260px, 44vw")}</div><figcaption><b>${it.t}</b>${it.d}</figcaption></figure>`).join("\n")}
+${t.see.items.map((it, i) => `<figure class="pop">${shot(shots[i], it.alt, "(min-width: 1000px) 260px, 44vw")}<figcaption><b>${it.t}</b>${it.d}</figcaption></figure>`).join("\n")}
 </div>
 </div>
 </section>
@@ -462,8 +464,8 @@ ${ticks(t.claude.points)}
 <p class="only">${t.claude.only}</p>
 </div>
 <div class="agents-art">
-<div class="phone ag-1">${picture("v15-agents", [360, 720], 360, 760, t.claude.alts[0], "(min-width: 1000px) 250px, 44vw")}</div>
-<div class="phone ag-2">${picture("v15-convo", [360, 720], 360, 760, t.claude.alts[1], "(min-width: 1000px) 220px, 40vw")}</div>
+${shot("c7-agents", t.claude.alts[0], "(min-width: 1000px) 250px, 44vw", " ag-1")}
+${shot("c7-convo", t.claude.alts[1], "(min-width: 1000px) 220px, 40vw", " ag-2")}
 </div>
 </div>
 </div>
@@ -494,7 +496,7 @@ ${tiles(t.look.cells, ["palette", "moon", "squares-four", "list-numbers"])}
 <section class="sec sec-blue" id="standby" aria-labelledby="standby-h">
 <div class="wrap">
 ${secHead("standby", t.standby)}
-${phoneFaces(t.standby.faces, ["v15-face-space", "v15-face-orbit", "v15-face-neon"], true)}
+${phoneFaces(t.standby.faces, ["c7-face-space", "c7-face-orbit", "c7-face-neon"], true)}
 ${ticks(t.standby.points)}
 </div>
 </section>
@@ -604,8 +606,8 @@ function block(b, t) {
   if (b.actions) return downloadButtons(t);
   if (b.shots) {
     // App screenshots already on the home page, with the alt text written for them there.
-    const alt = { "v15-overview": t.see.items[0].alt, "v15-weather": t.see.items[1].alt, "v15-tools": t.see.items[2].alt, "v15-gallery": t.see.items[3].alt, "v15-face-space": t.standby.faces[0].alt, "v15-face-orbit": t.standby.faces[1].alt, "v15-face-neon": t.standby.faces[2].alt, "v15-agents": t.claude.alts[0], "v15-convo": t.claude.alts[1], alerts: t.alerts.alt };
-    return `<div class="gshots">${b.shots.map((n) => `<div class="phone">${picture(n, [360, 720], 360, 760, alt[n], "(min-width: 700px) 190px, 30vw")}</div>`).join("")}</div>`;
+    const alt = { "c7-overview": t.see.items[0].alt, "c7-weather": t.see.items[1].alt, "c7-tools": t.see.items[2].alt, "c7-gallery": t.see.items[3].alt, "c7-face-space": t.standby.faces[0].alt, "c7-face-orbit": t.standby.faces[1].alt, "c7-face-neon": t.standby.faces[2].alt, "c7-agents": t.claude.alts[0], "c7-convo": t.claude.alts[1], "c7-alerts": t.alerts.alt };
+    return `<div class="gshots">${b.shots.map((n) => shot(n, alt[n], "(min-width: 700px) 190px, 30vw")).join("")}</div>`;
   }
   if (b.steps) {
     return `<ol class="gsteps">\n${b.steps.map((s, i) => {

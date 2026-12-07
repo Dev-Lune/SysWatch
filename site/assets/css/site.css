@@ -96,16 +96,12 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 .hero .meta{color:var(--on-blue-2)}
 .assure{display:flex;flex-wrap:wrap;gap:8px}
 .assure li{padding:8px 16px;border-radius:999px;background:#fff;color:var(--blue-xdk);font:700 14px/1.2 var(--disp)}
-.hero-art{position:relative;height:440px}
-@media (min-width:600px){.hero-art{height:560px}}
-.blob{position:absolute;border-radius:999px;background:var(--blob)}
-.blob-1{width:min(110vw,560px);aspect-ratio:1;left:50%;top:40px;transform:translateX(-50%)}
-.blob-2{width:120px;height:120px;right:4%;top:6px;background:#fff;opacity:.16}
+.hero-art{display:grid;justify-items:center}
 .phone{border-radius:30px;padding:7px;background:var(--device);box-shadow:0 24px 50px -16px rgba(10,14,50,.55)}
 .phone img{border-radius:24px;width:100%}
-.ph-1,.ph-2{position:absolute;animation:pop .8s var(--pop) both}
-.ph-1{width:min(46vw,260px);left:12%;top:28px;transform:rotate(-7deg);z-index:2}
-.ph-2{width:min(40vw,220px);right:10%;top:110px;transform:rotate(6deg);z-index:1;animation-delay:.12s}
+.card{border-radius:24px;overflow:hidden;background:#07080A;box-shadow:0 24px 50px -16px rgba(10,14,50,.55)}
+.card img{display:block;width:100%;height:auto}
+.c-hero{width:min(100%,480px);border-radius:28px;animation:pop .8s var(--pop) both}
 @keyframes pop{0%{opacity:0;transform:translateY(40px) scale(.92)}}
 
 /* Numbers */
@@ -178,6 +174,7 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 .faces figure:nth-child(3){transform:rotate(3deg)}
 .faces .phone{width:100%;border-radius:22px;padding:5px}
 .faces .phone img{border-radius:18px}
+.faces .card{width:100%;border-radius:18px}
 .sec-blue .faces figcaption{background:#fff;color:var(--blue-xdk)}
 @media (min-width:900px){.sec-blue .ticks{grid-template-columns:repeat(2,1fr);gap:16px 32px}}
 .playing{display:grid;gap:36px;padding:28px 20px;border-radius:44px;background:var(--sky)}
@@ -187,7 +184,7 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 /* Agents: the points beside two phones (Agents tab, a conversation) */
 .agents{display:grid;gap:28px}
 @media (min-width:1000px){.agents{grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.sec-blue .agents .ticks{grid-template-columns:1fr}}
-.agents-art{position:relative;height:clamp(420px,110vw,520px);max-width:520px;width:100%;margin:0 auto}
+.agents-art{position:relative;height:clamp(300px,80vw,390px);max-width:520px;width:100%;margin:0 auto}
 .ag-1,.ag-2{position:absolute;width:min(46vw,250px)}
 .ag-1{left:4%;top:10px;transform:rotate(-5deg);z-index:2}
 .ag-2{right:4%;top:70px;width:min(42vw,220px);transform:rotate(5deg);z-index:1}
@@ -311,3 +308,4 @@ h1 em{font-style:normal;display:inline-block;padding:0 .18em .04em;margin-left:-
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 .gshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:620px;margin-top:22px}
 .gshots .phone{width:auto}
+.gshots .card{border-radius:16px}

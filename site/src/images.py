@@ -20,24 +20,17 @@ APP = (0, 126, 1080, 2406)  # 1080x2424 app screens from the Pixel 9 emulator: t
 APP15 = (0, 84, 1080, 2364)   # app screens: under the status bar, 9:19
 FACE15 = (0, 60, 1080, 2340)  # full-screen faces, same 9:19
 JOBS = {
-    # 1.5.0 release captures (Pixel 9 emulator, 1080x2424, demo-mode status bar, stand-in PCs STUDIO-PC and
-    # WORK-LAPTOP): APP and TALL crops. URLs carry a content hash, so re-encoding under a name is safe.
-    "v15-overview": ("1.5.0/ov-crafted-dark.png", APP, (360, 720)),
-    "v15-weather": ("1.5.0/weather-sheet.png", APP, (360, 720)),
-    "v15-tools": ("1.5.0/tools-crafted.png", APP, (360, 720)),
-    "v15-gallery": ("1.5.0/faces-art.png", APP, (360, 720)),
-    "v15-agents": ("1.5.0/claude-tab.png", APP, (360, 720)),
-    "v15-convo": ("1.5.0/convo.png", APP, (360, 720)),
-    "v15-face-space": ("1.5.0/face-Space.png", TALL, (360, 720)),
-    "v15-face-orbit": ("1.5.0/face-ArtOrbit.png", TALL, (360, 720)),
-    "v15-face-neon": ("1.5.0/face-NeonRing.png", TALL, (360, 720)),
     # earlier 1.5.0 capture (Medium Phone, 1080x2400) of a face that did not change
     "v15-face-vinyl": ("1.5.0/face-Vinyl.png", FACE15, (360, 720)),
     # 1.4.0 captures of faces that did not change in 1.5.0 (Pixel 9, 1080x2424)
     "face-poster": ("11-standby-poster.png", TALL, (360, 720)),
     "face-glossy": ("13-standby-glossy.png", TALL, (360, 720)),
-    "alerts": ("07-alert-editor.png", APP, (360, 720)),
     "landscape-light": ("08-overview-landscape-light.png", (0, 90, 2376, 1080), (720, 1440)),
+    # Standby Wall (C) cards from play-assets/store-src/render-16.js web (owner, 7 Dec 2026: web and GitHub use C,
+    # Play uses D). Text free, 3:4 (the hero 4:5); the page carries the captions. Paths are relative to SHOTS.
+    **{f"c7-{k}": (f"../../../../../SysWatch-Release-Images/web-c/cards/{k}.png", (0, 0, 1080, 1440), (360, 720))
+       for k in ("overview", "weather", "tools", "gallery", "agents", "convo", "alerts", "face-space", "face-orbit", "face-neon")},
+    "c7-hero": ("../../../../../SysWatch-Release-Images/web-c/cards/hero.png", (0, 0, 1080, 1350), (480, 960)),
 }
 
 os.makedirs(OUT, exist_ok=True)

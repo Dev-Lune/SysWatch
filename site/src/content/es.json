@@ -10,7 +10,7 @@
   "skip": "Saltar al contenido",
   "nav": { "main": "Navegación principal", "see": "Funciones", "connect": "Conexión", "setup": "Instalación", "faq": "Preguntas", "language": "Idioma", "download": "Descargar" },
   "hero": {
-    "kicker": "Monitor de PC para Android",
+    "kicker": "Monitor de PC para Android", "alt": "El resumen de SysWatch en un móvil, con la esfera de reposo Espacio detrás, ante una pared de esferas de reposo",
     "h1": "Tu PC, en directo en tu <em>móvil</em>.",
     "lead": "Una pequeña app de Windows lee la carga y la temperatura de la CPU y la GPU, la memoria, la red, el almacenamiento y la batería. Tu móvil Android las muestra en directo, se queda en tu escritorio como segunda pantalla y te avisa cuando algo se calienta. Se vinculan con un solo escaneo de un código QR.",
     "win": "Descargar para Windows",

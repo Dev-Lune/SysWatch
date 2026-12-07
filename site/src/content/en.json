@@ -10,7 +10,7 @@
   "skip": "Skip to content",
   "nav": { "main": "Main", "see": "Features", "connect": "Connect", "setup": "Set up", "faq": "Questions", "language": "Language", "download": "Download" },
   "hero": {
-    "kicker": "PC monitor for Android",
+    "kicker": "PC monitor for Android", "alt": "The SysWatch Overview on a phone, with the Space standby face behind it, in front of a wall of standby faces",
     "h1": "Your PC, live on your <em>phone</em>.",
     "lead": "A small Windows app reads your CPU and GPU load and temperature, memory, network, storage and battery. Your Android phone shows them live, stands on your desk as a second screen and tells you when something runs hot. You pair them with one scan of a QR code.",
     "win": "Download for Windows",

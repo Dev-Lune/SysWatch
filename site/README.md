@@ -49,7 +49,7 @@ Console and Bing Webmaster Tools.
 | `src/content/<lang>.json` | Every word on the home page, one file per language. |
 | `src/guides/<lang>.json` | Every word in the three guides, one file per language. |
 | `src/check.mjs` | Checks the generated output. |
-| `src/images.py`, `src/og.mjs`, `src/fonts.py` | Re-encode screenshots and icons; render the social cards; subset the fonts. |
+| `src/images.py`, `src/fonts.py` | Re-encode screenshots, the Standby Wall cards and icons; subset the fonts. The social cards (`assets/og/og-c-<lang>.jpg`) and the cards come from `play-assets/store-src/render-16.js web` in the app repo. |
 | `src/icons` | Phosphor icons (MIT, phosphoricons.com), inlined into the pages by the generator. |
 
 `src` and this README are not deployed (`.vercelignore`).
@@ -111,7 +111,7 @@ goes live.
 2. Add the code to `LANGS` in `src/build.mjs` and in `src/check.mjs`.
 3. Run the build and the check. The new pages, their hreflang links on every other page
    and their sitemap entries are generated.
-4. Optional: render a social card with `node src/og.mjs <path to node_modules/playwright>`.
+4. Optional: the social cards are rendered with the store kit (`node store-src/render-16.js web` in the app repo) and copied to `assets/og/`.
    Without one, the page uses the English card.
 
 The fonts cover Latin, Latin Extended and Cyrillic: Unbounded (display) and Rubik (body),
