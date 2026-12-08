@@ -4,30 +4,34 @@
     {
       "code": "de",
       "name": "de",
-      "version": "b33b62ca8850",
-      "strings": 2397,
-      "total": 2397
+      "version": "2599f1e5828e",
+      "stamp": 202612080639,
+      "strings": 2427,
+      "total": 2427
     },
     {
       "code": "es",
       "name": "es",
-      "version": "5f18735cbe1c",
-      "strings": 2397,
-      "total": 2397
+      "version": "819d8121c8c0",
+      "stamp": 202612080639,
+      "strings": 2427,
+      "total": 2427
     },
     {
       "code": "fr",
       "name": "fr",
-      "version": "556a87123bca",
-      "strings": 2397,
-      "total": 2397
+      "version": "85ad77b3f3f0",
+      "stamp": 202612080639,
+      "strings": 2427,
+      "total": 2427
     },
     {
       "code": "ru",
       "name": "ru",
-      "version": "d860aaaab87a",
-      "strings": 2397,
-      "total": 2397
+      "version": "6040e8cb5958",
+      "stamp": 202612080639,
+      "strings": 2427,
+      "total": 2427
     }
   ]
 }

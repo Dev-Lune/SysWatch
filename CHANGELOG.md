@@ -7,7 +7,7 @@ Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 
-## [0.6.1] · Unreleased
+## [0.6.1] · 2026-12-08
 
 Desktop 0.6.1, with an Android update for the mixer.
 
@@ -25,7 +25,7 @@ Desktop 0.6.1, with an Android update for the mixer.
 
 ---
 
-## [0.6.0] · Unreleased
+## [0.6.0] · 2026-12-07
 
 Desktop 0.6.0 and Android 1.5.0. The Android version reaches Google Play separately; the agents, the clipboard, shortcuts, the mixer and the process tree need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
 

@@ -534,6 +534,8 @@
     <string name="settings_layout_strips_about">Every reading as a moving graph</string>
     <string name="settings_layout_ledger_about">Everything on one screen, numbers first</string>
     <string name="settings_layout_focus_about">One reading at a time, swipe for the rest</string>
+    <string name="settings_layout_cards">Cards</string>
+    <string name="settings_layout_cards_about">Each reading on its own instrument card, one after another</string>
     <string name="settings_cards_body">Choose what shows on Overview and in what order. A card for hardware your PC does not have stays hidden.</string>
     <!-- Read aloud for the up arrow on a card row. %1$s is the card name, for example Memory. -->
     <string name="settings_card_move_up">Move %1$s up</string>
@@ -804,10 +806,9 @@
     <string name="onboarding_look_title">Make it yours</string>
     <!-- Settings is the name of a tab. -->
     <string name="onboarding_look_body">A style, an accent and a theme. Each changes as you tap, and all three can be changed later in Settings.</string>
+    <string name="onboarding_look_body_crafted">A card style and a theme. Each changes as you tap, and both can be changed later in Settings.</string>
     <!-- Choice chip: the accent that follows the phone wallpaper colours. -->
     <string name="onboarding_accent_system">System</string>
-    <!-- Choice chip: the pure black theme. Do not translate. -->
-    <string name="onboarding_theme_amoled">AMOLED</string>
     <!-- Title of the Guide screen and of its row in Settings. One word. -->
     <string name="guide_title">Guide</string>
     <!-- One line under the Guide row in Settings. -->
@@ -986,9 +987,9 @@
     <string name="notif_alerts_channel_description">Fires when one of your alert rules is triggered.</string>
     <!-- Alert notification title. %1$s is the name the user gave the rule. -->
     <string name="notif_alert_title">%1$s triggered</string>
-    <!-- Alert notification text, for example "CPU > 90.0 · observed 95".
-        %1$s is the metric code, %2$s a comparison symbol, %3$s the limit, %4$d the value seen. -->
-    <string name="notif_alert_text">%1$s %2$s %3$s · observed %4$d</string>
+    <!-- Alert notification text, for example "CPU load above 90% · now 97%".
+        %1$s is the rule as a sentence (alerts_sentence_), %2$s the reading now with its unit (alerts_value_). -->
+    <string name="notif_alert_body">%1$s · now %2$s</string>
     <!-- Tab names. One short word each: four of them share the width of a small phone. -->
     <string name="nav_faces">Faces</string>
     <string name="nav_tools">Tools</string>
@@ -1202,6 +1203,16 @@
     <string name="mixer_mute">Mute %1$s</string>
     <string name="mixer_unmute">Unmute %1$s</string>
     <string name="mixer_err_gone">That app is no longer making sound.</string>
+    <!-- Name of the PC's master volume when the PC does not say which device it plays on (desktop before 0.6.1). Otherwise the device's own name shows, such as "Speakers". -->
+    <string name="mixer_master">Master volume</string>
+    <!-- Under the master volume's name: it moves everything the PC plays. -->
+    <string name="mixer_master_hint">All sound from your PC</string>
+    <!-- Heading over the rows of single apps' volumes, under the master volume. -->
+    <string name="mixer_apps_title">Apps</string>
+    <!-- A row in the mixer: the volume of Windows' own sounds, not an app and not the master volume. -->
+    <string name="mixer_system_title">Windows sounds</string>
+    <!-- Under that row's name: what Windows' own sounds are. -->
+    <string name="mixer_system_hint">Alerts, notifications and clicks</string>
     <!-- The PC's microphone. -->
     <string name="mic_title">Microphone</string>
     <string name="mic_state_muted">Muted</string>
@@ -2119,6 +2130,10 @@
     <string name="live_paused">Paused, %1$s left</string>
     <string name="settings_claude_status_bar">Claude in the status bar</string>
     <string name="settings_claude_status_bar_hint">While a session works, a live notification shows how long it has been at it. Wi-Fi and Tailscale only.</string>
+    <string name="settings_alert_style">Alert style</string>
+    <string name="settings_alert_style_hint">How a PC alert shows on this phone. Live stays up in the status bar while the alert is on; Normal is an ordinary notification. Either way, one per alert.</string>
+    <string name="settings_alert_style_live">Live</string>
+    <string name="settings_alert_style_normal">Normal</string>
     <string name="settings_live_off">Live updates are off for SysWatch on this phone, so these show as ordinary notifications.</string>
     <string name="settings_live_open">Turn on live updates</string>
     <string name="offline_checks_sub">Quick checks to get it back online</string>
@@ -2256,8 +2271,8 @@
     <string name="craft_ring_machined">Machined</string>
     <string name="craft_ring_ceramic">Ceramic</string>
     <string name="craft_ring_jewel">Jewel</string>
-    <string name="onboarding_craft_title">Pick a style for Overview</string>
-    <string name="onboarding_craft_body">Crafted gives each reading its own colours and a drawing of its hardware. Classic is the plain look. You can change it card by card in Settings, Overview.</string>
+    <string name="onboarding_craft_title">Classic or Crafted</string>
+    <string name="onboarding_craft_body">One look for the whole app. Crafted gives each reading its own colours, a material and a drawing of its hardware; Classic is the plain look. Standby faces keep their own. Switch any time at the top of Settings.</string>
     <!-- Product name, not translated -->
     <string name="agent_claude">Claude Code</string>
     <!-- Product name (OpenAI's Codex CLI), not translated -->
@@ -2423,6 +2438,25 @@
     <string name="face_sample_session_1">Polish the faces picker</string>
     <string name="face_sample_session_2">Write the release notes</string>
     <string name="face_sample_session_3">Fix the login redirect</string>
+    <string name="settings_focus_hides">Focus shows one reading at a time, so the quick panel and quick tools are set aside. Pick another layout and they come back as they were.</string>
+    <string name="settings_clip_cloud">Wi-Fi and Tailscale only. This phone reaches the PC through the cloud, so the clipboard stays on each device.</string>
+    <string name="settings_clip_push">Take what the PC sends</string>
+    <string name="settings_clip_push_hint">When you press Send to phone on the PC, its text lands on this phone\'s clipboard.</string>
+    <string name="settings_clip_sync">Follow the PC\'s clipboard</string>
+    <string name="settings_clip_sync_hint">Every text the PC copies is put on this phone\'s clipboard, when the PC allows it.</string>
+    <string name="settings_clip_notify">Note when text arrives</string>
+    <string name="settings_clip_notify_hint">A quiet notification that never shows the text.</string>
+    <string name="settings_clip_send_open">Send when SysWatch opens</string>
+    <string name="settings_clip_send_open_hint">This phone\'s clipboard goes to the PC each time you open SysWatch, when the PC allows it.</string>
+    <string name="settings_accent_crafted">Crafted gives each reading its own colour, so the accent colours the standby faces only.</string>
+    <string name="craft_style_machined">Machined</string>
+    <string name="craft_style_cockpit">Cockpit</string>
+    <string name="craft_style_meter">Meter</string>
+    <string name="craft_style_readout">Readout</string>
+    <string name="craft_style_machined_about">Ring gauges with the details beside them.</string>
+    <string name="craft_style_cockpit_about">Each reading on a round aircraft instrument.</string>
+    <string name="craft_style_meter_about">Each reading on a needle meter, ivory by day.</string>
+    <string name="craft_style_readout_about">Each reading on a seven-segment display.</string>
     <!-- Shared: shown whenever a web link could not be opened in the browser. %1$s is the system error, in English -->
     <string name="desktop_common_open_link_failed">Couldn\'t open link: %1$s</string>
     <!-- Shared: a setting could not be written to disk. %1$s is the system error, in English -->

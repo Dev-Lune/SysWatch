@@ -30,6 +30,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -271,6 +272,15 @@ def manifest(folder):
     """languages.json: code, the language's own name, a version that changes with the
     file, and how complete it is. English is the built-in source and is not listed."""
     source, _ = parse(folder / "en.xml")
+    # "stamp" orders the files, which the hash cannot: minutes since 2000 in UTC (yyyymmddhhmm), kept while the file is
+    # unchanged. The phone refuses a published file older than the one built into it (8 Dec 2026: the 7 Dec files
+    # replaced 1.5.0's newer built-in text). Apps that do not know the field ignore it.
+    old = {}
+    try:
+        old = {l["code"]: l for l in json.loads((folder / "languages.json").read_text(encoding="utf-8"))["languages"]}
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    now = int(time.strftime("%Y%m%d%H%M", time.gmtime()))
     languages = []
     for path in sorted(folder.glob("*.xml")):
         if path.name == "en.xml" or not re.fullmatch(r"[a-z]{2,3}(-[A-Z]{2})?\.xml", path.name):
@@ -280,10 +290,14 @@ def manifest(folder):
             continue
         name = entries.get("language_name", ("string", path.stem, ""))[1]
         content = path.read_bytes().replace(b"\r\n", b"\n")
+        version = hashlib.sha256(content).hexdigest()[:12]
+        before = old.get(path.stem, {})
+        kept = before.get("stamp") if before.get("version") == version and isinstance(before.get("stamp"), int) else None
         languages.append({
             "code": path.stem,
             "name": name if isinstance(name, str) and name.strip() else path.stem,
-            "version": hashlib.sha256(content).hexdigest()[:12],
+            "version": version,
+            "stamp": kept or now,
             "strings": sum(1 for key in entries if key in source),
             "total": len(source),
         })
@@ -301,9 +315,12 @@ def write_bundled_versions(languages):
         return
     bundled = set(shipped_languages())
     rows = [f'    "{l["code"]}" to "{l["version"]}",' for l in languages if l["code"] in bundled]
+    stamps = [f'    "{l["code"]}" to {l["stamp"]}L,' for l in languages if l["code"] in bundled]
     lines = ["package `in`.devlune.syswatch.data.i18n", "",
              "/** Written by scripts/translations.py. Do not edit by hand. */",
-             "val BUNDLED_VERSIONS: Map<String, String> = mapOf(", *rows, ")", ""]
+             "val BUNDLED_VERSIONS: Map<String, String> = mapOf(", *rows, ")", "",
+             "/** When each built-in language was last changed (yyyymmddhhmm, UTC): an older published file is refused. */",
+             "val BUNDLED_STAMPS: Map<String, Long> = mapOf(", *stamps, ")", ""]
     target.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print(f"BundledVersions.kt: {len(rows)} languages")
     if DESKTOP.exists():

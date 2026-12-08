@@ -1,6 +1,6 @@
 # SysWatch feature list
 
-Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, the clipboard, shortcuts, the mixer, the process tree and weather need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
+Current versions: desktop 0.6.1, Android 1.5.0. Claude Code, Codex, OpenCode, the clipboard, shortcuts, the mixer, the process tree and weather need both. SysWatch is not affiliated with Anthropic, OpenAI or OpenCode's authors.
 
 ## Connection
 
@@ -109,7 +109,7 @@ Current versions: desktop 0.6.0, Android 1.5.0. Claude Code, Codex, OpenCode, th
 - Google Play in-app updates, and What's new once after each update
 - Send feedback from Settings: your message, the app and Android version and the phone model, nothing about your PC
 
-## Desktop app 0.6.0
+## Desktop app 0.6.1
 
 - Claude Code for the phone: watches the sessions in `~/.claude/projects` (it only reads files Claude Code already writes and spends no tokens), and, if you install the hooks, holds a permission prompt for the phone to answer while the PC is idle and a phone is connected, up to 90 seconds, before Claude Code asks on the PC
 - The hooks and a status line go into Claude Code's settings.json, with a backup; your other hooks are left alone, a status line you already had keeps running, and Remove or uninstalling takes SysWatch's part out

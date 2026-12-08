@@ -1,3 +1,32 @@
+# SysWatch 0.6.1 release notes
+
+**Released:** 8 Dec 2026 · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.5.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
+
+## Download
+
+| File | For |
+|---|---|
+| `SysWatch_0.6.1_x64-setup.exe` | Most people. Run it and follow the installer. |
+| `SysWatch_0.6.1_x64_en-US.msi` | IT-managed PCs that need an MSI. |
+
+Windows SmartScreen will warn that the installer is unrecognised, because it is not code signed yet. Choose **More info**, then **Run anyway**.
+
+## What is new since 0.6.0
+
+A fix for the mixer on the phone.
+
+- **The PC's own volume is named.** It sits at the top under the name of the device it plays on, such as Speakers or Headphones, and moves all sound. The apps follow under their own heading.
+- **Windows' own sounds have their own row.** Alerts, notifications and clicks sit at the end of the mixer with a bell, so the row no longer reads as a second volume. It only changes those sounds, so you hear the difference at the next alert, not in the music.
+- An app that stopped playing while you moved its slider now says so, instead of asking for a newer SysWatch, and a slider stays where you let go of it while the PC catches up.
+
+The new mixer layout shows with Android app 1.5.0.
+
+## Updating
+
+Install 0.6.1 over 0.6.0. Your settings and your pairing are kept. Coming from 0.5.0 or older, read the 0.6.0 notes below first.
+
+---
+
 # SysWatch 0.6.0 release notes
 
 **Released:** 7 Dec 2026 · **Desktop:** Windows 10 / 11, 64-bit · **Android app:** 1.5.0 · **Website:** [syswatch.devlune.in](https://syswatch.devlune.in)
