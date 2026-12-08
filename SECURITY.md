@@ -1,7 +1,7 @@
 # Security
 
 What SysWatch does on your PC, what leaves it, and how to tell us about a problem. This describes
-SysWatch for Windows 0.6.0.
+SysWatch for Windows 0.6.1.
 
 ## What runs on the PC
 

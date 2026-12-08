@@ -97,7 +97,7 @@
         "lead": "A coding agent stops to ask before it runs a command, and the answer waits until you walk back to the desk. SysWatch puts every session on your Android phone, so you can read along, allow or deny, and type the next prompt from the couch.",
         "blocks": [
           { "h2": "What you need", "id": "need" },
-          { "list": ["Claude Code, Codex or OpenCode running on a Windows 10 or 11 PC.", "SysWatch 0.6.0 or newer on the PC and the current SysWatch app on an Android phone.", "Local mode on the same Wi-Fi, or Tailscale. Agents never go through the cloud."] },
+          { "list": ["Claude Code, Codex or OpenCode running on a Windows 10 or 11 PC.", "SysWatch 0.6.1 or newer on the PC and the current SysWatch app on an Android phone.", "Local mode on the same Wi-Fi, or Tailscale. Agents never go through the cloud."] },
           { "h2": "Set it up", "id": "setup" },
           { "steps": ["Install SysWatch on the PC. The <a href=\"{guide}\">install guide</a> has the download.", "Open <b>Settings</b>, then <b>Agents</b>. Each agent on the PC has a card: choose <b>Install</b> on the ones you use.", "For Codex, type <b>/hooks</b> in Codex once and trust SysWatch's hooks. Codex asks again after a SysWatch update.", "Pair the phone: open <b>Pairing</b> on the PC and scan the QR code with the SysWatch app.", "Open the <b>Agents</b> tab on the phone. A session started before the hooks were installed can be watched, not answered."], "id": "setup" },
           { "h2": "What you can do from the phone", "id": "do" },
@@ -116,7 +116,7 @@
         "crumb": "Security",
         "kicker": "Security",
         "h1": "What SysWatch does on your PC, and what leaves it",
-        "lead": "SysWatch shows your PC on your phone. This page says plainly what runs on the PC, what travels to the phone and to the cloud, and how to tell us about a problem. It describes SysWatch for Windows 0.6.0.",
+        "lead": "SysWatch shows your PC on your phone. This page says plainly what runs on the PC, what travels to the phone and to the cloud, and how to tell us about a problem. It describes SysWatch for Windows 0.6.1.",
         "blocks": [
           { "h2": "What runs on the PC", "id": "pc" },
           { "list": ["One program, with your account's rights, never as administrator.", "A small server for your phone (port 47800 by default) on your Wi-Fi and Tailscale addresses. Every request must carry the pairing code; after 20 wrong codes in a minute an address is refused until the minute is over.", "Hooks for Claude Code, Codex and OpenCode, only when you install them. They talk to SysWatch on this PC only, signed with a secret that never leaves it. The uninstaller takes them out.", "The pairing code, this PC's id and the hooks' secret are kept in Windows' credential store."] },
@@ -235,7 +235,7 @@
         "lead": "Ein Coding-Agent hält an und fragt, bevor er einen Befehl ausführt, und die Antwort wartet, bis du zurück am Schreibtisch bist. SysWatch bringt jede Sitzung auf dein Android-Handy: mitlesen, erlauben oder ablehnen und den nächsten Prompt tippen, vom Sofa aus.",
         "blocks": [
           { "h2": "Was du brauchst", "id": "need" },
-          { "list": ["Claude Code, Codex oder OpenCode auf einem PC mit Windows 10 oder 11.", "SysWatch 0.6.0 oder neuer auf dem PC und die aktuelle SysWatch-App auf einem Android-Handy.", "Den lokalen Modus im selben WLAN oder Tailscale. Agents laufen nie über die Cloud."] },
+          { "list": ["Claude Code, Codex oder OpenCode auf einem PC mit Windows 10 oder 11.", "SysWatch 0.6.1 oder neuer auf dem PC und die aktuelle SysWatch-App auf einem Android-Handy.", "Den lokalen Modus im selben WLAN oder Tailscale. Agents laufen nie über die Cloud."] },
           { "h2": "Einrichten", "id": "setup" },
           { "steps": ["Installiere SysWatch auf dem PC. Die <a href=\"{guide}\">Installationsanleitung</a> hat den Download.", "Öffne <b>Einstellungen</b>, dann <b>Agenten</b>. Jeder Agent auf dem PC hat eine Karte: wähle <b>Installieren</b> bei denen, die du nutzt.", "Bei Codex tippst du einmal <b>/hooks</b> in Codex und vertraust den Hooks von SysWatch. Nach einem SysWatch-Update fragt Codex erneut.", "Kopple das Handy: Öffne <b>Kopplung</b> auf dem PC und scanne den QR-Code mit der SysWatch-App.", "Öffne den Tab <b>Agenten</b> auf dem Handy. Eine Sitzung, die vor dem Installieren der Hooks begann, kannst du verfolgen, aber nicht beantworten."], "id": "setup" },
           { "h2": "Was du vom Handy aus tun kannst", "id": "do" },
@@ -254,7 +254,7 @@
         "crumb": "Sicherheit",
         "kicker": "Sicherheit",
         "h1": "Was SysWatch auf deinem PC tut, und was ihn verlässt",
-        "lead": "SysWatch zeigt deinen PC auf deinem Handy. Diese Seite sagt klar, was auf dem PC läuft, was zum Handy und in die Cloud geht und wie du uns ein Problem meldest. Sie beschreibt SysWatch für Windows 0.6.0.",
+        "lead": "SysWatch zeigt deinen PC auf deinem Handy. Diese Seite sagt klar, was auf dem PC läuft, was zum Handy und in die Cloud geht und wie du uns ein Problem meldest. Sie beschreibt SysWatch für Windows 0.6.1.",
         "blocks": [
           { "h2": "Was auf dem PC läuft", "id": "pc" },
           { "list": ["Ein Programm, mit den Rechten deines Kontos, nie als Administrator.", "Ein kleiner Server für dein Handy (standardmäßig Port 47800) auf deinen WLAN- und Tailscale-Adressen. Jede Anfrage braucht den Kopplungscode; nach 20 falschen Codes in einer Minute wird eine Adresse bis zum Ende der Minute abgewiesen.", "Hooks für Claude Code, Codex und OpenCode, nur wenn du sie installierst. Sie sprechen nur mit SysWatch auf diesem PC, signiert mit einem Geheimnis, das ihn nie verlässt. Die Deinstallation entfernt sie.", "Der Kopplungscode, die ID dieses PCs und das Geheimnis der Hooks liegen in der Windows-Anmeldeinformationsverwaltung."] },
@@ -373,7 +373,7 @@
         "lead": "Un agent de code s'arrête pour demander avant de lancer une commande, et la réponse attend que vous reveniez au bureau. SysWatch met chaque session sur votre téléphone Android : suivez, autorisez ou refusez, et tapez la consigne suivante depuis le canapé.",
         "blocks": [
           { "h2": "Ce qu'il faut", "id": "need" },
-          { "list": ["Claude Code, Codex ou OpenCode sur un PC sous Windows 10 ou 11.", "SysWatch 0.6.0 ou plus récent sur le PC et l'application SysWatch à jour sur un téléphone Android.", "Le mode local sur le même Wi-Fi, ou Tailscale. Les agents ne passent jamais par le cloud."] },
+          { "list": ["Claude Code, Codex ou OpenCode sur un PC sous Windows 10 ou 11.", "SysWatch 0.6.1 ou plus récent sur le PC et l'application SysWatch à jour sur un téléphone Android.", "Le mode local sur le même Wi-Fi, ou Tailscale. Les agents ne passent jamais par le cloud."] },
           { "h2": "Mise en place", "id": "setup" },
           { "steps": ["Installez SysWatch sur le PC. Le <a href=\"{guide}\">guide d'installation</a> donne le téléchargement.", "Ouvrez <b>Paramètres</b>, puis <b>Agents</b>. Chaque agent du PC a sa carte : choisissez <b>Installer</b> pour ceux que vous utilisez.", "Pour Codex, tapez une fois <b>/hooks</b> dans Codex et faites confiance aux hooks de SysWatch. Codex redemande après une mise à jour de SysWatch.", "Associez le téléphone : ouvrez <b>Association</b> sur le PC et scannez le QR code avec l'application SysWatch.", "Ouvrez l'onglet <b>Agents</b> sur le téléphone. Une session lancée avant l'installation des hooks peut être suivie, pas répondue."], "id": "setup" },
           { "h2": "Ce que vous pouvez faire depuis le téléphone", "id": "do" },
@@ -392,7 +392,7 @@
         "crumb": "Sécurité",
         "kicker": "Sécurité",
         "h1": "Ce que SysWatch fait sur votre PC, et ce qui en sort",
-        "lead": "SysWatch affiche votre PC sur votre téléphone. Cette page dit clairement ce qui tourne sur le PC, ce qui part vers le téléphone et le cloud, et comment nous signaler un problème. Elle décrit SysWatch pour Windows 0.6.0.",
+        "lead": "SysWatch affiche votre PC sur votre téléphone. Cette page dit clairement ce qui tourne sur le PC, ce qui part vers le téléphone et le cloud, et comment nous signaler un problème. Elle décrit SysWatch pour Windows 0.6.1.",
         "blocks": [
           { "h2": "Ce qui tourne sur le PC", "id": "pc" },
           { "list": ["Un programme, avec les droits de votre compte, jamais en administrateur.", "Un petit serveur pour votre téléphone (port 47800 par défaut) sur vos adresses Wi-Fi et Tailscale. Chaque requête doit porter le code d'appairage ; après 20 codes faux en une minute, une adresse est refusée jusqu'à la fin de la minute.", "Des hooks pour Claude Code, Codex et OpenCode, seulement si vous les installez. Ils ne parlent qu'à SysWatch sur ce PC, signés avec un secret qui ne le quitte jamais. La désinstallation les retire.", "Le code d'appairage, l'identifiant de ce PC et le secret des hooks sont gardés dans le gestionnaire d'identification de Windows."] },
@@ -511,7 +511,7 @@
         "lead": "Un agente de código se detiene a preguntar antes de ejecutar un comando, y la respuesta espera a que vuelvas al escritorio. SysWatch lleva cada sesión a tu móvil Android: síguela, permite o deniega y escribe la siguiente instrucción desde el sofá.",
         "blocks": [
           { "h2": "Qué necesitas", "id": "need" },
-          { "list": ["Claude Code, Codex u OpenCode en un PC con Windows 10 u 11.", "SysWatch 0.6.0 o posterior en el PC y la app SysWatch actualizada en un móvil Android.", "El modo local en la misma Wi-Fi, o Tailscale. Los agentes nunca pasan por la nube."] },
+          { "list": ["Claude Code, Codex u OpenCode en un PC con Windows 10 u 11.", "SysWatch 0.6.1 o posterior en el PC y la app SysWatch actualizada en un móvil Android.", "El modo local en la misma Wi-Fi, o Tailscale. Los agentes nunca pasan por la nube."] },
           { "h2": "Configuración", "id": "setup" },
           { "steps": ["Instala SysWatch en el PC. La <a href=\"{guide}\">guía de instalación</a> tiene la descarga.", "Abre <b>Ajustes</b> y luego <b>Agentes</b>. Cada agente del PC tiene su tarjeta: elige <b>Instalar</b> en los que uses.", "En Codex, escribe una vez <b>/hooks</b> y confía en los hooks de SysWatch. Codex vuelve a preguntar tras una actualización de SysWatch.", "Vincula el móvil: abre <b>Vinculación</b> en el PC y escanea el código QR con la app SysWatch.", "Abre la pestaña <b>Agentes</b> en el móvil. Una sesión iniciada antes de instalar los hooks se puede seguir, pero no responder."], "id": "setup" },
           { "h2": "Qué puedes hacer desde el móvil", "id": "do" },
@@ -530,7 +530,7 @@
         "crumb": "Seguridad",
         "kicker": "Seguridad",
         "h1": "Qué hace SysWatch en tu PC, y qué sale de él",
-        "lead": "SysWatch muestra tu PC en tu móvil. Esta página dice con claridad qué se ejecuta en el PC, qué viaja al móvil y a la nube, y cómo avisarnos de un problema. Describe SysWatch para Windows 0.6.0.",
+        "lead": "SysWatch muestra tu PC en tu móvil. Esta página dice con claridad qué se ejecuta en el PC, qué viaja al móvil y a la nube, y cómo avisarnos de un problema. Describe SysWatch para Windows 0.6.1.",
         "blocks": [
           { "h2": "Qué se ejecuta en el PC", "id": "pc" },
           { "list": ["Un programa, con los permisos de tu cuenta, nunca como administrador.", "Un pequeño servidor para tu móvil (puerto 47800 por defecto) en tus direcciones de Wi-Fi y Tailscale. Cada petición debe llevar el código de emparejamiento; tras 20 códigos erróneos en un minuto, una dirección queda rechazada hasta que pasa el minuto.", "Hooks para Claude Code, Codex y OpenCode, solo si los instalas. Hablan solo con SysWatch en este PC, firmados con un secreto que nunca sale de él. El desinstalador los quita.", "El código de emparejamiento, el id de este PC y el secreto de los hooks se guardan en el administrador de credenciales de Windows."] },
@@ -649,7 +649,7 @@
         "lead": "Агент останавливается и спрашивает разрешения, прежде чем выполнить команду, а ответ ждёт, пока вы вернётесь к столу. SysWatch выводит каждую сессию на телефон Android: читайте, разрешайте или запрещайте и пишите следующий запрос прямо с дивана.",
         "blocks": [
           { "h2": "Что понадобится", "id": "need" },
-          { "list": ["Claude Code, Codex или OpenCode на ПК с Windows 10 или 11.", "SysWatch 0.6.0 или новее на ПК и актуальное приложение SysWatch на телефоне Android.", "Локальный режим в той же сети Wi-Fi или Tailscale. Агенты никогда не идут через облако."] },
+          { "list": ["Claude Code, Codex или OpenCode на ПК с Windows 10 или 11.", "SysWatch 0.6.1 или новее на ПК и актуальное приложение SysWatch на телефоне Android.", "Локальный режим в той же сети Wi-Fi или Tailscale. Агенты никогда не идут через облако."] },
           { "h2": "Настройка", "id": "setup" },
           { "steps": ["Установите SysWatch на ПК. Ссылка на загрузку есть в <a href=\"{guide}\">руководстве по установке</a>.", "Откройте <b>Настройки</b>, затем <b>Агенты</b>. У каждого агента на ПК своя карточка: нажмите <b>Установить</b> у тех, которыми пользуетесь.", "Для Codex один раз введите <b>/hooks</b> в Codex и доверьтесь хукам SysWatch. После обновления SysWatch Codex спросит снова.", "Сопрягите телефон: откройте <b>Привязка</b> на ПК и отсканируйте QR-код приложением SysWatch.", "Откройте вкладку <b>Агенты</b> на телефоне. За сессией, начатой до установки хуков, можно следить, но отвечать ей нельзя."], "id": "setup" },
           { "h2": "Что можно делать с телефона", "id": "do" },
@@ -668,7 +668,7 @@
         "crumb": "Безопасность",
         "kicker": "Безопасность",
         "h1": "Что SysWatch делает на вашем ПК и что уходит наружу",
-        "lead": "SysWatch показывает ваш ПК на телефоне. Здесь прямо сказано, что работает на ПК, что уходит на телефон и в облако и как сообщить нам о проблеме. Страница описывает SysWatch для Windows 0.6.0.",
+        "lead": "SysWatch показывает ваш ПК на телефоне. Здесь прямо сказано, что работает на ПК, что уходит на телефон и в облако и как сообщить нам о проблеме. Страница описывает SysWatch для Windows 0.6.1.",
         "blocks": [
           { "h2": "Что работает на ПК", "id": "pc" },
           { "list": ["Одна программа с правами вашей учётной записи, никогда от имени администратора.", "Небольшой сервер для телефона (по умолчанию порт 47800) на ваших адресах Wi-Fi и Tailscale. Каждый запрос должен содержать код сопряжения; после 20 неверных кодов за минуту адрес отклоняется до конца минуты.", "Хуки для Claude Code, Codex и OpenCode, только если вы их установите. Они общаются только с SysWatch на этом ПК и подписаны секретом, который никогда его не покидает. Деинсталлятор их удаляет.", "Код сопряжения, идентификатор этого ПК и секрет хуков хранятся в диспетчере учётных данных Windows."] },
