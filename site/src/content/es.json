@@ -33,7 +33,7 @@
       { "t": "Lecturas en directo", "d": "Tarjetas detalladas con anillo, gráfico y datos, o el tranquilo aspecto Classic.", "alt": "Resumen de SysWatch en un móvil Android con el estilo de tarjetas Crafted: la CPU al 78 % en un anillo azul y la GPU al 46 % en un anillo violeta, cada una con sus detalles" },
       { "t": "El tiempo", "d": "Elige una ciudad para el pronóstico en Resumen, en su propia pantalla y en las esferas del tiempo.", "alt": "Panel del tiempo de SysWatch para Lakeside sobre el Resumen: 9 grados y despejado, parcialmente nublado desde las 8 y las próximas horas" },
       { "t": "Herramientas", "d": "Temporizadores, el volumen de cada app y el micrófono, accesos directos y energía.", "alt": "Pestaña Herramientas de SysWatch con el estilo Crafted: diales de temporizador de 1, 5, 10 y 25 minutos, después el volumen, el micrófono y cada app del PC con Spotify, Chrome y Discord" },
-      { "t": "Esferas de reposo", "d": "Más de 40 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch con la colección Arte abierta: tarjetas en vivo de Blocks, Arco orbital, Weave, Bloom, Spectrum y Horizon" }
+      { "t": "Esferas de reposo", "d": "63 esferas siempre encendidas en ocho colecciones, o la tuya.", "alt": "Pestaña Esferas de SysWatch con la colección Arte abierta: tarjetas en vivo de Blocks, Arco orbital, Weave, Bloom, Spectrum y Horizon" }
     ]
   },
   "claude": {
@@ -84,7 +84,7 @@
   "standby": {
     "kicker": "Reposo",
     "h2": "Una segunda pantalla para tu escritorio",
-    "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: más de cuarenta esferas de reposo siempre encendidas en ocho colecciones, Claude, Relojes, Diales, Gráficos, Arte, Música, Tiempo y Mías, en vertical y en horizontal.",
+    "lead": "Coloca el móvil junto al teclado y se convierte en una segunda pantalla con las estadísticas de tu PC: 63 esferas de reposo siempre encendidas en ocho colecciones, Claude, Esenciales, Relojes, Diales, Gráficos, Arte, Música y Tiempo, además de Mías para crear la tuya, en vertical y en horizontal.",
     "faces": [
       { "t": "Espacio", "alt": "Esfera de reposo Espacio: la Tierra a partir de imágenes de la NASA junto a CPU 83 %, GPU 47 %, memoria 71 % y almacenamiento 62 %" },
       { "t": "Arco orbital", "alt": "Esfera de reposo Arco orbital: la CPU al 35 % sobre un arco naranja, con GPU, memoria y almacenamiento debajo" },
@@ -203,7 +203,7 @@
   "features": [
     "Lecturas en directo de CPU, GPU, memoria, red, almacenamiento y batería",
     "Alertas cuando una lectura cruza un límite que fijas",
-    "Más de cuarenta esferas de reposo para un móvil en el escritorio, o una tuya",
+    "63 esferas de reposo para un móvil en el escritorio, o una tuya",
     "Reproduciendo con portada, y reproducir, pausar y saltar pistas en modo local y con Tailscale",
     "Tres formas de conectar: Local, Nube de DevLune, Tailscale",
     "En inglés, alemán, francés, español y ruso",
@@ -217,7 +217,7 @@
     "cells": [
       { "t": "Un escaneo, sin cuenta", "d": "Escanea el código QR que muestra la app del PC. Sin registro, sin correo, nada que escribir." },
       { "t": "Tus lecturas se quedan en casa", "d": "En modo local nunca salen de tu Wi-Fi. Tailscale las mantiene privadas desde cualquier lugar, y la nube de DevLune está ahí cuando la quieras." },
-      { "t": "Una app nativa", "d": "Hecha para Android, no una web dentro de un marco: cristal que desenfoca lo que tiene debajo, más de 40 esferas de reposo, protección contra marcas en la pantalla." },
+      { "t": "Una app nativa", "d": "Hecha para Android, no una web dentro de un marco: cristal que desenfoca lo que tiene debajo, 63 esferas de reposo, protección contra marcas en la pantalla." },
       { "t": "Gratis, sin trampa", "d": "Sin anuncios, sin versión de pago, sin rastreo en esta web. GitHub Sponsors es la única forma de apoyarla." }
     ]
   }

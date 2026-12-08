@@ -33,7 +33,7 @@
       { "t": "Mesures en direct", "d": "Des cartes travaillées avec anneau, graphique et détails, ou le style Classic tout en sobriété.", "alt": "Vue d'ensemble de SysWatch sur un téléphone Android, style de cartes Crafted : le CPU à 78 % dans un anneau bleu et le GPU à 46 % dans un anneau violet, chacun avec ses détails" },
       { "t": "Météo", "d": "Choisissez une ville pour les prévisions dans la Vue d'ensemble, sur leur propre écran et sur les cadrans météo.", "alt": "Panneau météo de SysWatch pour Lakeside au-dessus de la Vue d'ensemble : 9 degrés et ciel dégagé, partiellement nuageux à partir de 8 h, et les prochaines heures" },
       { "t": "Outils", "d": "Minuteurs, le volume de chaque application et le micro, raccourcis et alimentation.", "alt": "Onglet Outils de SysWatch en style Crafted : des cadrans de minuteur pour 1, 5, 10 et 25 minutes, puis le volume, le micro et chaque application du PC avec Spotify, Chrome et Discord" },
-      { "t": "Cadrans de veille", "d": "Plus de 40 cadrans toujours allumés en huit collections, ou le vôtre.", "alt": "Onglet Cadrans de SysWatch avec la collection Art : des cartes animées pour Blocks, Arc orbital, Weave, Bloom, Spectrum et Horizon" }
+      { "t": "Cadrans de veille", "d": "63 cadrans toujours allumés en huit collections, ou le vôtre.", "alt": "Onglet Cadrans de SysWatch avec la collection Art : des cartes animées pour Blocks, Arc orbital, Weave, Bloom, Spectrum et Horizon" }
     ]
   },
   "claude": {
@@ -84,7 +84,7 @@
   "standby": {
     "kicker": "Veille",
     "h2": "Un second écran pour votre bureau",
-    "lead": "Posez le téléphone à côté du clavier : il devient un second écran pour les stats de votre PC, avec plus de quarante cadrans de veille toujours allumés en huit collections, Claude, Horloges, Jauges, Graphiques, Art, Musique, Météo et Les miennes, en portrait comme en paysage.",
+    "lead": "Posez le téléphone à côté du clavier : il devient un second écran pour les stats de votre PC, avec 63 cadrans de veille toujours allumés en huit collections, Claude, Essentiels, Horloges, Jauges, Graphiques, Art, Musique et Météo, plus Les miennes pour créer le vôtre, en portrait comme en paysage.",
     "faces": [
       { "t": "Espace", "alt": "Cadran de veille Espace : la Terre d'après des images de la NASA, à côté de CPU 83 %, GPU 47 %, mémoire 71 % et stockage 62 %" },
       { "t": "Arc orbital", "alt": "Cadran de veille Arc orbital : le CPU à 35 % sur un arc orange, avec GPU, mémoire et stockage en dessous" },
@@ -203,7 +203,7 @@
   "features": [
     "Mesures en direct du CPU, du GPU, de la mémoire, du réseau, du stockage et de la batterie",
     "Alertes quand une mesure dépasse une limite que vous fixez",
-    "Plus de quarante cadrans de veille pour un téléphone posé sur le bureau, ou le vôtre",
+    "63 cadrans de veille pour un téléphone posé sur le bureau, ou le vôtre",
     "Lecture en cours avec pochette, plus lecture, pause et changement de piste en mode local et avec Tailscale",
     "Trois façons de se connecter : Local, Cloud par DevLune, Tailscale",
     "En anglais, allemand, français, espagnol et russe",
@@ -217,7 +217,7 @@
     "cells": [
       { "t": "Un scan, aucun compte", "d": "Scannez le QR code affiché par l'application du PC. Pas d'inscription, pas d'e-mail, rien à saisir." },
       { "t": "Vos mesures restent chez vous", "d": "En mode local, elles ne quittent jamais votre Wi-Fi. Tailscale les garde privées depuis partout, et le Cloud par DevLune est là quand vous le voulez." },
-      { "t": "Une vraie application mobile", "d": "Conçue pour Android, pas une page web dans un cadre : un verre qui floute ce qu'il recouvre, plus de 40 cadrans de veille, une protection contre le marquage." },
+      { "t": "Une vraie application mobile", "d": "Conçue pour Android, pas une page web dans un cadre : un verre qui floute ce qu'il recouvre, 63 cadrans de veille, une protection contre le marquage." },
       { "t": "Gratuit, sans contrepartie", "d": "Pas de publicité, pas de version payante, pas de pistage sur ce site. GitHub Sponsors est la seule façon de le soutenir." }
     ]
   }

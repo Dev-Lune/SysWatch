@@ -33,7 +33,7 @@
       { "t": "Live-Werte", "d": "Kunstvolle Karten mit Ring, Graph und Details, oder der ruhige Classic-Look.", "alt": "SysWatch-Übersicht auf einem Android-Handy im Kartenstil Crafted: CPU bei 78 % in einem blauen Ring und GPU bei 46 % in einem violetten Ring, jeweils mit Details" },
       { "t": "Wetter", "d": "Wähle einen Ort für die Vorhersage in der Übersicht, auf einem eigenen Bildschirm und auf den Wetter-Zifferblättern.", "alt": "Wetterfenster in SysWatch für Lakeside über der Übersicht: 9 Grad und klar, ab 8 Uhr teils bewölkt, und die nächsten Stunden" },
       { "t": "Tools", "d": "Timer, die Lautstärke jeder App und das Mikrofon, Verknüpfungen und Ein/Aus.", "alt": "Tab Werkzeuge in SysWatch im Stil Crafted: Timer-Scheiben für 1, 5, 10 und 25 Minuten, darunter Lautstärke, Mikrofon und jede App auf dem PC mit Spotify, Chrome und Discord" },
-      { "t": "Standby-Zifferblätter", "d": "Über 40 Always-on-Zifferblätter in acht Sammlungen, oder dein eigenes.", "alt": "Tab Designs in SysWatch mit der Sammlung Kunst: Live-Karten für Blocks, Orbit-Bogen, Weave, Bloom, Spectrum und Horizon" }
+      { "t": "Standby-Zifferblätter", "d": "63 Always-on-Zifferblätter in acht Sammlungen, oder dein eigenes.", "alt": "Tab Designs in SysWatch mit der Sammlung Kunst: Live-Karten für Blocks, Orbit-Bogen, Weave, Bloom, Spectrum und Horizon" }
     ]
   },
   "claude": {
@@ -84,7 +84,7 @@
   "standby": {
     "kicker": "Standby",
     "h2": "Ein zweiter Bildschirm für den Schreibtisch",
-    "lead": "Stell das Handy neben die Tastatur und es wird zum Zweitbildschirm für deine PC-Werte: über vierzig Standby-Zifferblätter für das Always-on-Display in acht Sammlungen, Claude, Uhren, Anzeigen, Graphen, Kunst, Musik, Wetter und Meine, im Hoch- und Querformat.",
+    "lead": "Stell das Handy neben die Tastatur und es wird zum Zweitbildschirm für deine PC-Werte: 63 Standby-Zifferblätter für das Always-on-Display in acht Sammlungen, Claude, Wichtigste, Uhren, Anzeigen, Graphen, Kunst, Musik und Wetter, dazu Meine für ein eigenes, im Hoch- und Querformat.",
     "faces": [
       { "t": "Weltraum", "alt": "Standby-Zifferblatt Weltraum: die Erde aus NASA-Bildern neben CPU 83 %, GPU 47 %, Arbeitsspeicher 71 % und Speicher 62 %" },
       { "t": "Orbit-Bogen", "alt": "Standby-Zifferblatt Orbit-Bogen: CPU bei 35 % auf einem orangen Bogen, darunter GPU, Arbeitsspeicher und Speicher" },
@@ -203,7 +203,7 @@
   "features": [
     "Live-Werte für CPU, GPU, Arbeitsspeicher, Netzwerk, Speicherplatz und Akku",
     "Warnungen, wenn ein Wert deinen Grenzwert überschreitet",
-    "Über vierzig Standby-Zifferblätter für das Handy auf dem Schreibtisch, oder ein eigenes",
+    "63 Standby-Zifferblätter für das Handy auf dem Schreibtisch, oder ein eigenes",
     "„Läuft gerade“ mit Cover, dazu Abspielen, Pausieren und Überspringen im lokalen Modus und mit Tailscale",
     "Drei Verbindungswege: Lokal, Cloud von DevLune, Tailscale",
     "Auf Englisch, Deutsch, Französisch, Spanisch und Russisch",
@@ -217,7 +217,7 @@
     "cells": [
       { "t": "Ein Scan, kein Konto", "d": "Scanne den QR-Code, den die PC-App zeigt. Keine Anmeldung, keine E-Mail, nichts zu tippen." },
       { "t": "Deine Werte bleiben zu Hause", "d": "Im lokalen Modus verlassen sie nie dein WLAN. Tailscale hält sie von überall privat, und Cloud von DevLune ist da, wenn du sie willst." },
-      { "t": "Eine echte Handy-App", "d": "Für Android gebaut, keine Webseite im Rahmen: Glas, das den Hintergrund weichzeichnet, über 40 Standby-Zifferblätter, Schutz vor Einbrennen." },
+      { "t": "Eine echte Handy-App", "d": "Für Android gebaut, keine Webseite im Rahmen: Glas, das den Hintergrund weichzeichnet, 63 Standby-Zifferblätter, Schutz vor Einbrennen." },
       { "t": "Kostenlos, ohne Haken", "d": "Keine Werbung, keine Bezahlversion, kein Tracking auf dieser Seite. GitHub Sponsors ist der einzige Weg, es zu unterstützen." }
     ]
   }
